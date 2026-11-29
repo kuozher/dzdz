@@ -1,6 +1,6 @@
-# 懂字打字（SmoothInput）
+# 懂字打字（dzdz）
 
-iPhone 上的注音輸入法鍵盤。
+iPhone 上的注音輸入法鍵盤。程式碼內部沿用開發代號 SmoothInput（例如 `SmoothInput.xcodeproj`、`SmoothInputCore`）。
 
 鍵位維持大千式排列，數字、英文字母與標點放在同一顆鍵上用滑的打，不必切換頁面就能中英數混打；選字只在手機上計算，不連網。整體操作方式參考舊版 Google 注音輸入法（Android），但本專案與 Google 無關，說明見〈[與 Google 注音的關係](#與-google-注音的關係)〉。本專案的程式碼全部由 AI 撰寫，分工見〈[AI 參與揭露](#ai-參與揭露)〉。
 
@@ -50,7 +50,7 @@ iPhone 上的注音輸入法鍵盤。
 
 目前沒有上架 App Store，需要用 Xcode 自行建置安裝到手機：
 
-1. 用 Xcode 打開 `SmoothInput.xcodeproj`。
+1. 下載本倉庫（`git clone https://github.com/kuozher/dzdz.git`），用 Xcode 打開 `SmoothInput.xcodeproj`。
 2. 在 `SmoothInput` 與 `SmoothKeyboardExtension` 兩個 target 的 Signing 選擇自己的開發團隊（免費 Apple ID 也可以，但每 7 天要重新安裝一次）。
 3. 把兩個 target 的 Bundle Identifier 改成自己的（鍵盤的要以 App 的開頭，例如 `com.yourname.dzdz` 與 `com.yourname.dzdz.Keyboard`）。
 4. 選擇自己的 iPhone，執行 `SmoothInput` scheme。
