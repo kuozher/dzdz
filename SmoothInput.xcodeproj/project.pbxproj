@@ -1,0 +1,539 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* SmoothInputApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* SmoothInputApp.swift */; };
+		A10000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000001 /* ContentView.swift */; };
+		A100000200000000000000F1 /* SetupGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000200000000000000F1 /* SetupGuideView.swift */; };
+		A10000050000000000000001 /* SmoothInputCore in Frameworks (App) */ = {isa = PBXBuildFile; productRef = A80000010000000000000001 /* SmoothInputCore */; };
+		A10000060000000000000001 /* SmoothKeyboardExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A30000020000000000000001 /* SmoothKeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+
+		A10000070000000000000001 /* KeyboardViewController.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = A20000030000000000000001 /* KeyboardViewController.swift */; };
+		A10000030000000000000001 /* CandidateBarView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = A20000040000000000000001 /* CandidateBarView.swift */; };
+		A10000080000000000000001 /* CandidateBarView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = A20000040000000000000001 /* CandidateBarView.swift */; };
+		A10000040000000000000001 /* SmoothKeyboardCanvasView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = A20000050000000000000001 /* SmoothKeyboardCanvasView.swift */; };
+		A10000090000000000000001 /* SmoothKeyboardCanvasView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = A20000050000000000000001 /* SmoothKeyboardCanvasView.swift */; };
+		B10002000000000000000001 /* KeyboardTheme.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20002000000000000000001 /* KeyboardTheme.swift */; };
+		B10002000000000000000002 /* KeyboardTheme.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20002000000000000000001 /* KeyboardTheme.swift */; };
+		B10003000000000000000001 /* ExpandedCandidatePanelView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20003000000000000000001 /* ExpandedCandidatePanelView.swift */; };
+		B10003000000000000000002 /* ExpandedCandidatePanelView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20003000000000000000001 /* ExpandedCandidatePanelView.swift */; };
+		B10004000000000000000001 /* SymbolCatalog.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20004000000000000000001 /* SymbolCatalog.swift */; };
+		B10004000000000000000002 /* SymbolCatalog.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20004000000000000000001 /* SymbolCatalog.swift */; };
+		B10005000000000000000001 /* SymbolPanelView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20005000000000000000001 /* SymbolPanelView.swift */; };
+		B10005000000000000000002 /* SymbolPanelView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20005000000000000000001 /* SymbolPanelView.swift */; };
+		B10006000000000000000001 /* KeyboardContainerView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20006000000000000000001 /* KeyboardContainerView.swift */; };
+		B10006000000000000000002 /* KeyboardContainerView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20006000000000000000001 /* KeyboardContainerView.swift */; };
+		B10007000000000000000001 /* KeyboardSessionDriver.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20007000000000000000001 /* KeyboardSessionDriver.swift */; };
+		B10007000000000000000002 /* KeyboardSessionDriver.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20007000000000000000001 /* KeyboardSessionDriver.swift */; };
+		B10008000000000000000001 /* KeyboardSettingsPanelView.swift in Sources (App) */ = {isa = PBXBuildFile; fileRef = B20008000000000000000001 /* KeyboardSettingsPanelView.swift */; };
+		B10008000000000000000002 /* KeyboardSettingsPanelView.swift in Sources (Ext) */ = {isa = PBXBuildFile; fileRef = B20008000000000000000001 /* KeyboardSettingsPanelView.swift */; };
+		B10009000000000000000001 /* emoji.json in Resources (App) */ = {isa = PBXBuildFile; fileRef = B20009000000000000000001 /* emoji.json */; };
+		B10009000000000000000002 /* emoji.json in Resources (Ext) */ = {isa = PBXBuildFile; fileRef = B20009000000000000000001 /* emoji.json */; };
+		A100000A0000000000000001 /* SmoothInputCore in Frameworks (Ext) */ = {isa = PBXBuildFile; productRef = A80000020000000000000001 /* SmoothInputCore */; };
+		B1000A000000000000000001 /* Assets.xcassets in Resources (App) */ = {isa = PBXBuildFile; fileRef = B2000A000000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A40000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000020000000000000001;
+			remoteInfo = SmoothKeyboardExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A60000010000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000060000000000000001 /* SmoothKeyboardExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* SmoothInputApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothInputApp/SmoothInputApp.swift; sourceTree = "<group>"; };
+		A20000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothInputApp/ContentView.swift; sourceTree = "<group>"; };
+		A200000200000000000000F1 /* SetupGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothInputApp/SetupGuideView.swift; sourceTree = "<group>"; };
+		A20000030000000000000001 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/KeyboardViewController.swift; sourceTree = "<group>"; };
+		A20000040000000000000001 /* CandidateBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/CandidateBarView.swift; sourceTree = "<group>"; };
+		A20000050000000000000001 /* SmoothKeyboardCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/SmoothKeyboardCanvasView.swift; sourceTree = "<group>"; };
+		B20002000000000000000001 /* KeyboardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/KeyboardTheme.swift; sourceTree = "<group>"; };
+		B20003000000000000000001 /* ExpandedCandidatePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/ExpandedCandidatePanelView.swift; sourceTree = "<group>"; };
+		B20004000000000000000001 /* SymbolCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/SymbolCatalog.swift; sourceTree = "<group>"; };
+		B20005000000000000000001 /* SymbolPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/SymbolPanelView.swift; sourceTree = "<group>"; };
+		B20006000000000000000001 /* KeyboardContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/KeyboardContainerView.swift; sourceTree = "<group>"; };
+		B20007000000000000000001 /* KeyboardSessionDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/KeyboardSessionDriver.swift; sourceTree = "<group>"; };
+		B20008000000000000000001 /* KeyboardSettingsPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothKeyboardExtension/Views/KeyboardSettingsPanelView.swift; sourceTree = "<group>"; };
+		B20009000000000000000001 /* emoji.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SmoothKeyboardExtension/Resources/emoji.json; sourceTree = "<group>"; };
+		A20000060000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SmoothInputApp/Info.plist; sourceTree = "<group>"; };
+		A20000070000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SmoothKeyboardExtension/Info.plist; sourceTree = "<group>"; };
+		A30000010000000000000001 /* SmoothInput.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmoothInput.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A30000020000000000000001 /* SmoothKeyboardExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SmoothKeyboardExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2000A000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SmoothInputApp/Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A60000020000000000000001 /* Frameworks (App) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000050000000000000001 /* SmoothInputCore in Frameworks (App) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000030000000000000001 /* Frameworks (Ext) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000A0000000000000001 /* SmoothInputCore in Frameworks (Ext) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A70000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* SmoothInputApp.swift */,
+				A20000020000000000000001 /* ContentView.swift */,
+				A200000200000000000000F1 /* SetupGuideView.swift */,
+				A20000060000000000000001 /* Info.plist */,
+				B2000A000000000000000001 /* Assets.xcassets */,
+				A20000030000000000000001 /* KeyboardViewController.swift */,
+				A20000040000000000000001 /* CandidateBarView.swift */,
+				A20000050000000000000001 /* SmoothKeyboardCanvasView.swift */,
+				B20002000000000000000001 /* KeyboardTheme.swift */,
+				B20003000000000000000001 /* ExpandedCandidatePanelView.swift */,
+				B20004000000000000000001 /* SymbolCatalog.swift */,
+				B20005000000000000000001 /* SymbolPanelView.swift */,
+				B20006000000000000000001 /* KeyboardContainerView.swift */,
+				B20007000000000000000001 /* KeyboardSessionDriver.swift */,
+				B20008000000000000000001 /* KeyboardSettingsPanelView.swift */,
+				B20009000000000000000001 /* emoji.json */,
+				A20000070000000000000001 /* Info.plist */,
+				A70000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A70000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000010000000000000001 /* SmoothInput.app */,
+				A30000020000000000000001 /* SmoothKeyboardExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* SmoothInput */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000020000000000000001 /* Build configuration list for PBXNativeTarget "SmoothInput" */;
+			buildPhases = (
+				A60000040000000000000001 /* Sources (App) */,
+				A60000020000000000000001 /* Frameworks (App) */,
+				A60000060000000000000001 /* Resources (App) */,
+				A60000010000000000000001 /* Embed Foundation Extensions */,
+				A600000A0000000000000001 /* Stamp Build Info (App) */,
+				A600000C0000000000000001 /* Strip Core Resources (App) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A40000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = SmoothInput;
+			packageProductDependencies = (
+				A80000010000000000000001 /* SmoothInputCore */,
+			);
+			productName = SmoothInput;
+			productReference = A30000010000000000000001 /* SmoothInput.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000020000000000000001 /* SmoothKeyboardExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000030000000000000001 /* Build configuration list for PBXNativeTarget "SmoothKeyboardExtension" */;
+			buildPhases = (
+				A60000050000000000000001 /* Sources (Ext) */,
+				A60000030000000000000001 /* Frameworks (Ext) */,
+				A60000070000000000000001 /* Resources (Ext) */,
+				A600000B0000000000000001 /* Stamp Build Info (Ext) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmoothKeyboardExtension;
+			packageProductDependencies = (
+				A80000020000000000000001 /* SmoothInputCore */,
+			);
+			productName = SmoothKeyboardExtension;
+			productReference = A30000020000000000000001 /* SmoothKeyboardExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A90000010000000000000001 /* Build configuration list for PBXProject "SmoothInput" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = A70000010000000000000001;
+			packageReferences = (
+				A80000030000000000000001 /* XCLocalSwiftPackageReference "Packages/SmoothInputCore" */,
+			);
+			productRefGroup = A70000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* SmoothInput */,
+				A50000020000000000000001 /* SmoothKeyboardExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60000060000000000000001 /* Resources (App) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10009000000000000000001 /* emoji.json in Resources (App) */,
+				B1000A000000000000000001 /* Assets.xcassets in Resources (App) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000070000000000000001 /* Resources (Ext) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10009000000000000000002 /* emoji.json in Resources (Ext) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A600000A0000000000000001 /* Stamp Build Info (App) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Stamp Build Info";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh ${SRCROOT}/tools/stamp_build_info.sh";
+		};
+		A600000B0000000000000001 /* Stamp Build Info (Ext) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Stamp Build Info";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh ${SRCROOT}/tools/stamp_build_info.sh";
+		};
+		A600000C0000000000000001 /* Strip Core Resources (App) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Strip Core Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh ${SRCROOT}/tools/strip_app_core_bundle.sh";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000040000000000000001 /* Sources (App) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* SmoothInputApp.swift in Sources */,
+				A10000020000000000000001 /* ContentView.swift in Sources */,
+				A100000200000000000000F1 /* SetupGuideView.swift in Sources */,
+				A10000030000000000000001 /* CandidateBarView.swift in Sources (App) */,
+				A10000040000000000000001 /* SmoothKeyboardCanvasView.swift in Sources (App) */,
+				B10002000000000000000001 /* KeyboardTheme.swift in Sources (App) */,
+				B10003000000000000000001 /* ExpandedCandidatePanelView.swift in Sources (App) */,
+				B10004000000000000000001 /* SymbolCatalog.swift in Sources (App) */,
+				B10005000000000000000001 /* SymbolPanelView.swift in Sources (App) */,
+				B10006000000000000000001 /* KeyboardContainerView.swift in Sources (App) */,
+				B10007000000000000000001 /* KeyboardSessionDriver.swift in Sources (App) */,
+				B10008000000000000000001 /* KeyboardSettingsPanelView.swift in Sources (App) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000050000000000000001 /* Sources (Ext) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000070000000000000001 /* KeyboardViewController.swift in Sources (Ext) */,
+				A10000080000000000000001 /* CandidateBarView.swift in Sources (Ext) */,
+				A10000090000000000000001 /* SmoothKeyboardCanvasView.swift in Sources (Ext) */,
+				B10002000000000000000002 /* KeyboardTheme.swift in Sources (Ext) */,
+				B10003000000000000000002 /* ExpandedCandidatePanelView.swift in Sources (Ext) */,
+				B10004000000000000000002 /* SymbolCatalog.swift in Sources (Ext) */,
+				B10005000000000000000002 /* SymbolPanelView.swift in Sources (Ext) */,
+				B10006000000000000000002 /* KeyboardContainerView.swift in Sources (Ext) */,
+				B10007000000000000000002 /* KeyboardSessionDriver.swift in Sources (Ext) */,
+				B10008000000000000000002 /* KeyboardSettingsPanelView.swift in Sources (Ext) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A40000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000020000000000000001 /* SmoothKeyboardExtension */;
+			targetProxy = A40000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000010000000000000001 /* Debug (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AA0000020000000000000001 /* Release (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AA0000030000000000000001 /* Debug (App) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = SmoothInputApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dzdz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000040000000000000001 /* Release (App) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = SmoothInputApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dzdz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AA0000050000000000000001 /* Debug (Ext) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = SmoothKeyboardExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dzdz.Keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000060000000000000001 /* Release (Ext) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = SmoothKeyboardExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dzdz.Keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000010000000000000001 /* Build configuration list for PBXProject "SmoothInput" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000010000000000000001 /* Debug (Project) */,
+				AA0000020000000000000001 /* Release (Project) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000020000000000000001 /* Build configuration list for PBXNativeTarget "SmoothInput" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000030000000000000001 /* Debug (App) */,
+				AA0000040000000000000001 /* Release (App) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000030000000000000001 /* Build configuration list for PBXNativeTarget "SmoothKeyboardExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000050000000000000001 /* Debug (Ext) */,
+				AA0000060000000000000001 /* Release (Ext) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A80000030000000000000001 /* XCLocalSwiftPackageReference "Packages/SmoothInputCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SmoothInputCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A80000010000000000000001 /* SmoothInputCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A80000030000000000000001 /* XCLocalSwiftPackageReference "Packages/SmoothInputCore" */;
+			productName = SmoothInputCore;
+		};
+		A80000020000000000000001 /* SmoothInputCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A80000030000000000000001 /* XCLocalSwiftPackageReference "Packages/SmoothInputCore" */;
+			productName = SmoothInputCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}

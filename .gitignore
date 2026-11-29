@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Reverse Engineering / Proprietary Binaries (DO NOT COMMIT)
+*.apk
+*.dex
+*.so
+*.marisa
+raw_unzip/
+apktool_out/
+jadx_out/
+
+# Xcode / Swift Package Manager
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 評測報告（baseline.json 需提交）
+eval/reports/
+
+# 詞庫二進位檔：由 SwiftPM 建置外掛 LexiconBinaryPlugin 自 LexiconSource/lexicon.tsv 產生，不提交
+# （手動編譯請用 python3 -I tools/build_lexicon.py --bin-only，輸出至已忽略的 build/）
+lexicon.bin

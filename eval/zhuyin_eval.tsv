@@ -1,0 +1,1315 @@
+id	category	keys	expected	note
+exact-001	exact	ㄋㄧˊ	尼	len=1 score=-4.06
+exact-002	exact	ㄨㄢˋ	萬	len=1 score=-3.50
+exact-003	exact	ㄌㄧㄤˋ	量	len=1 score=-3.49
+exact-004	exact	ㄓㄢˇ	展	len=1 score=-3.37
+exact-005	exact	ㄅㄧㄝˊ	別	len=1 score=-3.44
+exact-006	exact	ㄗㄞˋ	在	len=1 score=-2.43
+exact-007	exact	ㄋㄥˊ	能	len=1 score=-2.84
+exact-008	exact	ㄉㄚˋ	大	len=1 score=-2.64
+exact-009	exact	ㄔㄤˋ	唱	len=1 score=-4.08
+exact-010	exact	ㄕˇ	使	len=1 score=-3.29
+exact-011	exact	ㄌㄨㄣˊ	輪	len=1 score=-4.31
+exact-012	exact	ㄏㄨㄢˇ	緩	len=1 score=-4.47
+exact-013	exact	ㄊㄧㄥˉㄑㄧˇ	聽起	len=2 score=-4.75
+exact-014	exact	ㄧˉㄏㄨㄟˇ	一會	len=2 score=-4.59
+exact-015	exact	ㄕㄤˋㄉㄧˋ	上帝	len=2 score=-4.59
+exact-016	exact	ㄈㄢˊㄓˊ	繁殖	len=2 score=-4.50
+exact-017	exact	ㄘㄞˊㄅㄨˋ	才不	len=2 score=-4.95
+exact-018	exact	ㄓㄨㄥˉㄧˉ	中醫	len=2 score=-4.78
+exact-019	exact	ㄕˋㄕˊ	事實	len=2 score=-3.72
+exact-020	exact	ㄋㄥˊㄈㄡˇ	能否	len=2 score=-4.61
+exact-021	exact	ㄍㄨˋㄩㄥˋ	雇用	len=2 score=-4.99
+exact-022	exact	ㄇㄧㄣˊㄧㄥˊ	民營	len=2 score=-4.50
+exact-023	exact	ㄒㄩㄣˊㄨㄣˋ	詢問	len=2 score=-4.58
+exact-024	exact	ㄌㄜˋㄑㄩˋ	樂趣	len=2 score=-4.70
+exact-025	exact	ㄅㄢˋㄍㄨㄥˉ	辦公	len=2 score=-4.15
+exact-026	exact	ㄏㄞˊㄧㄡˇ	還有	len=2 score=-3.49
+exact-027	exact	ㄈㄤˋㄒㄧㄚˋ	放下	len=2 score=-4.83
+exact-028	exact	ㄋㄧˇㄉㄜ˙	你的	len=2 score=-3.81
+exact-029	exact	ㄧˇㄐㄧㄥˉ	已經	len=2 score=-3.12
+exact-030	exact	ㄔㄥˊㄓㄣˋ	城鎮	len=2 score=-4.90
+exact-031	exact	ㄅㄚˉㄍㄜ˙	八個	len=2 score=-4.94
+exact-032	exact	ㄔㄥˊㄓㄤˇ	成長	len=2 score=-3.75
+exact-033	exact	ㄉㄧㄢˋㄉㄨㄥˋ	電動	len=2 score=-4.60
+exact-034	exact	ㄈㄢˇㄓㄥˋ	反正	len=2 score=-4.24
+exact-035	exact	ㄕˋㄐㄧㄝˋ	世界	len=2 score=-3.32
+exact-036	exact	ㄊㄢˇㄔㄥˊ	坦承	len=2 score=-4.97
+exact-037	exact	ㄋㄧㄢˋㄊㄡˊ	念頭	len=2 score=-4.88
+exact-038	exact	ㄓㄥˋㄉㄤˉ	正當	len=2 score=-4.77
+exact-039	exact	ㄔㄥˊㄉㄢˉ	承擔	len=2 score=-4.79
+exact-040	exact	ㄘㄞˇㄙㄜˋ	彩色	len=2 score=-4.81
+exact-041	exact	ㄐㄩˋㄊㄨㄢˊ	劇團	len=2 score=-4.56
+exact-042	exact	ㄗㄨㄛˋㄔㄥˊ	做成	len=2 score=-4.70
+exact-043	exact	ㄐㄧㄝˋㄧㄡˊ	藉由	len=2 score=-4.27
+exact-044	exact	ㄌㄧㄡˋㄋㄧㄢˊ	六年	len=2 score=-4.12
+exact-045	exact	ㄎㄠˇㄉㄜ˙	考的	len=2 score=-4.85
+exact-046	exact	ㄋㄧˇㄒㄧㄤˇ	你想	len=2 score=-4.76
+exact-047	exact	ㄔㄨㄤˋㄗㄨㄛˋ	創作	len=2 score=-3.76
+exact-048	exact	ㄇㄧˋㄇㄧˋ	秘密	len=2 score=-4.69
+exact-049	exact	ㄅㄨˋㄧˊ	不宜	len=2 score=-4.87
+exact-050	exact	ㄩˇㄓㄡˋ	宇宙	len=2 score=-4.41
+exact-051	exact	ㄗˋㄐㄧˇ	自己	len=2 score=-2.94
+exact-052	exact	ㄔㄥˊㄖㄣˊ	成人	len=2 score=-4.58
+exact-053	exact	ㄔㄨˉㄇㄧㄢˋ	出面	len=2 score=-4.68
+exact-054	exact	ㄏㄨㄟˉㄙㄜˋ	灰色	len=2 score=-4.99
+exact-055	exact	ㄒㄧㄠˇㄕㄨㄛˉ	小說	len=2 score=-4.14
+exact-056	exact	ㄑㄧㄢˉㄩㄝˉ	簽約	len=2 score=-4.79
+exact-057	exact	ㄒㄧˇㄞˋ	喜愛	len=2 score=-4.51
+exact-058	exact	ㄎㄜˉㄨㄟˉㄊㄜˋ	科威特	len=3 score=-4.33
+exact-059	exact	ㄐㄧㄡˋㄍㄨㄛˊㄊㄨㄢˊ	救國團	len=3 score=-4.88
+exact-060	exact	ㄍㄢˋㄕㄣˊㄇㄛ˙	幹什麼	len=3 score=-4.57
+exact-061	exact	ㄅㄨˋㄒㄧㄠˇㄒㄧㄣˉ	不小心	len=3 score=-4.48
+exact-062	exact	ㄙㄨㄛˇㄨㄟˋㄉㄜ˙	所謂的	len=3 score=-3.80
+exact-063	exact	ㄒㄧㄠˇㄕㄨㄛˉㄐㄧㄚˉ	小說家	len=3 score=-4.98
+exact-064	exact	ㄕˉㄇㄧㄥˊㄉㄜˊ	施明德	len=3 score=-4.89
+exact-065	exact	ㄐㄧㄣˉㄇㄚˇㄐㄧㄤˇ	金馬獎	len=3 score=-4.69
+exact-066	exact	ㄉㄨㄛˉㄕㄠˇㄑㄧㄢˊ	多少錢	len=3 score=-4.65
+exact-067	exact	ㄒㄧㄤˋㄅㄧˊㄔㄨㄥˊ	象鼻蟲	len=3 score=-4.40
+exact-068	exact	ㄌㄨˋㄧㄣˉㄉㄞˋ	錄音帶	len=3 score=-4.63
+exact-069	exact	ㄅㄨˋㄧˉㄧㄤˋ	不一樣	len=3 score=-3.92
+exact-070	exact	ㄧˋㄏㄨㄟˊㄕˋ	一回事	len=3 score=-4.73
+exact-071	exact	ㄏㄞˊㄋㄥˊㄍㄡˋ	還能夠	len=3 score=-4.96
+exact-072	exact	ㄒㄧㄤˉㄙˉㄕㄨˋ	相思樹	len=3 score=-4.90
+exact-073	exact	ㄊㄞˊㄨㄢˉㄖㄣˊ	台灣人	len=3 score=-3.80
+exact-074	exact	ㄏㄠˇㄩㄥˋㄉㄜ˙	好用的	len=3 score=-4.92
+exact-075	exact	ㄐㄧˊㄕˇㄕˋ	即使是	len=3 score=-4.54
+exact-076	exact	ㄏㄠˇㄅㄨˋㄏㄠˇ	好不好	len=3 score=-4.23
+exact-077	exact	ㄋㄢˊㄓㄨˇㄐㄧㄠˇ	男主角	len=3 score=-4.88
+exact-078	exact	ㄊㄧㄥˉㄑㄧˇㄌㄞˊ	聽起來	len=3 score=-4.32
+exact-079	exact	ㄉㄚˋㄈㄚˇㄍㄨㄢˉ	大法官	len=3 score=-3.91
+exact-080	exact	ㄅㄠˇㄕㄡˇㄆㄞˋ	保守派	len=3 score=-4.82
+exact-081	exact	ㄓㄨㄥˉㄨㄣˊㄗˋ	中文字	len=3 score=-4.64
+exact-082	exact	ㄙㄨˉㄐㄧㄢˋㄏㄜˊ	蘇建和	len=3 score=-4.87
+exact-083	exact	ㄒㄧㄣˉㄐㄧㄚˉㄆㄛˉ	新加坡	len=3 score=-3.83
+exact-084	exact	ㄏㄨㄟˋㄧˋㄕˋ	會議室	len=3 score=-4.73
+exact-085	exact	ㄙㄨㄟˉㄖㄢˊㄧㄡˇ	雖然有	len=3 score=-4.62
+exact-086	exact	ㄨˊㄙㄨㄛˇㄨㄟˋ	無所謂	len=3 score=-4.74
+exact-087	exact	ㄗㄞˋㄓㄜˋㄌㄧˇ	在這裡	len=3 score=-4.03
+exact-088	exact	ㄧˋㄎㄞˉㄕˇ	一開始	len=3 score=-4.00
+exact-089	exact	ㄐㄧㄢˋㄓㄨˊㄨˋ	建築物	len=3 score=-4.02
+exact-090	exact	ㄧˊㄓㄣˋㄓㄣˋ	一陣陣	len=3 score=-4.95
+exact-091	exact	ㄍㄜˋㄒㄧㄢˋㄕˋ	各縣市	len=3 score=-4.55
+exact-092	exact	ㄌㄨㄛˊㄈㄨˊㄍㄨㄥˉ	羅浮宮	len=3 score=-4.98
+exact-093	exact	ㄍㄨㄥˉㄨˋㄖㄣˊㄩㄢˊ	公務人員	len=4 score=-3.93
+exact-094	exact	ㄧˉㄌㄨㄛˋㄑㄧㄢˉㄓㄤˋ	一落千丈	len=4 score=-4.95
+exact-095	exact	ㄖˋㄔㄤˊㄕㄥˉㄏㄨㄛˊ	日常生活	len=4 score=-4.22
+exact-096	exact	ㄈㄨˋㄇㄧˋㄕㄨˉㄓㄤˇ	副秘書長	len=4 score=-4.48
+exact-097	exact	ㄖˋㄅㄣˇㄌㄧㄠˋㄌㄧˇ	日本料理	len=4 score=-4.89
+exact-098	exact	ㄧˉㄨㄤˋㄨˊㄐㄧˋ	一望無際	len=4 score=-4.97
+exact-099	exact	ㄙㄢˉㄈㄣˉㄓˉㄧˉ	三分之一	len=4 score=-3.92
+exact-100	exact	ㄐㄧˋㄌㄨˋㄒㄧㄚˋㄌㄞˊ	記錄下來	len=4 score=-4.55
+exact-101	exact	ㄖㄣˇㄨˊㄎㄜˇㄖㄣˇ	忍無可忍	len=4 score=-4.85
+exact-102	exact	ㄊㄡˉㄍㄨㄥˉㄐㄧㄢˇㄌㄧㄠˋ	偷工減料	len=4 score=-4.75
+exact-103	exact	ㄩˇㄓㄨㄥˋㄅㄨˋㄊㄨㄥˊ	與眾不同	len=4 score=-4.51
+exact-104	exact	ㄓㄨㄥˉㄋㄢˊㄇㄟˇㄓㄡˉ	中南美洲	len=4 score=-4.91
+exact-105	exact	ㄍㄨㄤˇㄅㄛˉㄉㄧㄢˋㄕˋ	廣播電視	len=4 score=-4.60
+exact-106	exact	ㄑㄩㄢˊㄍㄨㄛˊㄍㄜˋㄉㄧˋ	全國各地	len=4 score=-4.71
+exact-107	exact	ㄑㄧㄢˊㄙㄨㄛˇㄨㄟˋㄧㄡˇ	前所未有	len=4 score=-4.40
+exact-108	exact	ㄕㄥˉㄔㄢˇㄍㄨㄛˋㄔㄥˊ	生產過程	len=4 score=-4.85
+exact-109	exact	ㄓㄨㄥˉㄒㄧㄠˇㄑㄧˋㄧㄝˋ	中小企業	len=4 score=-3.89
+exact-110	exact	ㄓˊㄉㄜˊㄧˋㄊㄧˊ	值得一提	len=4 score=-4.82
+exact-111	exact	ㄉㄨㄢˋㄓㄤˉㄑㄩˇㄧˋ	斷章取義	len=4 score=-4.88
+exact-112	exact	ㄓㄨㄛˉㄐㄧㄣˉㄐㄧㄢˋㄓㄡˇ	捉襟見肘	len=4 score=-4.99
+exact-113	exact	ㄍㄨㄥˉㄐㄧㄚˉㄐㄧˉㄍㄨㄢˉ	公家機關	len=4 score=-4.89
+exact-114	exact	ㄧˉㄋㄧㄢˊㄙˋㄐㄧˋ	一年四季	len=4 score=-4.95
+exact-115	exact	ㄏㄚˉㄌㄧˋㄅㄛˉㄊㄜˋ	哈利波特	len=4 score=-4.79
+exact-116	exact	ㄘㄚˉㄕㄣˉㄦˊㄍㄨㄛˋ	擦身而過	len=4 score=-4.91
+exact-117	exact	ㄊㄨˊㄨㄣˊㄅㄧㄥˋㄇㄠˋ	圖文並茂	len=4 score=-4.97
+exact-118	exact	ㄧˋㄕㄨˋㄒㄩㄝˊㄩㄢˋ	藝術學院	len=4 score=-4.69
+exact-119	exact	ㄐㄧˊㄓㄨㄟˉㄉㄨㄥˋㄨˋ	脊椎動物	len=4 score=-4.80
+exact-120	exact	ㄕˉㄈㄢˋㄉㄚˋㄒㄩㄝˊ	師範大學	len=4 score=-4.57
+exact-121	exact	ㄧˋㄧㄥˋㄐㄩˋㄑㄩㄢˊ	一應俱全	len=4 score=-4.89
+exact-122	exact	ㄍㄨㄢˉㄍㄨㄤˉㄕˋㄧㄝˋ	觀光事業	len=4 score=-4.71
+exact-123	exact	ㄓㄥˋㄓˋㄐㄧㄥˉㄐㄧˋ	政治經濟	len=4 score=-4.89
+exact-124	exact	ㄅㄨˋㄎㄜˇㄏㄨㄛˋㄑㄩㄝˉ	不可或缺	len=4 score=-4.26
+exact-125	exact	ㄕˋㄇㄨˋㄧˇㄉㄞˋ	拭目以待	len=4 score=-4.69
+exact-126	exact	ㄨㄟˋㄕㄥˉㄕㄨˇㄓㄤˇ	衛生署長	len=4 score=-4.67
+exact-127	exact	ㄍㄠˉㄉㄥˇㄈㄚˇㄩㄢˋ	高等法院	len=4 score=-4.69
+exact-128	exact	ㄗˋㄧㄡˊㄓㄨˇㄧˋ	自由主義	len=4 score=-4.33
+exact-129	exact	ㄅㄞˇㄎㄜˉㄑㄩㄢˊㄕㄨˉ	百科全書	len=4 score=-4.63
+exact-130	exact	ㄅㄧㄠˇㄒㄧㄢˋㄔㄨˉㄌㄞˊ	表現出來	len=4 score=-4.36
+abbrev-001	abbrev	ㄦㄋ	二年	rank=1/4
+abbrev-002	abbrev	ㄏㄆ	活潑	rank=3/84
+abbrev-003	abbrev	ㄩㄑ	與其	rank=3/72
+abbrev-004	abbrev	ㄗㄕ	總是	rank=1/123
+abbrev-005	abbrev	ㄧㄗ	演奏	rank=2/110
+abbrev-006	abbrev	ㄦㄖ	二日	rank=1/5
+abbrev-007	abbrev	ㄢㄑ	安全	rank=1/9
+abbrev-008	abbrev	ㄅㄌ	部落	rank=2/225
+abbrev-009	abbrev	ㄈㄑ	發起	rank=3/123
+abbrev-010	abbrev	ㄇㄏ	漫畫	rank=1/116
+abbrev-011	abbrev	ㄧㄊ	研討	rank=3/145
+abbrev-012	abbrev	ㄘㄍ	參觀	rank=1/56
+abbrev-013	abbrev	ㄧㄘ	隱藏	rank=3/93
+abbrev-014	abbrev	ㄔㄍ	超過	rank=2/114
+abbrev-015	abbrev	ㄉㄏ	都會	rank=3/228
+abbrev-016	abbrev	ㄅㄎ	不堪	rank=3/97
+abbrev-017	abbrev	ㄓㄔ	正常	rank=3/186
+abbrev-018	abbrev	ㄇㄘ	沒錯	rank=3/56
+abbrev-019	abbrev	ㄏㄩ	呼籲	rank=1/112
+abbrev-020	abbrev	ㄖㄌ	人類	rank=1/49
+abbrev-021	abbrev	ㄇㄩ	命運	rank=2/73
+abbrev-022	abbrev	ㄩㄓ	院長	rank=1/77
+abbrev-023	abbrev	ㄩㄋ	越南	rank=1/29
+abbrev-024	abbrev	ㄊㄗ	他在	rank=2/144
+abbrev-025	abbrev	ㄗㄩ	資源	rank=1/51
+abbrev-026	abbrev	ㄧㄋ	印尼	rank=3/60
+abbrev-027	abbrev	ㄕㄑ	事情	rank=1/215
+abbrev-028	abbrev	ㄙㄌ	私立	rank=3/92
+abbrev-029	abbrev	ㄢㄌ	案例	rank=1/15
+abbrev-030	abbrev	ㄦㄦ	二二	rank=1/2
+abbrev-031	abbrev	ㄩㄕ	於是	rank=1/109
+abbrev-032	abbrev	ㄊㄆ	太平	rank=3/71
+abbrev-033	abbrev	ㄉㄅ	都不	rank=2/205
+abbrev-034	abbrev	ㄈㄌ	法令	rank=3/180
+abbrev-035	abbrev	ㄅㄘ	彼此	rank=2/59
+abbrev-036	abbrev	ㄘㄏ	詞彙	rank=2/74
+abbrev-037	abbrev	ㄢㄨ	安慰	rank=1/8
+abbrev-038	abbrev	ㄊㄅ	台北	rank=1/159
+abbrev-039	abbrev	ㄗㄖ	責任	rank=2/46
+abbrev-040	abbrev	ㄑㄕ	確實	rank=3/227
+abbrev-041	abbrev	ㄎㄉ	肯定	rank=2/177
+abbrev-042	abbrev	ㄍㄩ	公園	rank=1/122
+abbrev-043	abbrev	ㄨㄇ	外面	rank=3/98
+abbrev-044	abbrev	ㄅㄔ	不出	rank=3/162
+abbrev-045	abbrev	ㄐㄖ	加入	rank=2/137
+abbrev-046	abbrev	ㄐㄐㄏ	經建會	rank=2/10
+abbrev-047	abbrev	ㄗㄧㄑ	在一起	rank=1/5
+abbrev-048	abbrev	ㄅㄓㄩ	不致於	rank=1/5
+abbrev-049	abbrev	ㄌㄏㄅ	聯合報	rank=1/4
+abbrev-050	abbrev	ㄓㄏㄒ	智慧型	rank=2/5
+abbrev-051	abbrev	ㄏㄕㄗ	紅十字	rank=2/4
+abbrev-052	abbrev	ㄑㄍㄙ	區公所	rank=1/1
+abbrev-053	abbrev	ㄐㄒㄌ	靜下來	rank=2/20
+abbrev-054	abbrev	ㄈㄍㄙ	分公司	rank=1/2
+abbrev-055	abbrev	ㄕㄐㄕ	實際上	rank=2/19
+abbrev-056	abbrev	ㄅㄏㄖ	被害人	rank=1/4
+abbrev-057	abbrev	ㄊㄏㄉ	體會到	rank=1/3
+abbrev-058	abbrev	ㄅㄉㄔ	不動產	rank=1/3
+abbrev-059	abbrev	ㄌㄐㄘ	連接詞	rank=1/2
+abbrev-060	abbrev	ㄏㄌㄒ	花蓮縣	rank=1/10
+abbrev-061	abbrev	ㄅㄘㄗ	不存在	rank=1/3
+abbrev-062	abbrev	ㄏㄅㄏ	好不好	rank=2/8
+abbrev-063	abbrev	ㄍㄧㄕ	供應商	rank=1/11
+abbrev-064	abbrev	ㄐㄕㄋ	幾十年	rank=1/5
+abbrev-065	abbrev	ㄏㄩㄍ	會員國	rank=1/1
+abbrev-066	abbrev	ㄊㄅㄉ	聽不懂	rank=2/9
+abbrev-067	abbrev	ㄌㄕㄅ	六十八	rank=1/7
+abbrev-068	abbrev	ㄕㄑㄖ	十七日	rank=1/4
+abbrev-069	abbrev	ㄕㄓㄧ	甚至有	rank=1/4
+abbrev-070	abbrev	ㄏㄌㄏ	很厲害	rank=2/5
+abbrev-071	abbrev	ㄉㄉㄕ	到底是	rank=2/24
+abbrev-072	abbrev	ㄕㄩㄌ	使用率	rank=1/7
+abbrev-073	abbrev	ㄐㄖㄧ	金融業	rank=1/6
+abbrev-074	abbrev	ㄍㄓㄒ	國中小	rank=1/5
+abbrev-075	abbrev	ㄧㄅㄈ	一部分	rank=1/2
+abbrev-076	abbrev	ㄍㄍㄐ	觀光局	rank=1/12
+abbrev-077	abbrev	ㄉㄐㄕ	董監事	rank=2/12
+abbrev-078	abbrev	ㄐㄅㄕ	基本上	rank=1/19
+abbrev-079	abbrev	ㄒㄉㄩ	相當於	rank=1/8
+abbrev-080	abbrev	ㄔㄕㄇ	程式碼	rank=1/4
+abbrev-081	abbrev	ㄡㄓㄖ	歐洲人	rank=1/1
+abbrev-082	abbrev	ㄖㄍㄋ	如果能	rank=1/3
+abbrev-083	abbrev	ㄊㄐㄒ	條件下	rank=1/8
+abbrev-084	abbrev	ㄕㄐㄉ	時間點	rank=2/9
+abbrev-085	abbrev	ㄙㄕㄉ	四十多	rank=2/8
+abbrev-086	abbrev	ㄧㄐㄅ	一九八	rank=1/12
+abbrev-087	abbrev	ㄕㄌㄏ	十六號	rank=1/7
+abbrev-088	abbrev	ㄕㄔㄕ	市場上	rank=1/3
+abbrev-089	abbrev	ㄒㄑㄨ	星期五	rank=1/3
+abbrev-090	abbrev	ㄓㄑㄐ	中秋節	rank=1/5
+abbrev-091	abbrev	ㄧㄧㄐㄑ	一應俱全	rank=1/1
+abbrev-092	abbrev	ㄘㄧㄖㄩ	從業人員	rank=1/1
+abbrev-093	abbrev	ㄅㄐㄙㄊ	巴基斯坦	rank=1/1
+abbrev-094	abbrev	ㄓㄧㄉㄒ	中央大學	rank=1/1
+abbrev-095	abbrev	ㄔㄕㄕㄐ	程式設計	rank=1/1
+abbrev-096	abbrev	ㄅㄙㄌㄋ	巴塞隆納	rank=1/2
+abbrev-097	abbrev	ㄍㄈㄧㄒ	股份有限	rank=1/2
+abbrev-098	abbrev	ㄉㄌㄓㄘ	大陸政策	rank=1/1
+abbrev-099	abbrev	ㄨㄐㄨㄌ	網際網路	rank=1/1
+abbrev-100	abbrev	ㄐㄌㄆㄌ	紀錄片裡	rank=1/1
+abbrev-101	abbrev	ㄏㄐㄨㄖ	環境污染	rank=1/2
+abbrev-102	abbrev	ㄐㄌㄑㄌ	建立起來	rank=1/2
+abbrev-103	abbrev	ㄧㄐㄍㄇ	菸酒公賣	rank=1/1
+abbrev-104	abbrev	ㄓㄓㄐㄐ	政治經濟	rank=2/5
+abbrev-105	abbrev	ㄋㄐㄌㄍ	尼加拉瓜	rank=1/1
+abbrev-106	abbrev	ㄅㄕㄒㄨ	博士學位	rank=1/1
+abbrev-107	abbrev	ㄓㄌㄊㄐ	嶄露頭角	rank=1/2
+abbrev-108	abbrev	ㄌㄌㄋㄉ	六零年代	rank=1/1
+abbrev-109	abbrev	ㄍㄓㄖㄩ	公職人員	rank=1/1
+abbrev-110	abbrev	ㄓㄏㄖㄇ	中華人民	rank=1/1
+abbrev-111	abbrev	ㄧㄕㄓㄐ	一時之間	rank=1/1
+abbrev-112	abbrev	ㄧㄕㄓㄕ	有識之士	rank=1/1
+abbrev-113	abbrev	ㄏㄅㄍㄩ	河濱公園	rank=1/1
+abbrev-114	abbrev	ㄍㄐㄅㄓ	國際標準	rank=1/2
+abbrev-115	abbrev	ㄗㄩㄏㄕ	資源回收	rank=1/1
+abbrev-116	abbrev	ㄋㄒㄓㄧ	女性主義	rank=1/1
+abbrev-117	abbrev	ㄏㄉㄓㄒ	活動中心	rank=1/1
+abbrev-118	abbrev	ㄏㄑㄏㄘ	何去何從	rank=1/1
+abbrev-119	abbrev	ㄕㄒㄐㄎ	身心健康	rank=1/1
+abbrev-120	abbrev	ㄌㄕㄒㄒ	來勢洶洶	rank=1/1
+abbrev-121	abbrev	ㄧㄕㄓㄋ	有生之年	rank=1/1
+abbrev-122	abbrev	ㄍㄌㄒㄒ	公立學校	rank=1/1
+abbrev-123	abbrev	ㄨㄕㄕㄓ	衛生署長	rank=1/1
+abbrev-124	abbrev	ㄒㄨㄐㄓ	新聞局長	rank=1/2
+abbrev-125	abbrev	ㄒㄕㄙㄙ	刑事訴訟	rank=1/1
+abbrev-126	abbrev	ㄅㄐㄑㄌ	比較起來	rank=1/1
+abbrev-127	abbrev	ㄉㄌㄍㄙ	電力公司	rank=1/1
+abbrev-128	abbrev	ㄒㄓㄔㄈ	行政處分	rank=1/1
+abbrev-129	abbrev	ㄧㄙㄅㄊ	有所不同	rank=1/4
+abbrev-130	abbrev	ㄎㄐㄉㄒ	科技大學	rank=1/1
+tone_error-001	tone_error	ㄗˋㄒㄧㄣˇㄒㄧㄣˉ	自信心	第2音節 ˋ→ˇ
+tone_error-002	tone_error	ㄑㄩˊㄔㄨˋ	去處	第1音節 ˋ→ˊ
+tone_error-003	tone_error	ㄜˉㄇㄧˊㄊㄨㄛˊㄈㄛˉ	阿彌陀佛	第4音節 ˊ→ˉ
+tone_error-004	tone_error	ㄍㄨㄛˊㄏㄨㄟˊ	國會	第2音節 ˋ→ˊ
+tone_error-005	tone_error	ㄨˊㄑㄩㄥˋ	無窮	第2音節 ˊ→ˋ
+tone_error-006	tone_error	ㄨㄟˇㄕㄥˉㄕㄨˇ	衛生署	第1音節 ˋ→ˇ
+tone_error-007	tone_error	ㄨˋㄗˊ	物資	第2音節 ˉ→ˊ
+tone_error-008	tone_error	ㄎㄜˉㄒㄩㄝˇㄩㄢˋ	科學院	第2音節 ˊ→ˇ
+tone_error-009	tone_error	ㄕˊㄩㄝˊ	十月	第2音節 ˋ→ˊ
+tone_error-010	tone_error	ㄐㄩˋㄊㄨㄢˉ	劇團	第2音節 ˊ→ˉ
+tone_error-011	tone_error	ㄧˋㄐㄧㄚˇㄖㄣˊ	一家人	第2音節 ˉ→ˇ
+tone_error-012	tone_error	ㄍㄨㄥˊㄕㄜˋ	公社	第1音節 ˉ→ˊ
+tone_error-013	tone_error	ㄧㄠˇㄐㄧˊ	邀集	第1音節 ˉ→ˇ
+tone_error-014	tone_error	ㄋㄢˇㄌㄨˋ	南路	第1音節 ˊ→ˇ
+tone_error-015	tone_error	ㄐㄧㄝˊㄑㄧㄥˊ	節慶	第2音節 ˋ→ˊ
+tone_error-016	tone_error	ㄧㄡˊㄅㄧㄝˊㄩˊ	有別於	第1音節 ˇ→ˊ
+tone_error-017	tone_error	ㄘˋㄧˉ	此一	第1音節 ˇ→ˋ
+tone_error-018	tone_error	ㄧˊㄐㄧˊ	亦即	第1音節 ˋ→ˊ
+tone_error-019	tone_error	ㄓㄨㄤˉㄗˋ	莊子	第2音節 ˇ→ˋ
+tone_error-020	tone_error	ㄍㄨㄤˉㄉㄧㄝˊㄐㄧˊ	光碟機	第3音節 ˉ→ˊ
+tone_error-021	tone_error	ㄌㄠˇㄅㄢˊ	老闆	第2音節 ˇ→ˊ
+tone_error-022	tone_error	ㄧㄤˋㄏㄤˊ	央行	第1音節 ˉ→ˋ
+tone_error-023	tone_error	ㄅㄞˊㄆㄧˋㄕㄨˉ	白皮書	第2音節 ˊ→ˋ
+tone_error-024	tone_error	ㄧˊㄒㄧㄤˊ	一項	第2音節 ˋ→ˊ
+tone_error-025	tone_error	ㄏㄨㄛˇㄉㄜˊ	獲得	第1音節 ˋ→ˇ
+tone_error-026	tone_error	ㄩㄥˋㄉㄧㄢˊ	用電	第2音節 ˋ→ˊ
+tone_error-027	tone_error	ㄉㄨㄥˇㄨˊ	東吳	第1音節 ˉ→ˇ
+tone_error-028	tone_error	ㄏㄨㄚˉㄕˇㄐㄧㄢˉ	花時間	第2音節 ˊ→ˇ
+tone_error-029	tone_error	ㄉㄤˇㄢˊ	檔案	第2音節 ˋ→ˊ
+tone_error-030	tone_error	ㄖㄣˇㄗㄞˋ	人在	第1音節 ˊ→ˇ
+tone_error-031	tone_error	ㄓㄨˇㄊㄧˋ	主題	第2音節 ˊ→ˋ
+tone_error-032	tone_error	ㄉㄨˉㄏㄨㄟˋㄑㄩˋ	都會區	第3音節 ˉ→ˋ
+tone_error-033	tone_error	ㄔㄚˊㄅㄨˋㄉㄨㄛˉ	差不多	第1音節 ˋ→ˊ
+tone_error-034	tone_error	ㄦˇㄧㄡˇ	而有	第1音節 ˊ→ˇ
+tone_error-035	tone_error	ㄍㄨㄛˊㄐㄧˇㄕˋㄔㄤˇ	國際市場	第2音節 ˋ→ˇ
+tone_error-036	tone_error	ㄎㄨㄥˉㄓㄨㄥˊ	空中	第2音節 ˉ→ˊ
+tone_error-037	tone_error	ㄅㄟˉㄐㄩˉ	悲劇	第2音節 ˋ→ˉ
+tone_error-038	tone_error	ㄒㄧㄚˋㄧˋㄉㄞˋ	下一代	第2音節 ˊ→ˋ
+tone_error-039	tone_error	ㄨㄟˇㄩㄢˉ	委員	第2音節 ˊ→ˉ
+tone_error-040	tone_error	ㄧˇㄈㄤˉㄇㄧㄢˋ	一方面	第1音節 ˋ→ˇ
+tone_error-041	tone_error	ㄐㄩㄢˉㄎㄨㄢˋ	捐款	第2音節 ˇ→ˋ
+tone_error-042	tone_error	ㄓㄨㄥˇㄅㄨˋ	中部	第1音節 ˉ→ˇ
+tone_error-043	tone_error	ㄗˊㄐㄧㄣˉ	資金	第1音節 ˉ→ˊ
+tone_error-044	tone_error	ㄏㄨㄛˇㄔㄜˉㄓㄢˇ	火車站	第3音節 ˋ→ˇ
+tone_error-045	tone_error	ㄊㄞˊㄧㄚˇ	泰雅	第1音節 ˋ→ˊ
+tone_error-046	tone_error	ㄍㄨˋㄕˉ	故事	第2音節 ˋ→ˉ
+tone_error-047	tone_error	ㄧˋㄎㄞˋ	一開	第2音節 ˉ→ˋ
+tone_error-048	tone_error	ㄇㄟˇㄕㄨˊㄒㄧˋ	美術系	第2音節 ˋ→ˊ
+tone_error-049	tone_error	ㄖㄨˊㄏㄨㄛˉㄖㄨˊㄊㄨˊ	如火如荼	第2音節 ˇ→ˉ
+tone_error-050	tone_error	ㄑㄧㄚˋㄉㄠˇㄏㄠˇㄔㄨˋ	恰到好處	第2音節 ˋ→ˇ
+tone_error-051	tone_error	ㄗㄞˇㄏㄞˋ	災害	第1音節 ˉ→ˇ
+tone_error-052	tone_error	ㄉㄞˋㄅㄧㄠˇㄊㄨㄢˉ	代表團	第3音節 ˊ→ˉ
+tone_error-053	tone_error	ㄕˋㄨˇㄨㄢˋ	十五萬	第1音節 ˊ→ˋ
+tone_error-054	tone_error	ㄔㄨㄥˊㄉㄧㄢˋ	充電	第1音節 ˉ→ˊ
+tone_error-055	tone_error	ㄌㄧㄢˊㄉㄞˊ	連帶	第2音節 ˋ→ˊ
+tone_error-056	tone_error	ㄒㄧㄣˉㄨㄣˋㄐㄩˊ	新聞局	第2音節 ˊ→ˋ
+tone_error-057	tone_error	ㄨㄣˊㄐㄩㄢˋ	問卷	第1音節 ˋ→ˊ
+tone_error-058	tone_error	ㄐㄧㄢˊㄆㄢˊ	鍵盤	第1音節 ˋ→ˊ
+tone_error-059	tone_error	ㄋㄨㄥˇㄏㄡˋ	濃厚	第1音節 ˊ→ˇ
+tone_error-060	tone_error	ㄏㄨㄥˉㄕˊㄗˋㄏㄨㄟˋ	紅十字會	第1音節 ˊ→ˉ
+tone_error-061	tone_error	ㄒㄩㄢˋㄅㄨˋ	宣布	第1音節 ˉ→ˋ
+tone_error-062	tone_error	ㄔㄨㄥˉㄒㄧㄣˉ	重新	第1音節 ˊ→ˉ
+tone_error-063	tone_error	ㄧˉㄉㄚˋㄗㄠˉ	一大早	第3音節 ˇ→ˉ
+tone_error-064	tone_error	ㄅㄠˇㄑㄩㄢˇ	保全	第2音節 ˊ→ˇ
+tone_error-065	tone_error	ㄐㄧㄠˋㄊㄨㄥˉㄢˉㄑㄩㄢˊ	交通安全	第1音節 ˉ→ˋ
+tone_error-066	tone_error	ㄇㄧˋㄇㄧˇ	秘密	第2音節 ˋ→ˇ
+tone_error-067	tone_error	ㄓㄜˊㄈㄤˉ	這方	第1音節 ˋ→ˊ
+tone_error-068	tone_error	ㄕㄢˋㄐㄧㄢˇ	刪減	第1音節 ˉ→ˋ
+tone_error-069	tone_error	ㄌㄧㄥˋㄧˊㄓㄨㄥˇ	另一種	第2音節 ˋ→ˊ
+tone_error-070	tone_error	ㄌㄟˋㄅㄧㄝˇ	類別	第2音節 ˊ→ˇ
+tone_error-071	tone_error	ㄈㄣˇㄕㄡˇ	分手	第1音節 ˉ→ˇ
+tone_error-072	tone_error	ㄔㄤˋㄑㄧˊ	長期	第1音節 ˊ→ˋ
+tone_error-073	tone_error	ㄕㄣˇㄔㄚˊㄏㄨㄟˊ	審查會	第3音節 ˋ→ˊ
+tone_error-074	tone_error	ㄌㄧㄡˋㄉㄧㄢˊ	六點	第2音節 ˇ→ˊ
+tone_error-075	tone_error	ㄐㄩㄝˉㄉㄨㄟˋ	絕對	第1音節 ˊ→ˉ
+tone_error-076	tone_error	ㄏㄨㄟˉㄊㄞˊ	回台	第1音節 ˊ→ˉ
+tone_error-077	tone_error	ㄕˋㄐㄧㄝˋㄐㄧㄥˊㄐㄧˋ	世界經濟	第3音節 ˉ→ˊ
+tone_error-078	tone_error	ㄌㄧㄣˊㄕㄨˉㄏㄠˉ	林書豪	第3音節 ˊ→ˉ
+tone_error-079	tone_error	ㄘㄢˊㄙㄞˋ	參賽	第1音節 ˉ→ˊ
+tone_error-080	tone_error	ㄇㄧㄥˊㄌㄧㄝˋㄑㄧㄢˊㄇㄠˉ	名列前茅	第4音節 ˊ→ˉ
+tone_error-081	tone_error	ㄧㄝˊㄏㄠˇ	也好	第1音節 ˇ→ˊ
+tone_error-082	tone_error	ㄙㄢˉㄉㄨˇㄊㄨㄥˉㄍㄨㄛˋ	三讀通過	第2音節 ˊ→ˇ
+tone_error-083	tone_error	ㄔㄜˊㄉㄧˇ	徹底	第1音節 ˋ→ˊ
+tone_error-084	tone_error	ㄅㄨˊㄊㄞˇㄏㄠˇ	不太好	第2音節 ˋ→ˇ
+tone_error-085	tone_error	ㄉㄠˋㄕˇ	到時	第2音節 ˊ→ˇ
+tone_error-086	tone_error	ㄐㄧㄚˋㄓˋ	價值	第2音節 ˊ→ˋ
+tone_error-087	tone_error	ㄈㄤˉㄍㄨㄥˋㄔˇ	方公尺	第2音節 ˉ→ˋ
+tone_error-088	tone_error	ㄏㄜˊㄌㄧˇㄏㄨㄚˊ	合理化	第3音節 ˋ→ˊ
+tone_error-089	tone_error	ㄧˊㄨㄟˇ	一位	第2音節 ˋ→ˇ
+tone_error-090	tone_error	ㄓㄨㄥˇㄏㄨㄚˊㄉㄧㄢˋㄒㄧㄣˋ	中華電信	第1音節 ˉ→ˇ
+tone_error-091	tone_error	ㄈㄢˋㄉㄧㄢˉ	飯店	第2音節 ˋ→ˉ
+tone_error-092	tone_error	ㄧˇㄗㄨˇ	一組	第1音節 ˋ→ˇ
+tone_error-093	tone_error	ㄨㄟˊㄕㄥˉㄙㄨㄛˇ	衛生所	第1音節 ˋ→ˊ
+tone_error-094	tone_error	ㄚˉㄙˇㄆㄧˉㄌㄧㄥˊ	阿斯匹靈	第2音節 ˉ→ˇ
+tone_error-095	tone_error	ㄎㄜˋㄐㄧˋ	科技	第1音節 ˉ→ˋ
+tone_error-096	tone_error	ㄅㄨˋㄏㄠˇㄧˋㄙˊ	不好意思	第4音節 ˋ→ˊ
+tone_error-097	tone_error	ㄨˇㄈㄣˋㄓˉㄧˉ	五分之一	第2音節 ˉ→ˋ
+tone_error-098	tone_error	ㄦˊㄅㄨˉ	而不	第2音節 ˊ→ˉ
+tone_error-099	tone_error	ㄍㄜˊㄘˊ	歌詞	第1音節 ˉ→ˊ
+tone_error-100	tone_error	ㄎㄠˉㄕㄤˋ	考上	第1音節 ˇ→ˉ
+tone_error-101	tone_error	ㄒㄧㄢˉㄨㄟˉ	纖維	第2音節 ˊ→ˉ
+tone_error-102	tone_error	ㄐㄧㄢˋㄉㄧㄥˇ	鑑定	第2音節 ˋ→ˇ
+tone_error-103	tone_error	ㄧˇㄧㄡˋ	已有	第2音節 ˇ→ˋ
+tone_error-104	tone_error	ㄒㄧㄥˉㄒㄧㄥˊㄙㄜˋㄙㄜˋ	形形色色	第1音節 ˊ→ˉ
+tone_error-105	tone_error	ㄌㄧㄡˊㄒㄧㄚˋㄌㄞˉ	留下來	第3音節 ˊ→ˉ
+tone_error-106	tone_error	ㄌㄢˊㄙㄜˉ	藍色	第2音節 ˋ→ˉ
+tone_error-107	tone_error	ㄌㄧㄣˋㄐㄩˉ	鄰居	第1音節 ˊ→ˋ
+tone_error-108	tone_error	ㄋㄢˊㄉㄜˉ	難得	第2音節 ˊ→ˉ
+tone_error-109	tone_error	ㄕㄡˊㄏㄨㄛˋ	收穫	第1音節 ˉ→ˊ
+tone_error-110	tone_error	ㄌㄧˇㄔㄥˉㄅㄟˉ	里程碑	第2音節 ˊ→ˉ
+tone_error-111	tone_error	ㄒㄧㄤˉㄔㄨˋ	相處	第2音節 ˇ→ˋ
+tone_error-112	tone_error	ㄇㄡˊㄓㄨㄥˇ	某種	第1音節 ˇ→ˊ
+tone_error-113	tone_error	ㄗㄨㄟˋㄓㄨㄥˇ	最重	第2音節 ˋ→ˇ
+tone_error-114	tone_error	ㄧˇㄉㄚˋㄗㄠˇ	一大早	第1音節 ˊ→ˇ
+tone_error-115	tone_error	ㄒㄧˊㄖˉ	昔日	第2音節 ˋ→ˉ
+tone_error-116	tone_error	ㄐㄧㄢˊㄕㄠˇ	減少	第1音節 ˇ→ˊ
+tone_error-117	tone_error	ㄕㄜˇㄑㄩˉ	社區	第1音節 ˋ→ˇ
+tone_error-118	tone_error	ㄌㄧㄥˉㄏㄨㄣˊ	靈魂	第1音節 ˊ→ˉ
+tone_error-119	tone_error	ㄊㄡˋㄊㄧㄠˊㄒㄧㄣˉㄨㄣˊ	頭條新聞	第1音節 ˊ→ˋ
+tone_error-120	tone_error	ㄅㄨˇㄏㄨㄟˋㄕˋ	不會是	第1音節 ˊ→ˇ
+tone_error-121	tone_error	ㄢˉㄈㄟˉㄊㄚˉㄇㄧㄥˇ	安非他命	第4音節 ˋ→ˇ
+tone_error-122	tone_error	ㄌㄧˊㄏㄨㄢˉ	罹患	第2音節 ˋ→ˉ
+tone_error-123	tone_error	ㄏㄜˊㄗㄞˋㄧˋㄑㄧˊ	合在一起	第4音節 ˇ→ˊ
+tone_error-124	tone_error	ㄆㄧㄢˋㄓㄨㄥˊ	片中	第2音節 ˉ→ˊ
+tone_error-125	tone_error	ㄙㄢˋㄋㄧㄢˊ	三年	第1音節 ˉ→ˋ
+tone_error-126	tone_error	ㄇㄟˊㄅㄢˊㄈㄚˇ	沒辦法	第2音節 ˋ→ˊ
+tone_error-127	tone_error	ㄦˊㄙㄢˉ	二三	第1音節 ˋ→ˊ
+tone_error-128	tone_error	ㄒㄧㄢˊㄈㄨˇ	縣府	第1音節 ˋ→ˊ
+tone_error-129	tone_error	ㄒㄧˊㄌㄚˋ	希臘	第1音節 ˉ→ˊ
+tone_error-130	tone_error	ㄨㄢˊㄔㄥˊㄏㄡˇ	完成後	第3音節 ˋ→ˇ
+phonetic-001	phonetic	ㄒㄧㄥˊㄗㄥˋ	行政	ㄓ→ㄗ
+phonetic-002	phonetic	ㄗㄡˉㄨㄟˊ	周圍	ㄓ→ㄗ
+phonetic-003	phonetic	ㄉㄨㄢˇㄗㄢˋ	短暫	ㄓ→ㄗ
+phonetic-004	phonetic	ㄍㄠˉㄗˊ	高職	ㄓ→ㄗ
+phonetic-005	phonetic	ㄗㄨㄥˋㄙㄨㄛˇㄓㄨˇㄇㄨˋ	眾所矚目	ㄓ→ㄗ
+phonetic-006	phonetic	ㄗˇㄕˋㄗㄞˋ	只是在	ㄓ→ㄗ
+phonetic-007	phonetic	ㄐㄧㄚˉㄗㄡˉ	加州	ㄓ→ㄗ
+phonetic-008	phonetic	ㄕˊㄗㄡˉㄋㄧㄢˊ	十週年	ㄓ→ㄗ
+phonetic-009	phonetic	ㄓㄨㄟˋㄍㄠˉㄈㄚˇㄩㄢˋ	最高法院	ㄗ→ㄓ
+phonetic-010	phonetic	ㄓㄠˇㄧˇ	早已	ㄗ→ㄓ
+phonetic-011	phonetic	ㄅㄨˊㄓㄞˋ	不再	ㄗ→ㄓ
+phonetic-012	phonetic	ㄓˇㄕˋㄓㄞˋ	只是在	ㄗ→ㄓ
+phonetic-013	phonetic	ㄔㄨㄤˋㄓㄨㄛˋ	創作	ㄗ→ㄓ
+phonetic-014	phonetic	ㄓˉㄒㄩㄣˋㄙㄨㄛˇ	資訊所	ㄗ→ㄓ
+phonetic-015	phonetic	ㄓㄣˇㄧㄤˋ	怎樣	ㄗ→ㄓ
+phonetic-016	phonetic	ㄏㄨㄚˋㄓㄨㄛˋ	畫作	ㄗ→ㄓ
+phonetic-017	phonetic	ㄊㄨㄟˋㄘㄨˉ	退出	ㄔ→ㄘ
+phonetic-018	phonetic	ㄘㄥˊㄒㄧㄢˋ	呈現	ㄔ→ㄘ
+phonetic-019	phonetic	ㄅㄨˋㄘㄨˉ	不出	ㄔ→ㄘ
+phonetic-020	phonetic	ㄘㄤˋㄒㄧㄠˉ	暢銷	ㄔ→ㄘ
+phonetic-021	phonetic	ㄗㄠˋㄘㄨˉㄌㄞˊ	造出來	ㄔ→ㄘ
+phonetic-022	phonetic	ㄆㄠˇㄘㄨˉ	跑出	ㄔ→ㄘ
+phonetic-023	phonetic	ㄏㄜˊㄘㄤˋㄊㄨㄢˊ	合唱團	ㄔ→ㄘ
+phonetic-024	phonetic	ㄌㄨㄛˋㄘㄚˉ	落差	ㄔ→ㄘ
+phonetic-025	phonetic	ㄉㄨㄛˉㄔˋ	多次	ㄘ→ㄔ
+phonetic-026	phonetic	ㄦˋㄔˋ	二次	ㄘ→ㄔ
+phonetic-027	phonetic	ㄅㄨˊㄔㄨㄛˋ	不錯	ㄘ→ㄔ
+phonetic-028	phonetic	ㄔㄨㄥˊㄧㄝˋㄖㄣˊㄩㄢˊ	從業人員	ㄘ→ㄔ
+phonetic-029	phonetic	ㄐㄧˉㄔㄥˊ	基層	ㄘ→ㄔ
+phonetic-030	phonetic	ㄔㄥˊㄐㄧㄥˉㄕˋ	曾經是	ㄘ→ㄔ
+phonetic-031	phonetic	ㄔㄠˇㄢˋ	草案	ㄘ→ㄔ
+phonetic-032	phonetic	ㄨㄢˇㄔㄢˉ	晚餐	ㄘ→ㄔ
+phonetic-033	phonetic	ㄙˋㄧㄢˋ	試驗	ㄕ→ㄙ
+phonetic-034	phonetic	ㄙˇㄇㄧㄥˋㄍㄢˇ	使命感	ㄕ→ㄙ
+phonetic-035	phonetic	ㄎㄜˇㄋㄥˊㄙˋ	可能是	ㄕ→ㄙ
+phonetic-036	phonetic	ㄐㄧㄝˉㄙㄡˋ	接受	ㄕ→ㄙ
+phonetic-037	phonetic	ㄙㄤˉㄧㄝˋㄑㄩˉ	商業區	ㄕ→ㄙ
+phonetic-038	phonetic	ㄙㄢˉㄙˊㄉㄨㄛˉ	三十多	ㄕ→ㄙ
+phonetic-039	phonetic	ㄇㄚˊㄙㄥˇㄌㄧˇㄍㄨㄥˉ	麻省理工	ㄕ→ㄙ
+phonetic-040	phonetic	ㄓˇㄙˋㄗㄞˋ	只是在	ㄕ→ㄙ
+phonetic-041	phonetic	ㄏㄞˊㄕㄨㄢˋ	還算	ㄙ→ㄕ
+phonetic-042	phonetic	ㄕㄢˉㄕˊㄉㄨㄛˉ	三十多	ㄙ→ㄕ
+phonetic-043	phonetic	ㄓㄨㄥˋㄕㄨㄛˇㄓㄨˇㄇㄨˋ	眾所矚目	ㄙ→ㄕ
+phonetic-044	phonetic	ㄧˋㄨˊㄕㄨㄛˇㄧㄡˇ	一無所有	ㄙ→ㄕ
+phonetic-045	phonetic	ㄦˋㄕㄢˉ	二三	ㄙ→ㄕ
+phonetic-046	phonetic	ㄗˉㄒㄩㄣˋㄕㄨㄛˇ	資訊所	ㄙ→ㄕ
+phonetic-047	phonetic	ㄐㄧㄠˉㄧˋㄕㄨㄛˇ	交易所	ㄙ→ㄕ
+phonetic-048	phonetic	ㄍㄢˇㄌㄢˇㄑㄧㄡˊㄕㄞˋ	橄欖球賽	ㄙ→ㄕ
+phonetic-049	phonetic	ㄧㄥˋㄋㄧˊ	印尼	ㄣ→ㄥ
+phonetic-050	phonetic	ㄗˉㄒㄩㄥˋㄙㄨㄛˇ	資訊所	ㄣ→ㄥ
+phonetic-051	phonetic	ㄒㄧㄢˉㄐㄧㄥˋㄍㄨㄛˊㄐㄧㄚˉ	先進國家	ㄣ→ㄥ
+phonetic-052	phonetic	ㄗㄥˇㄧㄤˋ	怎樣	ㄣ→ㄥ
+phonetic-053	phonetic	ㄉㄜˊㄍㄨㄛˊㄖㄥˊ	德國人	ㄣ→ㄥ
+phonetic-054	phonetic	ㄊㄨˊㄨㄥˊㄅㄧㄥˋㄇㄠˋ	圖文並茂	ㄣ→ㄥ
+phonetic-055	phonetic	ㄑㄩˉㄈㄥˉ	區分	ㄣ→ㄥ
+phonetic-056	phonetic	ㄘㄨㄥˊㄧㄝˋㄖㄥˊㄩㄢˊ	從業人員	ㄣ→ㄥ
+phonetic-057	phonetic	ㄉㄡˉㄋㄣˊㄍㄡˋ	都能夠	ㄥ→ㄣ
+phonetic-058	phonetic	ㄒㄧㄥˊㄓㄣˋ	行政	ㄥ→ㄣ
+phonetic-059	phonetic	ㄕˇㄇㄧㄣˋㄍㄢˇ	使命感	ㄥ→ㄣ
+phonetic-060	phonetic	ㄎㄜˇㄋㄣˊㄕˋ	可能是	ㄥ→ㄣ
+phonetic-061	phonetic	ㄋㄩˇㄆㄣˊㄧㄡˇ	女朋友	ㄥ→ㄣ
+phonetic-062	phonetic	ㄍㄨㄣˉㄇㄞˋㄐㄩˊ	公賣局	ㄥ→ㄣ
+phonetic-063	phonetic	ㄐㄧㄣˉㄒㄧㄠˉ	經銷	ㄥ→ㄣ
+phonetic-064	phonetic	ㄓㄨㄣˋㄙㄨㄛˇㄓㄨˇㄇㄨˋ	眾所矚目	ㄥ→ㄣ
+phonetic-065	phonetic	ㄕˇㄇㄧㄥˋㄍㄤˇ	使命感	ㄢ→ㄤ
+phonetic-066	phonetic	ㄉㄨㄢˇㄓㄤˋ	短暫	ㄢ→ㄤ
+phonetic-067	phonetic	ㄙㄤˉㄕˊㄉㄨㄛˉ	三十多	ㄢ→ㄤ
+phonetic-068	phonetic	ㄦˋㄙㄤˉ	二三	ㄢ→ㄤ
+phonetic-069	phonetic	ㄕˊㄓㄡˉㄋㄧㄤˊ	十週年	ㄢ→ㄤ
+phonetic-070	phonetic	ㄧㄤˊㄍㄜˊ	嚴格	ㄢ→ㄤ
+phonetic-071	phonetic	ㄒㄧㄤˉㄐㄧㄣˋㄍㄨㄛˊㄐㄧㄚˉ	先進國家	ㄢ→ㄤ
+phonetic-072	phonetic	ㄍㄨㄥˉㄧㄤˊㄩㄢˋ	工研院	ㄢ→ㄤ
+phonetic-073	phonetic	ㄕㄢˉㄧㄝˋㄑㄩˉ	商業區	ㄤ→ㄢ
+phonetic-074	phonetic	ㄔㄨㄢˋㄗㄨㄛˋ	創作	ㄤ→ㄢ
+phonetic-075	phonetic	ㄅㄧㄢˋㄌㄧˋㄕㄢˉㄉㄧㄢˋ	便利商店	ㄤ→ㄢ
+phonetic-076	phonetic	ㄎㄞˉㄈㄢˋㄍㄟˇ	開放給	ㄤ→ㄢ
+phonetic-077	phonetic	ㄗㄣˇㄧㄢˋ	怎樣	ㄤ→ㄢ
+phonetic-078	phonetic	ㄔㄢˋㄒㄧㄠˉ	暢銷	ㄤ→ㄢ
+phonetic-079	phonetic	ㄍㄨㄛˊㄈㄢˊ	國防	ㄤ→ㄢ
+phonetic-080	phonetic	ㄉㄢˇㄓㄥˋㄐㄩㄣˉ	黨政軍	ㄤ→ㄢ
+phonetic-081	phonetic	ㄧㄣˋㄌㄧˊ	印尼	ㄋ→ㄌ
+phonetic-082	phonetic	ㄉㄡˉㄌㄥˊㄍㄡˋ	都能夠	ㄋ→ㄌ
+phonetic-083	phonetic	ㄎㄜˇㄌㄥˊㄕˋ	可能是	ㄋ→ㄌ
+phonetic-084	phonetic	ㄌㄩˇㄆㄥˊㄧㄡˇ	女朋友	ㄋ→ㄌ
+phonetic-085	phonetic	ㄕˊㄓㄡˉㄌㄧㄢˊ	十週年	ㄋ→ㄌ
+phonetic-086	phonetic	ㄌㄚˊㄉㄧㄠˋ	拿掉	ㄋ→ㄌ
+phonetic-087	phonetic	ㄌㄢˊㄏㄞˊ	男孩	ㄋ→ㄌ
+phonetic-088	phonetic	ㄌㄢˊㄧㄚˋ	南亞	ㄋ→ㄌ
+phonetic-089	phonetic	ㄋㄩˇㄎㄜˋ	旅客	ㄌ→ㄋ
+phonetic-090	phonetic	ㄇㄚˊㄕㄥˇㄋㄧˇㄍㄨㄥˉ	麻省理工	ㄌ→ㄋ
+phonetic-091	phonetic	ㄅㄨˋㄋㄞˊ	不來	ㄌ→ㄋ
+phonetic-092	phonetic	ㄅㄧㄢˋㄋㄧˋㄕㄤˉㄉㄧㄢˋ	便利商店	ㄌ→ㄋ
+phonetic-093	phonetic	ㄏㄜˊㄈㄟˋㄋㄧㄠˋ	核廢料	ㄌ→ㄋ
+phonetic-094	phonetic	ㄐㄧˉㄊㄧˇㄉㄧㄢˋㄋㄨˋ	積體電路	ㄌ→ㄋ
+phonetic-095	phonetic	ㄈㄟˉㄋㄩˋㄅㄧㄣˉ	菲律賓	ㄌ→ㄋ
+phonetic-096	phonetic	ㄗㄠˋㄔㄨˉㄋㄞˊ	造出來	ㄌ→ㄋ
+phonetic-097	phonetic	ㄗㄨㄟˋㄍㄠˉㄏㄚˇㄩㄢˋ	最高法院	ㄈ→ㄏ
+phonetic-098	phonetic	ㄇㄧㄢˋㄇㄨˋㄑㄩㄢˊㄏㄟˉ	面目全非	ㄈ→ㄏ
+phonetic-099	phonetic	ㄏㄣˉㄈㄚˉ	分發	ㄈ→ㄏ
+phonetic-100	phonetic	ㄏㄜˊㄏㄟˋㄌㄧㄠˋ	核廢料	ㄈ→ㄏ
+phonetic-101	phonetic	ㄎㄞˉㄏㄤˋㄍㄟˇ	開放給	ㄈ→ㄏ
+phonetic-102	phonetic	ㄑㄩˉㄏㄣˉ	區分	ㄈ→ㄏ
+phonetic-103	phonetic	ㄏㄟˉㄌㄩˋㄅㄧㄣˉ	菲律賓	ㄈ→ㄏ
+phonetic-104	phonetic	ㄍㄨㄛˊㄏㄤˊ	國防	ㄈ→ㄏ
+phonetic-105	phonetic	ㄅㄨˊㄨㄞˋㄈㄨˉ	不外乎	ㄏ→ㄈ
+phonetic-106	phonetic	ㄈㄢˊㄍㄞˋ	涵蓋	ㄏ→ㄈ
+phonetic-107	phonetic	ㄓㄨㄥˉㄧㄤˉㄧㄣˊㄈㄤˊ	中央銀行	ㄏ→ㄈ
+phonetic-108	phonetic	ㄩㄝˉㄈㄢˋ	約翰	ㄏ→ㄈ
+phonetic-109	phonetic	ㄈㄣˇㄎㄜˇㄋㄥˊ	很可能	ㄏ→ㄈ
+phonetic-110	phonetic	ㄈㄡˋㄍㄨˋㄓˉㄧㄡˉ	後顧之憂	ㄏ→ㄈ
+phonetic-111	phonetic	ㄊㄞˊㄨㄢˉㄧㄣˊㄈㄤˊ	台灣銀行	ㄏ→ㄈ
+phonetic-112	phonetic	ㄚˉㄈㄨˋㄈㄢˋ	阿富汗	ㄏ→ㄈ
+phonetic-113	phonetic	ㄓㄨˉㄌㄨˊ	諸如	ㄖ→ㄌ
+phonetic-114	phonetic	ㄌㄨㄛˋㄕˋ	弱勢	ㄖ→ㄌ
+phonetic-115	phonetic	ㄌㄜˋㄋㄠˋ	熱鬧	ㄖ→ㄌ
+phonetic-116	phonetic	ㄐㄩˉㄌㄢˊ	居然	ㄖ→ㄌ
+phonetic-117	phonetic	ㄅㄨˋㄍㄢˉㄕˋㄌㄨㄛˋ	不甘示弱	ㄖ→ㄌ
+phonetic-118	phonetic	ㄌㄥˊㄖㄢˊㄕˋ	仍然是	ㄖ→ㄌ
+phonetic-119	phonetic	ㄧㄠˋㄅㄨˋㄌㄢˊ	要不然	ㄖ→ㄌ
+phonetic-120	phonetic	ㄍㄜˊㄍㄜˊㄅㄨˋㄌㄨˋ	格格不入	ㄖ→ㄌ
+phonetic-121	phonetic	ㄐㄧˉㄊㄧˇㄉㄧㄢˋㄖㄨˋ	積體電路	ㄌ→ㄖ
+phonetic-122	phonetic	ㄓㄨㄥˉㄒㄧㄠˋㄉㄨㄥˉㄖㄨˋ	忠孝東路	ㄌ→ㄖ
+phonetic-123	phonetic	ㄖㄨㄛˋㄔㄚˉ	落差	ㄌ→ㄖ
+phonetic-124	phonetic	ㄍㄢˇㄖㄢˇㄑㄧㄡˊㄙㄞˋ	橄欖球賽	ㄌ→ㄖ
+phonetic-125	phonetic	ㄇㄛˊㄊㄨㄛˉㄖㄨㄛˊㄌㄚˉ	摩托羅拉	ㄌ→ㄖ
+phonetic-126	phonetic	ㄖㄨㄥˊㄊㄡˊ	龍頭	ㄌ→ㄖ
+phonetic-127	phonetic	ㄖㄜˋㄙㄜˋㄊㄨㄥˇ	垃圾桶	ㄌ→ㄖ
+phonetic-128	phonetic	ㄖㄠˇㄆㄛˊ	老婆	ㄌ→ㄖ
+missing_medial-001	missing_medial	ㄒㄩㄝˊㄕㄥˉㄏㄟˋ	學生會	第3音節省略 ㄨ
+missing_medial-002	missing_medial	ㄊㄠˉㄒㄩㄢˇ	挑選	第1音節省略 ㄧ
+missing_medial-003	missing_medial	ㄐㄧˋㄒㄩˋㄅㄨˊㄉㄢˋ	繼續不斷	第4音節省略 ㄨ
+missing_medial-004	missing_medial	ㄐㄧㄚˉㄓㄥˉ	家中	第2音節省略 ㄨ
+missing_medial-005	missing_medial	ㄋㄢˊㄊㄞˊㄢˉ	南台灣	第3音節省略 ㄨ
+missing_medial-006	missing_medial	ㄊㄞˊㄢˉㄖㄣˊ	台灣人	第2音節省略 ㄨ
+missing_medial-007	missing_medial	ㄡˇㄧˋㄕˋ	有意識	第1音節省略 ㄧ
+missing_medial-008	missing_medial	ㄆㄥˊㄐㄧㄢˋ	評鑑	第1音節省略 ㄧ
+missing_medial-009	missing_medial	ㄖㄨㄟˋㄉㄢˇ	瑞典	第2音節省略 ㄧ
+missing_medial-010	missing_medial	ㄌㄧㄢˊㄧˋㄏㄟˋ	聯誼會	第3音節省略 ㄨ
+missing_medial-011	missing_medial	ㄍㄢˉㄐㄧㄢˋㄕˊㄎㄜˋ	關鍵時刻	第1音節省略 ㄨ
+missing_medial-012	missing_medial	ㄛˇㄓˉ	我知	第1音節省略 ㄨ
+missing_medial-013	missing_medial	ㄊㄞˋㄎㄥˉㄖㄣˊ	太空人	第2音節省略 ㄨ
+missing_medial-014	missing_medial	ㄓㄜˋㄧˋㄉㄢˇ	這一點	第3音節省略 ㄧ
+missing_medial-015	missing_medial	ㄨㄤˋㄢˇ	望遠	第2音節省略 ㄩ
+missing_medial-016	missing_medial	ㄡˇㄒㄧㄢˋㄍㄨㄤˇㄅㄛˉ	有線廣播	第1音節省略 ㄧ
+missing_medial-017	missing_medial	ㄈㄚˉㄢˊㄖㄣˊ	發言人	第2音節省略 ㄧ
+missing_medial-018	missing_medial	ㄍㄞˇㄅㄢˉ	改編	第2音節省略 ㄧ
+missing_medial-019	missing_medial	ㄍㄟˇㄉㄠˋ	軌道	第1音節省略 ㄨ
+missing_medial-020	missing_medial	ㄈㄢˋㄗㄟˋ	犯罪	第2音節省略 ㄨ
+missing_medial-021	missing_medial	ㄧˉㄏㄟˊ	一回	第2音節省略 ㄨ
+missing_medial-022	missing_medial	ㄨㄣˇㄉㄥˋㄒㄧㄥˋ	穩定性	第2音節省略 ㄧ
+missing_medial-023	missing_medial	ㄗㄞˋㄝˇ	在野	第2音節省略 ㄧ
+missing_medial-024	missing_medial	ㄅㄟˋㄤˋㄌㄨˋ	備忘錄	第2音節省略 ㄨ
+missing_medial-025	missing_medial	ㄡˊㄌㄢˇㄔㄜˉ	遊覽車	第1音節省略 ㄧ
+missing_medial-026	missing_medial	ㄙㄨㄛˇㄡˇㄖㄣˊ	所有人	第2音節省略 ㄧ
+missing_medial-027	missing_medial	ㄌㄡˊㄌㄢˇ	瀏覽	第1音節省略 ㄧ
+missing_medial-028	missing_medial	ㄢˊㄧˋ	研議	第1音節省略 ㄧ
+missing_medial-029	missing_medial	ㄍㄨㄛˊㄇㄣˊㄒㄧㄠˇㄒㄩㄝˊ	國民小學	第2音節省略 ㄧ
+missing_medial-030	missing_medial	ㄕㄠˇㄓˉㄡˋㄕㄠˇ	少之又少	第3音節省略 ㄧ
+missing_medial-031	missing_medial	ㄅㄧˋㄠˋㄒㄧㄥˋ	必要性	第2音節省略 ㄧ
+missing_medial-032	missing_medial	ㄉㄥˉㄋㄢˊ	東南	第1音節省略 ㄨ
+missing_medial-033	missing_medial	ㄏㄜˊㄝˉ	合約	第2音節省略 ㄩ
+missing_medial-034	missing_medial	ㄥˇㄨㄤˇㄓˊㄑㄧㄢˊ	勇往直前	第1音節省略 ㄩ
+missing_medial-035	missing_medial	ㄉㄚˋㄕˇㄍㄢˇ	大使館	第3音節省略 ㄨ
+missing_medial-036	missing_medial	ㄏㄡˋㄡˇ	後有	第2音節省略 ㄧ
+missing_medial-037	missing_medial	ㄅㄧㄢˋㄏㄚˋ	變化	第2音節省略 ㄨ
+missing_medial-038	missing_medial	ㄉㄢˋㄋㄠˇ	電腦	第1音節省略 ㄧ
+missing_medial-039	missing_medial	ㄑㄧㄢˉㄉㄥˋ	簽訂	第2音節省略 ㄧ
+missing_medial-040	missing_medial	ㄒㄩㄣˊㄏㄟˊ	巡迴	第2音節省略 ㄨ
+missing_medial-041	missing_medial	ㄋㄢˊㄏㄡˋ	年後	第1音節省略 ㄧ
+missing_medial-042	missing_medial	ㄥˇㄒㄧㄤˇ	影響	第1音節省略 ㄧ
+missing_medial-043	missing_medial	ㄞˋㄉㄧㄢˋㄅㄠˋㄉㄠˇ	外電報導	第1音節省略 ㄨ
+missing_medial-044	missing_medial	ㄇㄣˊㄓㄥˋㄐㄩˊ	民政局	第1音節省略 ㄧ
+missing_medial-045	missing_medial	ㄗㄟˋㄓㄨㄥˉ	最終	第1音節省略 ㄨ
+missing_medial-046	missing_medial	ㄩˇㄓㄨㄥˋㄅㄨˋㄊㄥˊ	與眾不同	第4音節省略 ㄨ
+missing_medial-047	missing_medial	ㄕㄥˉㄇㄥˊㄉㄚˋㄗㄠˋ	聲名大噪	第2音節省略 ㄧ
+missing_medial-048	missing_medial	ㄌㄡˋㄑㄧㄢˉ	六千	第1音節省略 ㄧ
+missing_medial-049	missing_medial	ㄓㄥˉㄍㄨㄥˋ	中共	第1音節省略 ㄨ
+missing_medial-050	missing_medial	ㄉㄢˋㄔㄤˇ	電廠	第1音節省略 ㄧ
+missing_medial-051	missing_medial	ㄠˋㄓㄨˋㄧˋ	要注意	第1音節省略 ㄧ
+missing_medial-052	missing_medial	ㄐㄧㄝˊㄣˋㄐㄩˊ	捷運局	第2音節省略 ㄩ
+missing_medial-053	missing_medial	ㄣˋㄋㄧˊ	印尼	第1音節省略 ㄧ
+missing_medial-054	missing_medial	ㄌㄧㄥˊㄊㄥˉ	聆聽	第2音節省略 ㄧ
+missing_medial-055	missing_medial	ㄘㄨㄥˊㄊㄡˊㄉㄠˋㄟˇ	從頭到尾	第4音節省略 ㄨ
+missing_medial-056	missing_medial	ㄕˊㄝˋ	十月	第2音節省略 ㄩ
+missing_medial-057	missing_medial	ㄒㄧˋㄢˋ	戲院	第2音節省略 ㄩ
+missing_medial-058	missing_medial	ㄅㄚˉㄕˊㄙㄢˉㄋㄢˊ	八十三年	第4音節省略 ㄧ
+missing_medial-059	missing_medial	ㄉㄞˋㄅㄧㄠˇㄏㄟˋ	代表會	第3音節省略 ㄨ
+missing_medial-060	missing_medial	ㄓㄥˉㄒㄧㄠˇ	中小	第1音節省略 ㄨ
+missing_medial-061	missing_medial	ㄔㄤˊㄥˋ	常用	第2音節省略 ㄩ
+missing_medial-062	missing_medial	ㄔㄨㄥˉㄈㄣˋㄊㄠˊㄐㄧㄢˋ	充分條件	第3音節省略 ㄧ
+missing_medial-063	missing_medial	ㄌㄧˇㄐㄧㄢˉㄕˋㄏㄟˋ	理監事會	第4音節省略 ㄨ
+missing_medial-064	missing_medial	ㄍㄢˉㄥˋㄏㄨㄚˋ	肝硬化	第2音節省略 ㄧ
+missing_medial-065	missing_medial	ㄍㄥˉㄨㄣˊ	公文	第1音節省略 ㄨ
+missing_medial-066	missing_medial	ㄥˇㄧㄡˇ	擁有	第1音節省略 ㄩ
+missing_medial-067	missing_medial	ㄔㄥˉㄕㄥˊㄉㄧˋㄈㄤˉ	沖繩地方	第1音節省略 ㄨ
+missing_medial-068	missing_medial	ㄉㄚˋㄌㄢˊㄇㄥˊ	大聯盟	第2音節省略 ㄧ
+missing_medial-069	missing_medial	ㄗˋㄡˊㄧˉㄌㄨˋ	自由一路	第2音節省略 ㄧ
+missing_medial-070	missing_medial	ㄉㄥˉㄋㄧˊ	東尼	第1音節省略 ㄨ
+missing_medial-071	missing_medial	ㄒㄧㄢˇㄟˊㄐㄧㄥˋ	顯微鏡	第2音節省略 ㄨ
+missing_medial-072	missing_medial	ㄅㄠˇㄉㄚˊ	表達	第1音節省略 ㄧ
+missing_medial-073	missing_medial	ㄢˇㄎㄢˋ	眼看	第1音節省略 ㄧ
+missing_medial-074	missing_medial	ㄗㄥˉㄐㄧㄠˋ	宗教	第1音節省略 ㄨ
+missing_medial-075	missing_medial	ㄛˇㄖㄣˋㄨㄟˊ	我認為	第1音節省略 ㄨ
+missing_medial-076	missing_medial	ㄛˇㄈㄤˉ	我方	第1音節省略 ㄨ
+missing_medial-077	missing_medial	ㄩㄢˋㄊㄢˉㄧㄡˊㄖㄣˊ	怨天尤人	第2音節省略 ㄧ
+missing_medial-078	missing_medial	ㄗㄟˋㄓㄨㄥˋㄧㄠˋ	最重要	第1音節省略 ㄨ
+missing_medial-079	missing_medial	ㄥˉㄦˊ	嬰兒	第1音節省略 ㄧ
+missing_medial-080	missing_medial	ㄌㄥˇㄉㄠˇㄖㄣˊ	領導人	第1音節省略 ㄧ
+missing_medial-081	missing_medial	ㄓㄨˋㄣˉㄈㄨˊㄏㄠˋ	注音符號	第2音節省略 ㄧ
+missing_medial-082	missing_medial	ㄏㄜˊㄔㄤˋㄊㄢˊ	合唱團	第3音節省略 ㄨ
+missing_medial-083	missing_medial	ㄍㄢˇㄌㄧˇㄐㄩˊ	管理局	第1音節省略 ㄨ
+missing_medial-084	missing_medial	ㄓㄨㄢˉㄧㄡˇㄇㄥˊㄘˊ	專有名詞	第3音節省略 ㄧ
+missing_medial-085	missing_medial	ㄨˇㄅㄞˇㄢˋ	五百萬	第3音節省略 ㄨ
+missing_medial-086	missing_medial	ㄐㄧㄝˉㄦˋㄌㄢˊㄙㄢˉ	接二連三	第3音節省略 ㄧ
+missing_medial-087	missing_medial	ㄍㄥˉㄐㄧˊ	攻擊	第1音節省略 ㄨ
+missing_medial-088	missing_medial	ㄥˊㄌㄧˋ	營利	第1音節省略 ㄧ
+missing_medial-089	missing_medial	ㄇㄥˊㄜˊ	名額	第1音節省略 ㄧ
+missing_medial-090	missing_medial	ㄎㄞˉㄢˊㄒㄧㄠˋ	開玩笑	第2音節省略 ㄨ
+missing_medial-091	missing_medial	ㄨㄤˇㄡˇ	網友	第2音節省略 ㄧ
+missing_medial-092	missing_medial	ㄐㄧˉㄅㄣˇㄇㄢˋ	基本面	第3音節省略 ㄧ
+missing_medial-093	missing_medial	ㄧˉㄏㄟˊㄕˋ	一回事	第2音節省略 ㄨ
+missing_medial-094	missing_medial	ㄍㄢˉㄅㄧˋ	關閉	第1音節省略 ㄨ
+missing_medial-095	missing_medial	ㄐㄧㄚˋㄓˊㄍㄢˉ	價值觀	第3音節省略 ㄨ
+missing_medial-096	missing_medial	ㄈㄚˉㄓㄢˇㄍㄢˉ	發展觀	第3音節省略 ㄨ
+missing_medial-097	missing_medial	ㄗˋㄡˊㄕˋ	自由市	第2音節省略 ㄧ
+missing_medial-098	missing_medial	ㄒㄧㄣˉㄣˊㄗˋㄧㄡˊ	新聞自由	第2音節省略 ㄨ
+missing_medial-099	missing_medial	ㄧˋㄕㄨˋㄒㄩㄝˊㄢˋ	藝術學院	第4音節省略 ㄩ
+missing_medial-100	missing_medial	ㄧˉㄤˋㄕˋ	一樣是	第2音節省略 ㄧ
+missing_medial-101	missing_medial	ㄉㄚˋㄐㄧㄥˉㄒㄧㄠˇㄍㄞˋ	大驚小怪	第4音節省略 ㄨ
+missing_medial-102	missing_medial	ㄍㄤˇㄍㄠˋ	廣告	第1音節省略 ㄨ
+missing_medial-103	missing_medial	ㄓㄢˇㄧˊㄉㄠˋ	轉移到	第1音節省略 ㄨ
+missing_medial-104	missing_medial	ㄒㄧㄣˉㄣˊㄐㄧㄝˋ	新聞界	第2音節省略 ㄨ
+missing_medial-105	missing_medial	ㄏㄣˇㄡˇ	很有	第2音節省略 ㄧ
+missing_medial-106	missing_medial	ㄗㄟˋㄉㄚˋ	最大	第1音節省略 ㄨ
+missing_medial-107	missing_medial	ㄍㄨㄥˉㄝˉ	公約	第2音節省略 ㄩ
+missing_medial-108	missing_medial	ㄕㄨㄛˉㄏㄤˇ	說謊	第2音節省略 ㄨ
+missing_medial-109	missing_medial	ㄓㄨㄥˉㄏㄚˊㄇㄧㄣˊㄍㄨㄛˊ	中華民國	第2音節省略 ㄨ
+missing_medial-110	missing_medial	ㄆㄣˉㄧㄣˉ	拼音	第1音節省略 ㄧ
+missing_medial-111	missing_medial	ㄈㄚˇㄍㄢˉ	法官	第2音節省略 ㄨ
+missing_medial-112	missing_medial	ㄌㄧㄢˊㄔㄢˋ	連串	第2音節省略 ㄨ
+missing_medial-113	missing_medial	ㄓㄢˇㄤˋ	展望	第2音節省略 ㄨ
+missing_medial-114	missing_medial	ㄌㄜˋㄍㄢˉㄑㄧˊㄔㄥˊ	樂觀其成	第2音節省略 ㄨ
+missing_medial-115	missing_medial	ㄧˊㄉㄟˋ	一對	第2音節省略 ㄨ
+missing_medial-116	missing_medial	ㄇㄥˊㄐㄧㄠˋ	名叫	第1音節省略 ㄧ
+missing_medial-117	missing_medial	ㄐㄧㄥˉㄐㄧˋㄏㄨㄛˊㄉㄥˋ	經濟活動	第4音節省略 ㄨ
+missing_medial-118	missing_medial	ㄟˋㄊㄚˉㄇㄣˊ	為他們	第1音節省略 ㄨ
+missing_medial-119	missing_medial	ㄌㄨㄣˊㄌㄡˊ	輪流	第2音節省略 ㄧ
+missing_medial-120	missing_medial	ㄙㄢˉㄊㄢˉ	三天	第2音節省略 ㄧ
+missing_medial-121	missing_medial	ㄆㄥˊㄍㄨˉ	評估	第1音節省略 ㄧ
+missing_medial-122	missing_medial	ㄏㄣˇㄌㄨㄢˋ	混亂	第1音節省略 ㄨ
+missing_medial-123	missing_medial	ㄅㄣˇㄋㄢˊㄉㄨˋ	本年度	第2音節省略 ㄧ
+missing_medial-124	missing_medial	ㄣˉㄘˇㄦˊ	因此而	第1音節省略 ㄧ
+missing_medial-125	missing_medial	ㄍㄥˉㄓˊ	公職	第1音節省略 ㄨ
+spatial-001	spatial	ㄕˋˋㄤˋ	視障	ㄓ→ˋ(consonant)
+spatial-002	spatial	ㄋㄠˇㄕˋㄩㄢˋ	考試院	ㄎ→ㄋ(consonant)
+spatial-003	spatial	ㄉㄧㄢˋㄔˋㄆㄧㄣˊㄉㄠˋ	電視頻道	ㄕ→ㄔ(consonant)
+spatial-004	spatial	ㄨㄞˋㄒㄧㄥˉㄕㄣˊ	外星人	ㄖ→ㄕ(consonant)
+spatial-005	spatial	ㄐㄤˇㄏㄜˊ	場合	ㄔ→ㄐ(consonant)
+spatial-006	spatial	ㄧㄢˊㄏㄨㄣˋㄗˋㄧㄡˊ	言論自由	ㄌ→ㄏ(consonant)
+spatial-007	spatial	ㄧㄡˊㄘˇㄎㄜˇㄔㄧㄢˋ	由此可見	ㄐ→ㄔ(consonant)
+spatial-008	spatial	ㄘㄨㄥˊㄆㄨˊ	從不	ㄅ→ㄆ(consonant)
+spatial-009	spatial	ㄖˋㄔㄤˇ	市場	ㄕ→ㄖ(consonant)
+spatial-010	spatial	ㄑㄧㄣˇㄧㄡˇ	僅有	ㄐ→ㄑ(consonant)
+spatial-011	spatial	ㄧㄠˊㄧㄠˊㄌㄨㄤˋㄏㄨㄤˋ	搖搖晃晃	ㄏ→ㄌ(consonant)
+spatial-012	spatial	ㄈㄟˉㄈㄠˊㄊㄨㄟˇ	飛毛腿	ㄇ→ㄈ(consonant)
+spatial-013	spatial	ㄕㄩˉㄅㄧㄝˊ	區別	ㄑ→ㄕ(consonant)
+spatial-014	spatial	ㄉㄧㄠˉㄍㄜˋ	雕刻	ㄎ→ㄍ(consonant)
+spatial-015	spatial	ㄔㄣˊㄨㄣˊㄎㄧㄢˋ	陳文茜	ㄑ→ㄎ(consonant)
+spatial-016	spatial	ㄏㄞˉㄆㄧˋ	開闢	ㄎ→ㄏ(consonant)
+spatial-017	spatial	ㄔㄥˊㄉㄠˇ	城堡	ㄅ→ㄉ(consonant)
+spatial-018	spatial	ㄕㄧㄢˊㄋㄧㄢˊ	前年	ㄑ→ㄕ(consonant)
+spatial-019	spatial	ㄕˋㄆㄧㄥˉ	士兵	ㄅ→ㄆ(consonant)
+spatial-020	spatial	ㄍㄤˉㄑㄞˉㄕˇ	剛開始	ㄎ→ㄑ(consonant)
+spatial-021	spatial	ㄕㄣˊㄕㄣˉㄍㄨㄥˉㄐㄧˊ	人身攻擊	ㄖ→ㄕ(consonant)
+spatial-022	spatial	ㄋㄟˋㄊㄜˊ	內閣	ㄍ→ㄊ(consonant)
+spatial-023	spatial	ㄋㄨㄢˊㄉㄨㄟˋ	團隊	ㄊ→ㄋ(consonant)
+spatial-024	spatial	ˊˋㄍㄠˋㄈㄣˋㄩㄥˇ	自告奮勇	ㄗ→ˊ(consonant)
+spatial-025	spatial	ㄍㄨㄛˊㄇㄧㄣˊㄍㄧㄠˋㄩˋ	國民教育	ㄐ→ㄍ(consonant)
+spatial-026	spatial	ㄔㄧㄝˊㄩㄣˋㄐㄩˊ	捷運局	ㄐ→ㄔ(consonant)
+spatial-027	spatial	ㄕˊㄏㄧㄡˋㄖˋ	十六日	ㄌ→ㄏ(consonant)
+spatial-028	spatial	ㄉㄚˋㄉㄚˇㄓㄜˊㄋㄡˋ	大打折扣	ㄎ→ㄋ(consonant)
+spatial-029	spatial	ㄨㄛˇㄒㄨㄟˋ	我會	ㄏ→ㄒ(consonant)
+spatial-030	spatial	ㄏㄚˉㄈㄧˋㄅㄛˉㄊㄜˋ	哈利波特	ㄌ→ㄈ(consonant)
+spatial-031	spatial	ㄇㄞˋㄎㄜˋㄌㄥˉ	麥克風	ㄈ→ㄌ(consonant)
+spatial-032	spatial	ㄧˉˋㄨㄥˇ	一種	ㄓ→ˋ(consonant)
+spatial-033	spatial	ㄑㄧㄠˇㄉㄨˋ	角度	ㄐ→ㄑ(consonant)
+spatial-034	spatial	ㄆㄞˉㄋㄞˋ	拍賣	ㄇ→ㄋ(consonant)
+spatial-035	spatial	ㄑㄩㄢˊㄆㄨˋㄉㄡˉ	全部都	ㄅ→ㄆ(consonant)
+spatial-036	spatial	ㄔㄧㄚˉㄑㄧㄤˊ	加強	ㄐ→ㄔ(consonant)
+spatial-037	spatial	ㄊㄨㄥˉㄈㄤˉ	東方	ㄉ→ㄊ(consonant)
+spatial-038	spatial	ㄏㄧㄚˋㄧㄡˊ	下游	ㄒ→ㄏ(consonant)
+spatial-039	spatial	ㄊㄠˉㄕˋ	高市	ㄍ→ㄊ(consonant)
+spatial-040	spatial	ㄆㄨˋㄐㄧㄢˋㄉㄜˊ	不見得	ㄅ→ㄆ(consonant)
+spatial-041	spatial	ㄊㄠˉㄌㄧㄥˊ	高齡	ㄍ→ㄊ(consonant)
+spatial-042	spatial	ㄐㄨㄥˉㄍㄠˋ	公告	ㄍ→ㄐ(consonant)
+spatial-043	spatial	ㄗㄨㄟˋㄐㄠˉㄈㄚˇㄩㄢˋ	最高法院	ㄍ→ㄐ(consonant)
+spatial-044	spatial	ㄐㄧㄢˋㄌㄧˋㄐㄧˇ	建立起	ㄑ→ㄐ(consonant)
+spatial-045	spatial	ㄒㄨˊㄍㄨㄛˇㄧㄡˇ	如果有	ㄖ→ㄒ(consonant)
+spatial-046	spatial	ㄎㄠˇㄕˋㄨㄢˋ	考試院	ㄩ→ㄨ(medial)
+spatial-047	spatial	ㄉㄗㄢˋㄕˋㄆㄧㄣˊㄉㄠˋ	電視頻道	ㄧ→ㄗ(medial)
+spatial-048	spatial	ㄧㄞˋㄒㄧㄥˉㄖㄣˊ	外星人	ㄨ→ㄧ(medial)
+spatial-049	spatial	ㄧㄢˊㄌㄨㄣˋㄗˋㄨㄡˊ	言論自由	ㄧ→ㄨ(medial)
+spatial-050	spatial	ㄗㄡˊㄘˇㄎㄜˇㄐㄧㄢˋ	由此可見	ㄧ→ㄗ(medial)
+spatial-051	spatial	ㄘㄨㄥˊㄅㄩˊ	從不	ㄨ→ㄩ(medial)
+spatial-052	spatial	ㄐㄧㄣˇㄨㄡˇ	僅有	ㄧ→ㄨ(medial)
+spatial-053	spatial	ㄛㄠˊㄧㄠˊㄏㄨㄤˋㄏㄨㄤˋ	搖搖晃晃	ㄧ→ㄛ(medial)
+spatial-054	spatial	ㄈㄟˉㄇㄠˊㄊㄧㄟˇ	飛毛腿	ㄨ→ㄧ(medial)
+spatial-055	spatial	ㄑㄩˉㄅ˙ㄝˊ	區別	ㄧ→˙(medial)
+spatial-056	spatial	ㄉㄛㄠˉㄎㄜˋ	雕刻	ㄧ→ㄛ(medial)
+spatial-057	spatial	ㄔㄣˊㄧㄣˊㄑㄧㄢˋ	陳文茜	ㄨ→ㄧ(medial)
+spatial-058	spatial	ㄎㄞˉㄆ˙ˋ	開闢	ㄧ→˙(medial)
+spatial-059	spatial	ㄑ˙ㄢˊㄋㄧㄢˊ	前年	ㄧ→˙(medial)
+spatial-060	spatial	ㄕˋㄅㄨㄥˉ	士兵	ㄧ→ㄨ(medial)
+spatial-061	spatial	ㄖㄣˊㄕㄣˉㄍㄨㄥˉㄐㄨˊ	人身攻擊	ㄧ→ㄨ(medial)
+spatial-062	spatial	ㄊㄨㄢˊㄉㄜㄟˋ	團隊	ㄨ→ㄜ(medial)
+spatial-063	spatial	ㄗˋㄍㄠˋㄈㄣˋㄝㄥˇ	自告奮勇	ㄩ→ㄝ(medial)
+spatial-064	spatial	ㄍㄜㄛˊㄇㄧㄣˊㄐㄧㄠˋㄩˋ	國民教育	ㄨ→ㄜ(medial)
+spatial-065	spatial	ㄐ˙ㄝˊㄩㄣˋㄐㄩˊ	捷運局	ㄧ→˙(medial)
+spatial-066	spatial	ㄕˊㄌㄛㄡˋㄖˋ	十六日	ㄧ→ㄛ(medial)
+spatial-067	spatial	ㄨㄛˇㄏㄩㄟˋ	我會	ㄨ→ㄩ(medial)
+spatial-068	spatial	ㄏㄚˉㄌㄗˋㄅㄛˉㄊㄜˋ	哈利波特	ㄧ→ㄗ(medial)
+spatial-069	spatial	ㄧˉㄓㄘㄥˇ	一種	ㄨ→ㄘ(medial)
+spatial-070	spatial	ㄐㄧㄠˇㄉㄧˋ	角度	ㄨ→ㄧ(medial)
+spatial-071	spatial	ㄎㄤˇㄕˋㄩㄢˋ	考試院	ㄠ→ㄤ(vowel)
+spatial-072	spatial	ㄉㄧㄢˋㄕˋㄆㄧㄤˊㄉㄠˋ	電視頻道	ㄣ→ㄤ(vowel)
+spatial-073	spatial	ㄨㄞˋㄒㄧㄡˉㄖㄣˊ	外星人	ㄥ→ㄡ(vowel)
+spatial-074	spatial	ㄔㄠˇㄏㄜˊ	場合	ㄤ→ㄠ(vowel)
+spatial-075	spatial	ㄧㄢˊㄌㄨㄣˋㄗˋㄧㄝˊ	言論自由	ㄡ→ㄝ(vowel)
+spatial-076	spatial	ㄧㄡˊㄘˇㄎㄨˇㄐㄧㄢˋ	由此可見	ㄜ→ㄨ(vowel)
+spatial-077	spatial	ㄘㄨㄡˊㄅㄨˊ	從不	ㄥ→ㄡ(vowel)
+spatial-078	spatial	ㄕˋㄔㄠˇ	市場	ㄤ→ㄠ(vowel)
+spatial-079	spatial	ㄐㄧㄤˇㄧㄡˇ	僅有	ㄣ→ㄤ(vowel)
+spatial-080	spatial	ㄧㄠˊㄧㄠˊㄏㄨㄣˋㄏㄨㄤˋ	搖搖晃晃	ㄤ→ㄣ(vowel)
+spatial-081	spatial	ㄈㄛˉㄇㄠˊㄊㄨㄟˇ	飛毛腿	ㄟ→ㄛ(vowel)
+spatial-082	spatial	ㄑㄩˉㄅㄧㄡˊ	區別	ㄝ→ㄡ(vowel)
+spatial-083	spatial	ㄉㄧㄠˉㄎㄨˋ	雕刻	ㄜ→ㄨ(vowel)
+spatial-084	spatial	ㄔㄣˊㄨㄢˊㄑㄧㄢˋ	陳文茜	ㄣ→ㄢ(vowel)
+spatial-085	spatial	ㄎㄚˉㄆㄧˋ	開闢	ㄞ→ㄚ(vowel)
+spatial-086	spatial	ㄔㄥˊㄅㄟˇ	城堡	ㄠ→ㄟ(vowel)
+spatial-087	spatial	ㄑㄧㄣˊㄋㄧㄢˊ	前年	ㄢ→ㄣ(vowel)
+spatial-088	spatial	ㄕˋㄅㄧㄡˉ	士兵	ㄥ→ㄡ(vowel)
+spatial-089	spatial	ㄍㄠˉㄎㄞˉㄕˇ	剛開始	ㄤ→ㄠ(vowel)
+spatial-090	spatial	ㄖㄤˊㄕㄣˉㄍㄨㄥˉㄐㄧˊ	人身攻擊	ㄣ→ㄤ(vowel)
+spatial-091	spatial	ㄋㄣˋㄍㄜˊ	內閣	ㄟ→ㄣ(vowel)
+spatial-092	spatial	ㄊㄨㄢˊㄉㄨㄞˋ	團隊	ㄟ→ㄞ(vowel)
+spatial-093	spatial	ㄗˋㄍㄠˋㄈㄣˋㄩㄤˇ	自告奮勇	ㄥ→ㄤ(vowel)
+spatial-094	spatial	ㄍㄨㄚˊㄇㄧㄣˊㄐㄧㄠˋㄩˋ	國民教育	ㄛ→ㄚ(vowel)
+spatial-095	spatial	ㄐㄧㄝˊㄩㄤˋㄐㄩˊ	捷運局	ㄣ→ㄤ(vowel)
+spatial-096	spatial	ㄕˊㄌㄧㄠˋㄖˋ	十六日	ㄡ→ㄠ(vowel)
+spatial-097	spatial	ㄉㄚˋㄉㄞˇㄓㄜˊㄎㄡˋ	大打折扣	ㄚ→ㄞ(vowel)
+spatial-098	spatial	ㄨㄚˇㄏㄨㄟˋ	我會	ㄛ→ㄚ(vowel)
+spatial-099	spatial	ㄏ˙ˉㄌㄧˋㄅㄛˉㄊㄜˋ	哈利波特	ㄚ→˙(vowel)
+spatial-100	spatial	ㄇㄞˋㄎㄜˋㄈㄡˉ	麥克風	ㄥ→ㄡ(vowel)
+spatial-101	spatial	ㄧˉㄓㄨㄤˇ	一種	ㄥ→ㄤ(vowel)
+spatial-102	spatial	ㄐㄧㄡˇㄉㄨˋ	角度	ㄠ→ㄡ(vowel)
+spatial-103	spatial	ㄆㄞˉㄇㄢˋ	拍賣	ㄞ→ㄢ(vowel)
+spatial-104	spatial	ㄑㄩㄢˊㄅㄨˋㄉㄠˉ	全部都	ㄡ→ㄠ(vowel)
+spatial-105	spatial	ㄐㄧㄚˉㄑㄧㄠˊ	加強	ㄤ→ㄠ(vowel)
+spatial-106	spatial	ㄕㄓㄓㄤˋ	視障	ˋ→ㄓ(tone)
+spatial-107	spatial	ㄎㄠˇㄕㄓㄩㄢˋ	考試院	ˋ→ㄓ(tone)
+spatial-108	spatial	ㄉㄧㄢˋㄕㄐㄆㄧㄣˊㄉㄠˋ	電視頻道	ˋ→ㄐ(tone)
+spatial-109	spatial	ㄨㄞㄓㄒㄧㄥˉㄖㄣˊ	外星人	ˋ→ㄓ(tone)
+spatial-110	spatial	ㄔㄤˋㄏㄜˊ	場合	ˇ→ˋ(tone)
+spatial-111	spatial	ㄧㄢˊㄌㄨㄣˋㄗㄐㄧㄡˊ	言論自由	ˋ→ㄐ(tone)
+spatial-112	spatial	ㄧㄡㄓㄘˇㄎㄜˇㄐㄧㄢˋ	由此可見	ˊ→ㄓ(tone)
+spatial-113	spatial	ㄘㄨㄥˊㄅㄨㄓ	從不	ˊ→ㄓ(tone)
+spatial-114	spatial	ㄕㄐㄔㄤˇ	市場	ˋ→ㄐ(tone)
+spatial-115	spatial	ㄧㄠˊㄧㄠㄓㄏㄨㄤˋㄏㄨㄤˋ	搖搖晃晃	ˊ→ㄓ(tone)
+spatial-116	spatial	ㄈㄟˉㄇㄠˊㄊㄨㄟㄉ	飛毛腿	ˇ→ㄉ(tone)
+spatial-117	spatial	ㄑㄩˉㄅㄧㄝㄓ	區別	ˊ→ㄓ(tone)
+spatial-118	spatial	ㄉㄧㄠˉㄎㄜㄓ	雕刻	ˋ→ㄓ(tone)
+spatial-119	spatial	ㄔㄣˊㄨㄣㄓㄑㄧㄢˋ	陳文茜	ˊ→ㄓ(tone)
+spatial-120	spatial	ㄎㄞˉㄆㄧˇ	開闢	ˋ→ˇ(tone)
+spatial-121	spatial	ㄔㄥˊㄅㄠㄉ	城堡	ˇ→ㄉ(tone)
+spatial-122	spatial	ㄑㄧㄢㄓㄋㄧㄢˊ	前年	ˊ→ㄓ(tone)
+spatial-123	spatial	ㄕㄐㄅㄧㄥˉ	士兵	ˋ→ㄐ(tone)
+spatial-124	spatial	ㄍㄤˉㄎㄞˉㄕˋ	剛開始	ˇ→ˋ(tone)
+spatial-125	spatial	ㄖㄣˊㄕㄣˉㄍㄨㄥˉㄐㄧ˙	人身攻擊	ˊ→˙(tone)
+spatial-126	spatial	ㄋㄟˋㄍㄜ˙	內閣	ˊ→˙(tone)
+spatial-127	spatial	ㄊㄨㄢˊㄉㄨㄟˇ	團隊	ˋ→ˇ(tone)
+spatial-128	spatial	ㄗˋㄍㄠˋㄈㄣㄐㄩㄥˇ	自告奮勇	ˋ→ㄐ(tone)
+spatial-129	spatial	ㄍㄨㄛˊㄇㄧㄣˊㄐㄧㄠˋㄩㄓ	國民教育	ˋ→ㄓ(tone)
+spatial-130	spatial	ㄐㄧㄝˊㄩㄣˇㄐㄩˊ	捷運局	ˋ→ˇ(tone)
+spatial-131	spatial	ㄕㄓㄌㄧㄡˋㄖˋ	十六日	ˊ→ㄓ(tone)
+spatial-132	spatial	ㄉㄚˋㄉㄚㄍㄓㄜˊㄎㄡˋ	大打折扣	ˇ→ㄍ(tone)
+spatial-133	spatial	ㄨㄛˋㄏㄨㄟˋ	我會	ˇ→ˋ(tone)
+spatial-134	spatial	ㄏㄚˉㄌㄧˋㄅㄛˉㄊㄜˇ	哈利波特	ˋ→ˇ(tone)
+spatial-135	spatial	ㄇㄞㄐㄎㄜˋㄈㄥˉ	麥克風	ˋ→ㄐ(tone)
+extra_key-001	extra_key	ㄌㄠˇㄖㄖㄣˊ	老人	重複第4鍵 ㄖ
+extra_key-002	extra_key	ㄐㄩˉㄓㄓㄨˋ	居住	重複第4鍵 ㄓ
+extra_key-003	extra_key	ㄓㄨㄥˉㄒㄧㄠˇㄒㄩㄝˊㄒㄧㄧㄠˋ	中小學校	重複第14鍵 ㄧ
+extra_key-004	extra_key	ㄨㄨㄟˇㄩㄢˊ	委員	重複第1鍵 ㄨ
+extra_key-005	extra_key	ㄌㄌㄧˋㄩㄢˋ	立院	重複第1鍵 ㄌ
+extra_key-006	extra_key	ㄗˋㄔㄥㄥˉ	自稱	重複第4鍵 ㄥ
+extra_key-007	extra_key	ㄏㄜˊㄎㄨㄤㄤˋ	何況	重複第6鍵 ㄤ
+extra_key-008	extra_key	ㄉㄨㄥˋㄘㄘˊ	動詞	重複第5鍵 ㄘ
+extra_key-009	extra_key	ㄩㄩㄢˇㄌㄧˊ	遠離	重複第1鍵 ㄩ
+extra_key-010	extra_key	ㄧㄥˇㄆㄧㄢㄢˋ	影片	重複第6鍵 ㄢ
+extra_key-011	extra_key	ㄏㄏㄞˇㄨㄞˋ	海外	重複第1鍵 ㄏ
+extra_key-012	extra_key	ㄏㄨㄥˊㄅㄅㄧㄠˉㄇㄧˇㄐㄧㄡˇ	紅標米酒	重複第5鍵 ㄅ
+extra_key-013	extra_key	ㄕㄨㄛˉㄍㄍㄨˋㄕˋ	說故事	重複第5鍵 ㄍ
+extra_key-014	extra_key	ㄘㄞˊㄔㄔㄢˇㄑㄩㄢˊ	財產權	重複第4鍵 ㄔ
+extra_key-015	extra_key	ㄕㄨˋㄌㄌㄧㄣˊ	樹林	重複第4鍵 ㄌ
+extra_key-016	extra_key	ㄌㄧˋㄕˇㄒㄩㄝˊㄐㄧㄧㄚˉ	歷史學家	重複第11鍵 ㄧ
+extra_key-017	extra_key	ㄕˋㄔㄔㄤˇ	市場	重複第3鍵 ㄔ
+extra_key-018	extra_key	ㄇㄡˇˇㄓㄨㄥˇ	某種	重複第3鍵 ˇ
+extra_key-019	extra_key	ㄅㄨˋㄏㄠˇㄧㄧˋㄙˋ	不好意思	重複第7鍵 ㄧ
+extra_key-020	extra_key	ㄔㄔㄨㄥˉㄈㄣˋ	充分	重複第1鍵 ㄔ
+extra_key-021	extra_key	ㄩㄥˋㄘㄘㄢˉ	用餐	重複第4鍵 ㄘ
+extra_key-022	extra_key	ㄕㄡㄡˋㄈㄤˇ	受訪	重複第2鍵 ㄡ
+extra_key-023	extra_key	ㄑㄑㄧˉㄋㄧㄢˊ	七年	重複第1鍵 ㄑ
+extra_key-024	extra_key	ㄨㄨㄣˉㄉㄨˋ	溫度	重複第1鍵 ㄨ
+extra_key-025	extra_key	ㄒㄩㄩㄢˉㄉㄠˇ	宣導	重複第2鍵 ㄩ
+extra_key-026	extra_key	ㄔㄔㄨˉㄖㄣˋ	出任	重複第1鍵 ㄔ
+extra_key-027	extra_key	ㄒㄧㄝˇㄒㄧㄣˋˋ	寫信	重複第8鍵 ˋ
+extra_key-028	extra_key	ㄅㄨㄨˋㄐㄧㄣˇㄕˋ	不僅是	重複第2鍵 ㄨ
+extra_key-029	extra_key	ㄌㄧㄢˊˊㄒㄧㄢˋ	連線	重複第4鍵 ˊ
+extra_key-030	extra_key	ㄆㄨˇㄆㄆㄧㄢˋ	普遍	重複第4鍵 ㄆ
+extra_key-031	extra_key	ㄇㄧㄠˊㄏㄏㄨㄟˋ	描繪	重複第5鍵 ㄏ
+extra_key-032	extra_key	ㄍㄍㄨㄛˊㄨˋ	國務	重複第1鍵 ㄍ
+extra_key-033	extra_key	ㄨㄨㄛˇㄧㄡˋ	我又	重複第1鍵 ㄨ
+extra_key-034	extra_key	ㄔㄥˊㄐㄧㄡㄡˋ	成就	重複第6鍵 ㄡ
+extra_key-035	extra_key	ㄧˉㄐㄧˋㄓˉㄔㄤˊˊ	一技之長	重複第10鍵 ˊ
+extra_key-036	extra_key	ㄐㄧㄧㄚˉㄕㄤˋ	加上	重複第2鍵 ㄧ
+extra_key-037	extra_key	ㄐㄐㄧㄡˋㄒㄩㄝˊ	就學	重複第1鍵 ㄐ
+extra_key-038	extra_key	ㄏㄨㄟˋㄅㄨㄨˊㄏㄨㄟˋ	會不會	重複第6鍵 ㄨ
+extra_key-039	extra_key	ㄒㄩㄩㄝˊㄕㄥˉㄏㄨㄟˋ	學生會	重複第2鍵 ㄩ
+extra_key-040	extra_key	ㄒㄧㄧㄠˉㄕㄡˋ	銷售	重複第2鍵 ㄧ
+extra_key-041	extra_key	ㄊㄊㄧˇㄒㄧˋ	體系	重複第1鍵 ㄊ
+extra_key-042	extra_key	ㄖㄖㄨㄥˊㄐㄧˉㄌㄩˋ	容積率	重複第1鍵 ㄖ
+extra_key-043	extra_key	ㄍㄨㄤˉㄉㄧㄝㄝˊ	光碟	重複第7鍵 ㄝ
+extra_key-044	extra_key	ㄍㄨㄛˊㄐㄧㄚˉㄓㄨˇㄧˋˋ	國家主義	重複第13鍵 ˋ
+extra_key-045	extra_key	ㄓˉㄏㄡˋˋ	之後	重複第5鍵 ˋ
+extra_key-046	extra_key	ㄅㄨˋㄧㄥˉㄍㄞㄞˉ	不應該	重複第8鍵 ㄞ
+extra_key-047	extra_key	ㄎㄨㄟㄟˉㄙㄨㄣˇ	虧損	重複第3鍵 ㄟ
+extra_key-048	extra_key	ㄨˊㄉㄤˇㄐㄐㄧˊ	無黨籍	重複第6鍵 ㄐ
+extra_key-049	extra_key	ㄒㄩㄣˋㄙㄙㄨˋ	迅速	重複第5鍵 ㄙ
+extra_key-050	extra_key	ㄑㄧㄠˇㄎㄜˋˋㄌㄧˋ	巧克力	重複第7鍵 ˋ
+extra_key-051	extra_key	ㄧˉㄅㄅㄢˉ	一般	重複第3鍵 ㄅ
+extra_key-052	extra_key	ㄩㄣˋㄑㄑㄧˋ	運氣	重複第4鍵 ㄑ
+extra_key-053	extra_key	ㄓㄜㄜˋㄒㄧㄝˉㄖㄣˊ	這些人	重複第2鍵 ㄜ
+extra_key-054	extra_key	ㄌㄧˋㄕㄕˇㄒㄧˋ	歷史系	重複第4鍵 ㄕ
+extra_key-055	extra_key	ㄔㄤㄤˋㄆㄧㄢˋ	唱片	重複第2鍵 ㄤ
+extra_key-056	extra_key	ㄇㄚˇㄌㄞˊˊ	馬來	重複第6鍵 ˊ
+extra_key-057	extra_key	ㄊㄧㄢㄢˉㄓㄣˉ	天真	重複第3鍵 ㄢ
+extra_key-058	extra_key	ㄞˋㄑㄧㄧㄥˊ	愛情	重複第4鍵 ㄧ
+extra_key-059	extra_key	ㄇㄚㄚˇㄌㄨˋ	馬路	重複第2鍵 ㄚ
+extra_key-060	extra_key	ㄌㄧㄤˊㄕㄣˉㄉㄧㄥˋㄗㄨㄛㄛˋ	量身訂做	重複第14鍵 ㄛ
+extra_key-061	extra_key	ㄋㄚˇˇㄕˊ	那時	重複第3鍵 ˇ
+extra_key-062	extra_key	ㄉㄢㄢˉㄧˉ	單一	重複第2鍵 ㄢ
+extra_key-063	extra_key	ㄐㄧㄠˋㄊㄊㄨˊ	教徒	重複第5鍵 ㄊ
+extra_key-064	extra_key	ㄏㄨㄟˋㄓㄤˇˇ	會長	重複第7鍵 ˇ
+extra_key-065	extra_key	ㄕˋㄕˊㄕㄕㄤˋ	事實上	重複第5鍵 ㄕ
+extra_key-066	extra_key	ㄊㄧㄥˊㄔㄜㄜˉㄨㄟˋ	停車位	重複第6鍵 ㄜ
+extra_key-067	extra_key	ㄧˉㄑㄧㄝˋˋㄉㄡˉㄕˋ	一切都是	重複第6鍵 ˋ
+extra_key-068	extra_key	ㄅㄧˇㄘˇㄓㄓˉㄐㄧㄢˉ	彼此之間	重複第6鍵 ㄓ
+extra_key-069	extra_key	ㄉㄨㄛˉㄩㄩㄣˊ	多雲	重複第5鍵 ㄩ
+extra_key-070	extra_key	ㄉㄧˋㄈㄤˉㄒㄧㄧㄥˋ	地方性	重複第8鍵 ㄧ
+extra_key-071	extra_key	ㄧˋㄌㄧㄧㄢˊㄔㄨㄢˋ	一連串	重複第4鍵 ㄧ
+extra_key-072	extra_key	ㄍㄨㄥㄥˉㄋㄥˊ	功能	重複第3鍵 ㄥ
+extra_key-073	extra_key	ㄍㄡˉㄊㄊㄨㄥˉ	溝通	重複第4鍵 ㄊ
+extra_key-074	extra_key	ㄖㄨˋㄑㄑㄧㄣˉ	入侵	重複第4鍵 ㄑ
+extra_key-075	extra_key	ㄑㄧㄢˊˊㄋㄥˊ	潛能	重複第4鍵 ˊ
+extra_key-076	extra_key	ㄍㄨㄨㄥˉㄔㄜˉ	公車	重複第2鍵 ㄨ
+extra_key-077	extra_key	ㄓㄓㄨㄥˉㄩˊ	終於	重複第1鍵 ㄓ
+extra_key-078	extra_key	ㄉㄧㄢˋㄗˇㄒㄧㄧㄣˋㄒㄧㄤˉ	電子信箱	重複第8鍵 ㄧ
+extra_key-079	extra_key	ㄒㄧㄧㄥˊㄗㄨㄥˉㄅㄨˋㄇㄧㄥˊ	行蹤不明	重複第2鍵 ㄧ
+extra_key-080	extra_key	ㄧㄧˉㄉㄧㄢˇㄧㄝˇㄅㄨˊ	一點也不	重複第1鍵 ㄧ
+extra_key-081	extra_key	ㄕㄣˊˊㄐㄧㄥˉ	神經	重複第3鍵 ˊ
+extra_key-082	extra_key	ㄐㄧㄚˉㄒㄧㄧㄤˉ	家鄉	重複第6鍵 ㄧ
+extra_key-083	extra_key	ㄔㄠㄠˉㄧㄣˉㄆㄛˉ	超音波	重複第2鍵 ㄠ
+extra_key-084	extra_key	ㄆㄆㄛˉㄙˉㄨㄢˉ	波斯灣	重複第1鍵 ㄆ
+extra_key-085	extra_key	ㄒㄧㄥˊˊㄔㄜˉ	行車	重複第4鍵 ˊ
+extra_key-086	extra_key	ㄇㄧㄢˋㄇㄇㄠˋ	面貌	重複第5鍵 ㄇ
+extra_key-087	extra_key	ㄧㄥˉㄍㄍㄞˉ	應該	重複第4鍵 ㄍ
+extra_key-088	extra_key	ㄧㄢˊㄏㄏㄞˇ	沿海	重複第4鍵 ㄏ
+extra_key-089	extra_key	ㄧㄠˊㄩㄩㄢˇ	遙遠	重複第4鍵 ㄩ
+extra_key-090	extra_key	ㄧˉㄈㄤㄤˉ	一方	重複第4鍵 ㄤ
+extra_key-091	extra_key	ㄧˋㄅㄛㄛˉ	一波	重複第4鍵 ㄛ
+extra_key-092	extra_key	ㄧㄥˊㄧㄧㄝˋㄜˊ	營業額	重複第4鍵 ㄧ
+extra_key-093	extra_key	ㄐㄧㄡㄡˋㄏㄠˇ	就好	重複第3鍵 ㄡ
+extra_key-094	extra_key	ㄏㄜㄜˊㄕˋ	合適	重複第2鍵 ㄜ
+extra_key-095	extra_key	ㄍㄠˉㄐㄧㄚㄚˋ	高價	重複第6鍵 ㄚ
+extra_key-096	extra_key	ㄧˉㄍㄨㄥㄥˋ	一共	重複第5鍵 ㄥ
+extra_key-097	extra_key	ㄩˇㄏㄏㄡˋㄔㄨㄣˉㄙㄨㄣˇ	雨後春筍	重複第3鍵 ㄏ
+extra_key-098	extra_key	ㄌㄧㄧˋㄊㄠˊㄨㄢˇ	立陶宛	重複第2鍵 ㄧ
+extra_key-099	extra_key	ㄐㄧㄝˇㄐㄩㄝˊㄓㄓˉㄉㄠˋ	解決之道	重複第9鍵 ㄓ
+extra_key-100	extra_key	ㄔㄥˊㄕㄕˋㄕㄜˋㄐㄧˋ	程式設計	重複第4鍵 ㄕ
+extra_key-101	extra_key	ㄑㄧㄧㄣˉㄆㄥˊㄏㄠˇㄧㄡˇ	親朋好友	重複第2鍵 ㄧ
+extra_key-102	extra_key	ㄏㄨㄛˊㄉㄨㄨㄥˋㄓㄨㄥˉㄒㄧㄣˉ	活動中心	重複第6鍵 ㄨ
+extra_key-103	extra_key	ㄧˉㄔㄔㄥˊㄅㄨˊㄅㄧㄢˋ	一成不變	重複第3鍵 ㄔ
+extra_key-104	extra_key	ㄏㄨㄢˊㄐㄧㄥˋㄐㄐㄧㄠˋㄩˋ	環境教育	重複第9鍵 ㄐ
+extra_key-105	extra_key	ㄙㄢˉㄕˊㄅㄅㄚˉ	三十八	重複第6鍵 ㄅ
+extra_key-106	extra_key	ㄎㄎㄞˉㄈㄚˉㄔㄨˉ	開發出	重複第1鍵 ㄎ
+extra_key-107	extra_key	ㄅㄅㄚˉㄉㄧㄢˇ	八點	重複第1鍵 ㄅ
+extra_key-108	extra_key	ㄘㄘㄞˊㄋㄥˊ	才能	重複第1鍵 ㄘ
+extra_key-109	extra_key	ㄇㄟˇㄍㄨㄛˊㄖㄣㄣˊ	美國人	重複第9鍵 ㄣ
+extra_key-110	extra_key	ㄒㄩˇㄎㄜˇˇ	許可	重複第6鍵 ˇ
+extra_key-111	extra_key	ㄗㄗㄨㄛˋㄨㄢˊ	做完	重複第1鍵 ㄗ
+extra_key-112	extra_key	ㄆㄧㄧˉㄆㄧㄥˊ	批評	重複第2鍵 ㄧ
+extra_key-113	extra_key	ㄧㄣˇㄌㄌㄧˋ	引力	重複第4鍵 ㄌ
+extra_key-114	extra_key	ㄅㄧˇㄐㄧㄠㄠˋㄉㄨㄛˉ	比較多	重複第6鍵 ㄠ
+extra_key-115	extra_key	ㄊㄞˊㄨㄢㄢˉㄌㄧˋㄕˇ	台灣歷史	重複第5鍵 ㄢ
+extra_key-116	extra_key	ㄇㄨㄨˋㄉㄧˋㄉㄧˋ	目的地	重複第2鍵 ㄨ
+extra_key-117	extra_key	ㄕˊㄎㄨㄥㄥˉ	時空	重複第5鍵 ㄥ
+extra_key-118	extra_key	ㄅㄨˊㄍㄨㄨㄛˋ	不過	重複第5鍵 ㄨ
+extra_key-119	extra_key	ㄔㄨˇㄌㄌㄧˇㄑㄧˋ	處理器	重複第4鍵 ㄌ
+extra_key-120	extra_key	ㄓˇㄕㄕㄨˋ	指數	重複第3鍵 ㄕ
+extra_key-121	extra_key	ㄩㄢㄢˊㄕˇ	原始	重複第2鍵 ㄢ
+extra_key-122	extra_key	ㄧˉㄅㄢˉㄦˊㄧㄧㄢˊ	一般而言	重複第8鍵 ㄧ
+extra_key-123	extra_key	ㄓㄨㄢˉㄊㄧˊㄧㄢˊㄐㄧㄡˋˋ	專題研究	重複第14鍵 ˋ
+extra_key-124	extra_key	ㄆㄆㄛˉㄙˉ	波斯	重複第1鍵 ㄆ
+extra_key-125	extra_key	ㄋㄋㄧˇㄧㄠˋ	你要	重複第1鍵 ㄋ
+extra_key-126	extra_key	ㄐㄧㄝˊㄩㄣㄣˋㄐㄩˊ	捷運局	重複第6鍵 ㄣ
+extra_key-127	extra_key	ㄕㄥˉㄔㄢㄢˇㄓㄜˇ	生產者	重複第5鍵 ㄢ
+extra_key-128	extra_key	ㄧˉㄏㄨㄟˇㄦˊˊ	一會兒	重複第8鍵 ˊ
+extra_key-129	extra_key	ㄍㄨㄥˋㄊㄨㄥˊㄊㄊㄧˇ	共同體	重複第9鍵 ㄊ
+extra_key-130	extra_key	ㄞˋㄍㄨㄨㄛˊ	愛國	重複第4鍵 ㄨ
+missing_key-001	missing_key	ㄅㄧˋㄎㄚㄙㄨㄛˇ	畢卡索	漏第6鍵 ˇ
+missing_key-002	missing_key	ㄏㄞˊㄏㄨˋ	還會	漏第6鍵 ㄟ
+missing_key-003	missing_key	ㄩˊㄧㄝ	漁業	漏第5鍵 ˋ
+missing_key-004	missing_key	ㄕㄣˉㄎˋ	深刻	漏第5鍵 ㄜ
+missing_key-005	missing_key	ㄧㄝˇㄧㄝˋ	血液	漏第1鍵 ㄒ
+missing_key-006	missing_key	ㄒㄧㄣˉㄆㄧˊㄑㄧˋㄏㄜˊ	心平氣和	漏第7鍵 ㄥ
+missing_key-007	missing_key	ㄧㄡˋㄘˇ	就此	漏第1鍵 ㄐ
+missing_key-008	missing_key	ㄕˇㄩㄥˋㄓˇ	使用者	漏第7鍵 ㄜ
+missing_key-009	missing_key	ㄕㄥㄨˋ	生物	漏第3鍵 ˉ
+missing_key-010	missing_key	ㄓㄨㄢㄊㄧˊ	專題	漏第4鍵 ˉ
+missing_key-011	missing_key	ㄧˋㄕㄨˋㄒㄩㄝㄩㄢˋ	藝術學院	漏第9鍵 ˊ
+missing_key-012	missing_key	ㄇㄟㄌㄧˋ	美麗	漏第3鍵 ˇ
+missing_key-013	missing_key	ㄍㄨㄛˊㄐㄧㄕˋㄔㄤˇ	國際市場	漏第7鍵 ˋ
+missing_key-014	missing_key	ㄉㄨㄟˋㄓㄥˋㄒㄧㄚˋㄧㄠ	對症下藥	漏第14鍵 ˋ
+missing_key-015	missing_key	ㄧㄡˇㄉㄧㄢˇㄒㄧˋ	有點像	漏第10鍵 ㄤ
+missing_key-016	missing_key	ㄇㄟˇㄕㄨˋㄍㄢˇ	美術館	漏第8鍵 ㄨ
+missing_key-017	missing_key	ㄙˉㄅㄞˇ	三百	漏第2鍵 ㄢ
+missing_key-018	missing_key	ㄅㄟㄆㄛˋ	被迫	漏第3鍵 ˋ
+missing_key-019	missing_key	ㄜㄙˇ	餓死	漏第2鍵 ˋ
+missing_key-020	missing_key	ㄍˉㄨˇ	歌舞	漏第2鍵 ㄜ
+missing_key-021	missing_key	ㄐˉㄓˋ	機制	漏第2鍵 ㄧ
+missing_key-022	missing_key	ㄅㄣㄌㄞˊ	本來	漏第3鍵 ˇ
+missing_key-023	missing_key	ㄉㄨㄥˉㄧˋ	冬季	漏第5鍵 ㄐ
+missing_key-024	missing_key	ㄨㄢˊㄑㄩˊㄕˋ	完全是	漏第6鍵 ㄢ
+missing_key-025	missing_key	ㄨㄢˇㄘˉ	晚餐	漏第5鍵 ㄢ
+missing_key-026	missing_key	ㄥˉㄨㄟˋ	風味	漏第1鍵 ㄈ
+missing_key-027	missing_key	ㄇㄟㄋㄧㄢˊ	每年	漏第3鍵 ˇ
+missing_key-028	missing_key	ㄐㄧㄝˉㄒㄚˋㄌㄞˊ	接下來	漏第6鍵 ㄧ
+missing_key-029	missing_key	ㄚˉㄨㄥˉ	阿公	漏第3鍵 ㄍ
+missing_key-030	missing_key	ㄐㄧㄤˇㄐㄧㄣ	獎金	漏第8鍵 ˉ
+missing_key-031	missing_key	ㄒㄧㄡˉㄉㄧㄥ	修訂	漏第8鍵 ˋ
+missing_key-032	missing_key	ㄅㄨˋㄜˊㄅㄨˋ	不得不	漏第4鍵 ㄉ
+missing_key-033	missing_key	ㄉㄢˉㄨㄟ	單位	漏第6鍵 ˋ
+missing_key-034	missing_key	ㄔㄨㄥˉㄕㄥˊㄉㄧㄈㄤˉ	沖繩地方	漏第10鍵 ˋ
+missing_key-035	missing_key	ㄓˉㄓㄨㄥ	之中	漏第6鍵 ˉ
+missing_key-036	missing_key	ㄟˋㄩㄥˋ	費用	漏第1鍵 ㄈ
+missing_key-037	missing_key	ㄘㄢㄩˇㄓㄜˇ	參與者	漏第3鍵 ˉ
+missing_key-038	missing_key	ㄕㄡˇㄏㄨ	守護	漏第6鍵 ˋ
+missing_key-039	missing_key	ㄥˊㄕㄨˊ	成熟	漏第1鍵 ㄔ
+missing_key-040	missing_key	ㄅㄨˋㄐㄧㄥˇㄑˋ	不景氣	漏第9鍵 ㄧ
+missing_key-041	missing_key	ㄧˇㄩㄥˋ	啟用	漏第1鍵 ㄑ
+missing_key-042	missing_key	ㄈㄚˇㄣˊ	法人	漏第4鍵 ㄖ
+missing_key-043	missing_key	ㄧˊㄉㄧㄥˋㄡˇ	一定有	漏第7鍵 ㄧ
+missing_key-044	missing_key	ㄎㄜˇㄋˊㄕˋ	可能是	漏第5鍵 ㄥ
+missing_key-045	missing_key	ㄇˇㄕㄨˋㄒㄧˋ	美術系	漏第2鍵 ㄟ
+missing_key-046	missing_key	ㄉㄥˉㄨㄤˉ	燈光	漏第4鍵 ㄍ
+missing_key-047	missing_key	ㄧㄚˋㄐㄧㄤˋ	下降	漏第1鍵 ㄒ
+missing_key-048	missing_key	ㄈㄚˉㄒㄧㄥ	發行	漏第7鍵 ˊ
+missing_key-049	missing_key	ㄕㄕˊㄕㄤˋ	事實上	漏第2鍵 ˋ
+missing_key-050	missing_key	ㄋㄧㄢㄓㄨㄥˉ	年終	漏第4鍵 ˊ
+missing_key-051	missing_key	ㄐㄢˋㄉㄧㄥˋ	鑑定	漏第2鍵 ㄧ
+missing_key-052	missing_key	ㄑㄝˋㄧㄡˋ	卻又	漏第2鍵 ㄩ
+missing_key-053	missing_key	ㄕㄡˋㄒㄧˋㄩˊ	受限於	漏第6鍵 ㄢ
+missing_key-054	missing_key	ㄨㄥˋㄊㄢˊㄅㄨˋㄉㄜˊ	動彈不得	漏第1鍵 ㄉ
+missing_key-055	missing_key	ㄌㄨㄣㄌㄧㄡˊ	輪流	漏第4鍵 ˊ
+missing_key-056	missing_key	ㄏㄨㄚˊㄕㄥㄉㄨㄣˋ	華盛頓	漏第7鍵 ˋ
+missing_key-057	missing_key	ㄅㄚˉㄌㄧˇㄉˇ	峇里島	漏第8鍵 ㄠ
+missing_key-058	missing_key	ㄉㄧㄌㄧㄡˋ	第六	漏第3鍵 ˋ
+missing_key-059	missing_key	ㄈㄨˊㄜˋ	輻射	漏第4鍵 ㄕ
+missing_key-060	missing_key	ㄩㄥㄕㄨㄟˇ	用水	漏第3鍵 ˋ
+missing_key-061	missing_key	ㄏㄢˊㄍㄨㄛ	韓國	漏第7鍵 ˊ
+missing_key-062	missing_key	ㄉㄨㄥㄘˊ	動詞	漏第4鍵 ˋ
+missing_key-063	missing_key	ㄩˇㄉㄧˋ	取締	漏第1鍵 ㄑ
+missing_key-064	missing_key	ㄗㄢˋㄥˊ	贊成	漏第4鍵 ㄔ
+missing_key-065	missing_key	ㄅㄧˋㄉㄤˉ	便當	漏第3鍵 ㄢ
+missing_key-066	missing_key	ㄗㄜˊㄖㄣˋㄍㄢ	責任感	漏第9鍵 ˇ
+missing_key-067	missing_key	ㄇㄧㄠㄌㄧˋ	苗栗	漏第4鍵 ˊ
+missing_key-068	missing_key	ㄐㄧˇㄈˉㄓㄨㄥˉ	幾分鐘	漏第5鍵 ㄣ
+missing_key-069	missing_key	ㄐㄝˊㄍㄨㄛˇㄕˋ	結果是	漏第2鍵 ㄧ
+missing_key-070	missing_key	ㄚˉㄍㄣˉㄊㄧㄥ	阿根廷	漏第9鍵 ˊ
+missing_key-071	missing_key	ㄐㄧㄠˋㄌㄧㄢ	教練	漏第8鍵 ˋ
+missing_key-072	missing_key	ㄅㄠˇㄒㄧˇ	保險	漏第6鍵 ㄢ
+missing_key-073	missing_key	ㄐㄧㄠˉㄌㄩ	焦慮	漏第7鍵 ˋ
+missing_key-074	missing_key	ㄋㄢㄐㄧㄥˉ	南京	漏第3鍵 ˊ
+missing_key-075	missing_key	ㄅˋㄍㄨㄢˇ	不管	漏第2鍵 ㄨ
+missing_key-076	missing_key	ㄧˊㄎㄨㄞˋㄦ	一塊兒	漏第8鍵 ˉ
+missing_key-077	missing_key	ㄍˇㄅㄨˋㄏㄠˇ	搞不好	漏第2鍵 ㄠ
+missing_key-078	missing_key	ㄍㄨㄥˉㄇㄧˊ	公民	漏第7鍵 ㄣ
+missing_key-079	missing_key	ˋㄉㄧㄢˇㄧˋㄉㄧˉ	一點一滴	漏第1鍵 ㄧ
+missing_key-080	missing_key	ㄌㄞˊㄅㄣˉ	來賓	漏第5鍵 ㄧ
+missing_key-081	missing_key	ㄓㄨㄢˇㄅㄧㄢˋㄔˊ	轉變成	漏第10鍵 ㄥ
+missing_key-082	missing_key	ㄌㄧㄠˊㄧㄤˇㄩㄢ	療養院	漏第10鍵 ˋ
+missing_key-083	missing_key	ㄉㄥˇㄉˇ	等等	漏第5鍵 ㄥ
+missing_key-084	missing_key	ㄕㄨˉㄖㄨˋㄈˇ	輸入法	漏第8鍵 ㄚ
+missing_key-085	missing_key	ㄡˉㄕˊ	收拾	漏第1鍵 ㄕ
+missing_key-086	missing_key	ㄐˇㄊㄧㄢˉ	幾天	漏第2鍵 ㄧ
+missing_key-087	missing_key	ㄎㄜˇㄧˇㄕㄨㄛˉㄕ	可以說是	漏第11鍵 ˋ
+missing_key-088	missing_key	ˉㄒㄩㄣˋㄙㄨㄛˇ	資訊所	漏第1鍵 ㄗ
+missing_key-089	missing_key	ㄋㄨˊㄉㄧˋ	農地	漏第3鍵 ㄥ
+missing_key-090	missing_key	ㄔˉㄓˉㄨㄟˊ	稱之為	漏第2鍵 ㄥ
+missing_key-091	missing_key	ㄈˇㄓㄥˋ	反正	漏第2鍵 ㄢ
+missing_key-092	missing_key	ㄓˋㄗㄠˋㄔㄨˉㄞˊ	製造出來	漏第9鍵 ㄌ
+missing_key-093	missing_key	ㄓㄨㄥㄕㄢˉㄊㄤˊ	中山堂	漏第4鍵 ˉ
+missing_key-094	missing_key	ㄓㄡˉㄇˋ	週末	漏第5鍵 ㄛ
+missing_key-095	missing_key	ㄛˊㄨˋ	博物	漏第1鍵 ㄅ
+missing_key-096	missing_key	ㄋㄥˊㄧㄤˋ	能量	漏第4鍵 ㄌ
+missing_key-097	missing_key	ㄅㄟˇㄅˋ	北部	漏第5鍵 ㄨ
+missing_key-098	missing_key	ㄗㄛˇㄕㄡˇ	左手	漏第2鍵 ㄨ
+missing_key-099	missing_key	ㄥˇㄊㄧˇ	整體	漏第1鍵 ㄓ
+missing_key-100	missing_key	ㄐㄧˉㄕˋ	監事	漏第3鍵 ㄢ
+missing_key-101	missing_key	ㄧㄌㄧㄤˇ	一兩	漏第2鍵 ˋ
+missing_key-102	missing_key	ㄓㄡˉㄒㄧㄡˉㄦㄖˋ	週休二日	漏第9鍵 ˋ
+missing_key-103	missing_key	ㄧㄤˇㄔㄥ	養成	漏第6鍵 ˊ
+missing_key-104	missing_key	ㄇㄢˋㄉㄨㄟˋ	面對	漏第2鍵 ㄧ
+missing_key-105	missing_key	ㄅㄞˋㄏㄨˋ	拜會	漏第6鍵 ㄟ
+missing_key-106	missing_key	ㄩㄝˋㄉㄧㄥˋ	確定	漏第1鍵 ㄑ
+missing_key-107	missing_key	ㄋㄧㄢˊㄡˇ	年有	漏第5鍵 ㄧ
+missing_key-108	missing_key	ㄕㄡˇㄉㄢˋ	手段	漏第5鍵 ㄨ
+missing_key-109	missing_key	ㄒㄝˊㄓㄜˇ	學者	漏第2鍵 ㄩ
+missing_key-110	missing_key	ㄩㄝˋㄧˇ	月底	漏第4鍵 ㄉ
+missing_key-111	missing_key	ㄘㄨㄥˊㄌㄞˊㄅㄨ	從來不	漏第10鍵 ˋ
+missing_key-112	missing_key	ㄖㄨㄣˊ	日文	漏第2鍵 ˋ
+missing_key-113	missing_key	ㄧˋㄊㄥˊ	一同	漏第4鍵 ㄨ
+missing_key-114	missing_key	ㄡˊㄈㄚˇ	頭髮	漏第1鍵 ㄊ
+missing_key-115	missing_key	ㄩˋㄌㄞˊㄩㄝˋ	越來越	漏第2鍵 ㄝ
+missing_key-116	missing_key	ㄐㄧㄡˉㄈˉ	糾紛	漏第6鍵 ㄣ
+missing_key-117	missing_key	ㄑㄩㄢˊㄌㄧˋㄧㄣˉ	權利金	漏第8鍵 ㄐ
+missing_key-118	missing_key	ㄈㄣˉㄅㄧˊ	分別	漏第6鍵 ㄝ
+missing_key-119	missing_key	ㄖㄣㄍㄨㄥˉ	人工	漏第3鍵 ˊ
+missing_key-120	missing_key	ㄊㄢˉㄏㄨㄚˉㄅㄢˇ	天花板	漏第2鍵 ㄧ
+missing_key-121	missing_key	ㄎㄜˋㄈㄨ	克服	漏第6鍵 ˊ
+missing_key-122	missing_key	ㄍˇㄅㄧㄢˉ	改編	漏第2鍵 ㄞ
+missing_key-123	missing_key	ㄗㄟˋㄓㄨˇㄧㄠˋ	最主要	漏第2鍵 ㄨ
+missing_key-124	missing_key	ㄇㄟˇㄖㄨˊ	美容	漏第6鍵 ㄥ
+missing_key-125	missing_key	ㄨˇㄣˉㄓˉㄧˉ	五分之一	漏第3鍵 ㄈ
+missing_key-126	missing_key	ㄝˋㄊㄨㄢˊ	樂團	漏第1鍵 ㄩ
+missing_key-127	missing_key	ㄒㄧㄣㄋㄧㄢˊ	新年	漏第4鍵 ˉ
+missing_key-128	missing_key	ㄘㄞˊㄓㄥ	財政	漏第6鍵 ˋ
+missing_key-129	missing_key	ㄙㄨˊㄕˊ	隨時	漏第3鍵 ㄟ
+missing_key-130	missing_key	ㄨˇㄓㄤˇ	署長	漏第1鍵 ㄕ
+sentence-001	sentence	ㄐㄧㄣˉㄊㄧㄢˉㄊㄧㄢˉㄑㄧˋㄏㄣˇㄏㄠˇ	今天天氣很好	clean; 今天:ㄐㄧㄣ-ㄊㄧㄢ|天氣:ㄊㄧㄢ-ㄑㄧˋ|很:ㄏㄣˇ|好:ㄏㄠˇ
+sentence-002	sentence	ㄐㄧㄣˉㄊㄧㄢˉㄊㄧㄢˉㄑㄧˋㄏㄣˇㄏㄠˉ	今天天氣很好	err:tone 第6音節 ˇ→ˉ; 今天:ㄐㄧㄣ-ㄊㄧㄢ|天氣:ㄊㄧㄢ-ㄑㄧˋ|很:ㄏㄣˇ|好:ㄏㄠˇ
+sentence-003	sentence	ㄨㄛˇㄒㄧㄤˇㄏㄜˉㄧˉㄅㄟˉㄎㄚˉㄈㄟˉ	我想喝一杯咖啡	clean; 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|喝:ㄏㄜ|一杯:ㄧ-ㄅㄟ|咖啡:ㄎㄚ-ㄈㄟ
+sentence-004	sentence	ㄨㄛˇㄒㄧㄤˇㄏㄜˉㄧˉㄅㄟˉㄎㄚˉㄇㄟˉ	我想喝一杯咖啡	err:spatial ㄈ→ㄇ(consonant); 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|喝:ㄏㄜ|一杯:ㄧ-ㄅㄟ|咖啡:ㄎㄚ-ㄈㄟ
+sentence-005	sentence	ㄇㄧㄥˊㄊㄧㄢˉㄗㄠˇㄕㄤˋㄧㄠˋㄎㄞˉㄏㄨㄟˋ	明天早上要開會	clean; 明天:ㄇㄧㄥˊ-ㄊㄧㄢ|早上:ㄗㄠˇ-ㄕㄤˋ|要:ㄧㄠˋ|開會:ㄎㄞ-ㄏㄨㄟˋ
+sentence-006	sentence	ㄇㄥˊㄊㄧㄢˉㄗㄠˇㄕㄤˋㄧㄠˋㄎㄞˉㄏㄨㄟˋ	明天早上要開會	err:medial 第1音節省略 ㄧ; 明天:ㄇㄧㄥˊ-ㄊㄧㄢ|早上:ㄗㄠˇ-ㄕㄤˋ|要:ㄧㄠˋ|開會:ㄎㄞ-ㄏㄨㄟˋ
+sentence-007	sentence	ㄑㄧㄥˇㄨㄣˋㄐㄧㄝˊㄩㄣˋㄓㄢˋㄗㄞˋㄋㄚˇㄌㄧˇ	請問捷運站在哪裡	clean; 請問:ㄑㄧㄥˇ-ㄨㄣˋ|捷運站:ㄐㄧㄝˊ-ㄩㄣˋ-ㄓㄢˋ|在:ㄗㄞˋ|哪裡:ㄋㄚˇ-ㄌㄧˇ
+sentence-008	sentence	ㄑㄧㄥˇㄣˋㄐㄧㄝˊㄩㄣˋㄓㄢˋㄗㄞˋㄋㄚˇㄌㄧˇ	請問捷運站在哪裡	err:medial 第2音節省略 ㄨ; 請問:ㄑㄧㄥˇ-ㄨㄣˋ|捷運站:ㄐㄧㄝˊ-ㄩㄣˋ-ㄓㄢˋ|在:ㄗㄞˋ|哪裡:ㄋㄚˇ-ㄌㄧˇ
+sentence-009	sentence	ㄓㄜˋㄐㄧㄚˉㄘㄢˉㄊㄧㄥˉㄉㄜ˙ㄋㄧㄡˊㄖㄡˋㄇㄧㄢˋㄏㄣˇㄏㄠˇㄔˉ	這家餐廳的牛肉麵很好吃	clean; 這家:ㄓㄜˋ-ㄐㄧㄚ|餐廳:ㄘㄢ-ㄊㄧㄥ|的:ㄉㄜ˙|牛肉麵:ㄋㄧㄡˊ-ㄖㄡˋ-ㄇㄧㄢˋ|很:ㄏㄣˇ|好吃:ㄏㄠˇ-ㄔ
+sentence-010	sentence	ㄓㄜˋㄐㄧㄚˉㄘㄢˉㄊㄧㄥㄥˉㄉㄜ˙ㄋㄧㄡˊㄖㄡˋㄇㄧㄢˋㄏㄣˇㄏㄠˇㄔˉ	這家餐廳的牛肉麵很好吃	err:extra 重複第13鍵 ㄥ; 這家:ㄓㄜˋ-ㄐㄧㄚ|餐廳:ㄘㄢ-ㄊㄧㄥ|的:ㄉㄜ˙|牛肉麵:ㄋㄧㄡˊ-ㄖㄡˋ-ㄇㄧㄢˋ|很:ㄏㄣˇ|好吃:ㄏㄠˇ-ㄔ
+sentence-011	sentence	ㄨㄛˇㄇㄣ˙ㄧˉㄑㄧˇㄑㄩˋㄎㄢˋㄉㄧㄢˋㄧㄥˇㄅㄚ˙	我們一起去看電影吧	clean; 我們:ㄨㄛˇ-ㄇㄣ˙|一起:ㄧ-ㄑㄧˇ|去:ㄑㄩˋ|看:ㄎㄢˋ|電影:ㄉㄧㄢˋ-ㄧㄥˇ|吧:ㄅㄚ˙
+sentence-012	sentence	ㄨㄛˇㄣ˙ㄧˉㄑㄧˇㄑㄩˋㄎㄢˋㄉㄧㄢˋㄧㄥˇㄅㄚ˙	我們一起去看電影吧	err:missing 漏第4鍵 ㄇ; 我們:ㄨㄛˇ-ㄇㄣ˙|一起:ㄧ-ㄑㄧˇ|去:ㄑㄩˋ|看:ㄎㄢˋ|電影:ㄉㄧㄢˋ-ㄧㄥˇ|吧:ㄅㄚ˙
+sentence-013	sentence	ㄒㄧㄝˋㄒㄧㄝ˙ㄋㄧˇㄉㄜ˙ㄅㄤˉㄇㄤˊ	謝謝你的幫忙	clean; 謝謝:ㄒㄧㄝˋ-ㄒㄧㄝ˙|你:ㄋㄧˇ|的:ㄉㄜ˙|幫忙:ㄅㄤ-ㄇㄤˊ
+sentence-014	sentence	ㄒㄧㄝˋㄒㄧㄝ˙ㄋㄧˇㄉㄜㄚㄅㄤˉㄇㄤˊ	謝謝你的幫忙	err:spatial ˙→ㄚ(tone); 謝謝:ㄒㄧㄝˋ-ㄒㄧㄝ˙|你:ㄋㄧˇ|的:ㄉㄜ˙|幫忙:ㄅㄤ-ㄇㄤˊ
+sentence-015	sentence	ㄓㄡˉㄇㄛˋㄨㄛˇㄧㄠˋㄏㄨㄟˊㄊㄞˊㄓㄨㄥˉ	週末我要回台中	clean; 週末:ㄓㄡ-ㄇㄛˋ|我:ㄨㄛˇ|要:ㄧㄠˋ|回:ㄏㄨㄟˊ|台中:ㄊㄞˊ-ㄓㄨㄥ
+sentence-016	sentence	ㄓㄠˉㄇㄛˋㄨㄛˇㄧㄠˋㄏㄨㄟˊㄊㄞˊㄓㄨㄥˉ	週末我要回台中	err:spatial ㄡ→ㄠ(vowel); 週末:ㄓㄡ-ㄇㄛˋ|我:ㄨㄛˇ|要:ㄧㄠˋ|回:ㄏㄨㄟˊ|台中:ㄊㄞˊ-ㄓㄨㄥ
+sentence-017	sentence	ㄌㄠˇㄅㄢˇㄕㄨㄛˉㄒㄧㄚˋㄨˇㄅㄨˋㄩㄥˋㄕㄤˋㄅㄢˉ	老闆說下午不用上班	clean; 老闆:ㄌㄠˇ-ㄅㄢˇ|說:ㄕㄨㄛ|下午:ㄒㄧㄚˋ-ㄨˇ|不用:ㄅㄨˋ-ㄩㄥˋ|上班:ㄕㄤˋ-ㄅㄢ
+sentence-018	sentence	ㄌㄠˇㄅㄢˇㄕㄨㄛˉㄒㄧㄚˋㄨˇㄅㄨˋㄥˋㄕㄤˋㄅㄢˉ	老闆說下午不用上班	err:medial 第7音節省略 ㄩ; 老闆:ㄌㄠˇ-ㄅㄢˇ|說:ㄕㄨㄛ|下午:ㄒㄧㄚˋ-ㄨˇ|不用:ㄅㄨˋ-ㄩㄥˋ|上班:ㄕㄤˋ-ㄅㄢ
+sentence-019	sentence	ㄋㄧˇㄔˉㄍㄨㄛˋㄨㄢˇㄘㄢˉㄌㄜ˙ㄇㄚ˙	你吃過晚餐了嗎	clean; 你:ㄋㄧˇ|吃:ㄔ|過:ㄍㄨㄛˋ|晚餐:ㄨㄢˇ-ㄘㄢ|了:ㄌㄜ˙|嗎:ㄇㄚ˙
+sentence-020	sentence	ㄋㄧˇㄔˉㄍㄨㄛˋㄢˇㄘㄢˉㄌㄜ˙ㄇㄚ˙	你吃過晚餐了嗎	err:medial 第4音節省略 ㄨ; 你:ㄋㄧˇ|吃:ㄔ|過:ㄍㄨㄛˋ|晚餐:ㄨㄢˇ-ㄘㄢ|了:ㄌㄜ˙|嗎:ㄇㄚ˙
+sentence-021	sentence	ㄓㄜˋㄍㄜ˙ㄨㄣˋㄊㄧˊㄏㄣˇㄋㄢˊㄏㄨㄟˊㄉㄚˊ	這個問題很難回答	clean; 這個:ㄓㄜˋ-ㄍㄜ˙|問題:ㄨㄣˋ-ㄊㄧˊ|很:ㄏㄣˇ|難:ㄋㄢˊ|回答:ㄏㄨㄟˊ-ㄉㄚˊ
+sentence-022	sentence	ㄓㄜˋㄍㄜ˙ㄨㄣˋㄊㄧˊㄏㄣˇㄋㄢㄢˊㄏㄨㄟˊㄉㄚˊ	這個問題很難回答	err:extra 重複第17鍵 ㄢ; 這個:ㄓㄜˋ-ㄍㄜ˙|問題:ㄨㄣˋ-ㄊㄧˊ|很:ㄏㄣˇ|難:ㄋㄢˊ|回答:ㄏㄨㄟˊ-ㄉㄚˊ
+sentence-023	sentence	ㄨㄛˇㄉㄜ˙ㄕㄡˇㄐㄧˉㄇㄟˊㄉㄧㄢˋㄌㄜ˙	我的手機沒電了	clean; 我的:ㄨㄛˇ-ㄉㄜ˙|手機:ㄕㄡˇ-ㄐㄧ|沒:ㄇㄟˊ|電:ㄉㄧㄢˋ|了:ㄌㄜ˙
+sentence-024	sentence	ㄨㄛˇㄉㄜ˙ㄕˇㄐㄧˉㄇㄟˊㄉㄧㄢˋㄌㄜ˙	我的手機沒電了	err:missing 漏第8鍵 ㄡ; 我的:ㄨㄛˇ-ㄉㄜ˙|手機:ㄕㄡˇ-ㄐㄧ|沒:ㄇㄟˊ|電:ㄉㄧㄢˋ|了:ㄌㄜ˙
+sentence-025	sentence	ㄨㄛˇㄒㄧˇㄏㄨㄢˉㄊㄧㄥˉㄧㄣˉㄩㄝˋ	我喜歡聽音樂	clean; 我:ㄨㄛˇ|喜歡:ㄒㄧˇ-ㄏㄨㄢ|聽:ㄊㄧㄥ|音樂:ㄧㄣ-ㄩㄝˋ
+sentence-026	sentence	ㄨㄛˇㄒㄧˇㄏㄨㄢˇㄊㄧㄥˉㄧㄣˉㄩㄝˋ	我喜歡聽音樂	err:tone 第3音節 ˉ→ˇ; 我:ㄨㄛˇ|喜歡:ㄒㄧˇ-ㄏㄨㄢ|聽:ㄊㄧㄥ|音樂:ㄧㄣ-ㄩㄝˋ
+sentence-027	sentence	ㄊㄚˉㄇㄟˇㄊㄧㄢˉㄑㄧˊㄐㄧㄠˇㄊㄚˋㄔㄜˉㄕㄤˋㄒㄩㄝˊ	他每天騎腳踏車上學	clean; 他:ㄊㄚ|每天:ㄇㄟˇ-ㄊㄧㄢ|騎:ㄑㄧˊ|腳踏車:ㄐㄧㄠˇ-ㄊㄚˋ-ㄔㄜ|上學:ㄕㄤˋ-ㄒㄩㄝˊ
+sentence-028	sentence	ㄊㄚˉㄇㄟˇㄊㄧㄢˉㄑㄧˊㄐㄧㄠˇㄊㄚˋㄐㄜˉㄕㄤˋㄒㄩㄝˊ	他每天騎腳踏車上學	err:spatial ㄔ→ㄐ(consonant); 他:ㄊㄚ|每天:ㄇㄟˇ-ㄊㄧㄢ|騎:ㄑㄧˊ|腳踏車:ㄐㄧㄠˇ-ㄊㄚˋ-ㄔㄜ|上學:ㄕㄤˋ-ㄒㄩㄝˊ
+sentence-029	sentence	ㄑㄧㄥˇㄅㄚˇㄇㄣˊㄍㄨㄢˉㄑㄧˇㄌㄞˊ	請把門關起來	clean; 請:ㄑㄧㄥˇ|把:ㄅㄚˇ|門:ㄇㄣˊ|關:ㄍㄨㄢ|起來:ㄑㄧˇ-ㄌㄞˊ
+sentence-030	sentence	ㄑㄧㄥˇㄅㄚˇㄇㄣˊㄍㄢˉㄑㄧˇㄌㄞˊ	請把門關起來	err:medial 第4音節省略 ㄨ; 請:ㄑㄧㄥˇ|把:ㄅㄚˇ|門:ㄇㄣˊ|關:ㄍㄨㄢ|起來:ㄑㄧˇ-ㄌㄞˊ
+sentence-031	sentence	ㄇㄧㄥˊㄋㄧㄢˊㄨㄛˇㄇㄣ˙ㄉㄚˇㄙㄨㄢˋㄑㄩˋㄖˋㄅㄣˇㄌㄩˇㄒㄧㄥˊ	明年我們打算去日本旅行	clean; 明年:ㄇㄧㄥˊ-ㄋㄧㄢˊ|我們:ㄨㄛˇ-ㄇㄣ˙|打算:ㄉㄚˇ-ㄙㄨㄢˋ|去:ㄑㄩˋ|日本:ㄖˋ-ㄅㄣˇ|旅行:ㄌㄩˇ-ㄒㄧㄥˊ
+sentence-032	sentence	ㄇㄧㄥˊㄋㄧㄢˊㄛˇㄇㄣ˙ㄉㄚˇㄙㄨㄢˋㄑㄩˋㄖˋㄅㄣˇㄌㄩˇㄒㄧㄥˊ	明年我們打算去日本旅行	err:medial 第3音節省略 ㄨ; 明年:ㄇㄧㄥˊ-ㄋㄧㄢˊ|我們:ㄨㄛˇ-ㄇㄣ˙|打算:ㄉㄚˇ-ㄙㄨㄢˋ|去:ㄑㄩˋ|日本:ㄖˋ-ㄅㄣˇ|旅行:ㄌㄩˇ-ㄒㄧㄥˊ
+sentence-033	sentence	ㄨㄞˋㄇㄧㄢˋㄒㄧㄚˋㄉㄚˋㄩˇㄐㄧˋㄉㄜ˙ㄉㄞˋㄙㄢˇ	外面下大雨記得帶傘	clean; 外面:ㄨㄞˋ-ㄇㄧㄢˋ|下:ㄒㄧㄚˋ|大雨:ㄉㄚˋ-ㄩˇ|記得:ㄐㄧˋ-ㄉㄜ˙|帶:ㄉㄞˋ|傘:ㄙㄢˇ
+sentence-034	sentence	ㄨㄞˋㄇㄧㄢˋㄒㄧㄚˋㄉㄚˋㄩˇˇㄐㄧˋㄉㄜ˙ㄉㄞˋㄙㄢˇ	外面下大雨記得帶傘	err:extra 重複第16鍵 ˇ; 外面:ㄨㄞˋ-ㄇㄧㄢˋ|下:ㄒㄧㄚˋ|大雨:ㄉㄚˋ-ㄩˇ|記得:ㄐㄧˋ-ㄉㄜ˙|帶:ㄉㄞˋ|傘:ㄙㄢˇ
+sentence-035	sentence	ㄇㄚˉㄇㄚ˙ㄗㄞˋㄔㄨˊㄈㄤˊㄓㄨˇㄈㄢˋ	媽媽在廚房煮飯	clean; 媽媽:ㄇㄚ-ㄇㄚ˙|在:ㄗㄞˋ|廚房:ㄔㄨˊ-ㄈㄤˊ|煮:ㄓㄨˇ|飯:ㄈㄢˋ
+sentence-036	sentence	ㄇㄚˉㄇㄚ˙ㄗㄞˋㄔㄨˊㄈㄤˊㄓㄨˇㄢˋ	媽媽在廚房煮飯	err:missing 漏第19鍵 ㄈ; 媽媽:ㄇㄚ-ㄇㄚ˙|在:ㄗㄞˋ|廚房:ㄔㄨˊ-ㄈㄤˊ|煮:ㄓㄨˇ|飯:ㄈㄢˋ
+sentence-037	sentence	ㄓㄜˋㄅㄣˇㄕㄨˉㄈㄟˉㄔㄤˊㄧㄡˇㄑㄩˋ	這本書非常有趣	clean; 這本:ㄓㄜˋ-ㄅㄣˇ|書:ㄕㄨ|非常:ㄈㄟ-ㄔㄤˊ|有趣:ㄧㄡˇ-ㄑㄩˋ
+sentence-038	sentence	ㄓㄜˊㄅㄣˇㄕㄨˉㄈㄟˉㄔㄤˊㄧㄡˇㄑㄩˋ	這本書非常有趣	err:tone 第1音節 ˋ→ˊ; 這本:ㄓㄜˋ-ㄅㄣˇ|書:ㄕㄨ|非常:ㄈㄟ-ㄔㄤˊ|有趣:ㄧㄡˇ-ㄑㄩˋ
+sentence-039	sentence	ㄨㄛˇㄗㄨㄛˊㄊㄧㄢˉㄨㄢˇㄕㄤˋㄕㄨㄟˋㄉㄜ˙ㄏㄣˇㄨㄢˇ	我昨天晚上睡得很晚	clean; 我:ㄨㄛˇ|昨天:ㄗㄨㄛˊ-ㄊㄧㄢ|晚上:ㄨㄢˇ-ㄕㄤˋ|睡:ㄕㄨㄟˋ|得:ㄉㄜ˙|很:ㄏㄣˇ|晚:ㄨㄢˇ
+sentence-040	sentence	ㄨㄛˇㄗㄨㄛˊㄊㄧㄢˉㄨㄢㄉㄕㄤˋㄕㄨㄟˋㄉㄜ˙ㄏㄣˇㄨㄢˇ	我昨天晚上睡得很晚	err:spatial ˇ→ㄉ(tone); 我:ㄨㄛˇ|昨天:ㄗㄨㄛˊ-ㄊㄧㄢ|晚上:ㄨㄢˇ-ㄕㄤˋ|睡:ㄕㄨㄟˋ|得:ㄉㄜ˙|很:ㄏㄣˇ|晚:ㄨㄢˇ
+sentence-041	sentence	ㄍㄨㄥˉㄔㄜˉㄗㄣˇㄇㄜ˙ㄏㄞˊㄇㄟˊㄌㄞˊ	公車怎麼還沒來	clean; 公車:ㄍㄨㄥ-ㄔㄜ|怎麼:ㄗㄣˇ-ㄇㄜ˙|還:ㄏㄞˊ|沒:ㄇㄟˊ|來:ㄌㄞˊ
+sentence-042	sentence	ㄍㄥˉㄔㄜˉㄗㄣˇㄇㄜ˙ㄏㄞˊㄇㄟˊㄌㄞˊ	公車怎麼還沒來	err:medial 第1音節省略 ㄨ; 公車:ㄍㄨㄥ-ㄔㄜ|怎麼:ㄗㄣˇ-ㄇㄜ˙|還:ㄏㄞˊ|沒:ㄇㄟˊ|來:ㄌㄞˊ
+sentence-043	sentence	ㄋㄧˇㄎㄜˇㄧˇㄅㄤˉㄨㄛˇㄆㄞˉㄓㄠˋㄇㄚ˙	你可以幫我拍照嗎	clean; 你:ㄋㄧˇ|可以:ㄎㄜˇ-ㄧˇ|幫:ㄅㄤ|我:ㄨㄛˇ|拍照:ㄆㄞ-ㄓㄠˋ|嗎:ㄇㄚ˙
+sentence-044	sentence	ㄋㄧˇㄎㄜˇㄧˇㄅㄤˉㄛˇㄆㄞˉㄓㄠˋㄇㄚ˙	你可以幫我拍照嗎	err:medial 第5音節省略 ㄨ; 你:ㄋㄧˇ|可以:ㄎㄜˇ-ㄧˇ|幫:ㄅㄤ|我:ㄨㄛˇ|拍照:ㄆㄞ-ㄓㄠˋ|嗎:ㄇㄚ˙
+sentence-045	sentence	ㄨㄛˇㄧㄠˋㄑㄩˋㄧㄣˊㄏㄤˊㄌㄧㄥˇㄑㄧㄢˊ	我要去銀行領錢	clean; 我:ㄨㄛˇ|要:ㄧㄠˋ|去:ㄑㄩˋ|銀行:ㄧㄣˊ-ㄏㄤˊ|領錢:ㄌㄧㄥˇ-ㄑㄧㄢˊ
+sentence-046	sentence	ㄨㄛˇㄧㄠˋㄑㄩˋㄧㄣˊㄏㄤˊㄌㄧㄥˇㄑㄧㄧㄢˊ	我要去銀行領錢	err:extra 重複第21鍵 ㄧ; 我:ㄨㄛˇ|要:ㄧㄠˋ|去:ㄑㄩˋ|銀行:ㄧㄣˊ-ㄏㄤˊ|領錢:ㄌㄧㄥˇ-ㄑㄧㄢˊ
+sentence-047	sentence	ㄐㄧㄣˉㄋㄧㄢˊㄉㄜ˙ㄒㄧㄚˋㄊㄧㄢˉㄊㄜˋㄅㄧㄝˊㄖㄜˋ	今年的夏天特別熱	clean; 今年:ㄐㄧㄣ-ㄋㄧㄢˊ|的:ㄉㄜ˙|夏天:ㄒㄧㄚˋ-ㄊㄧㄢ|特別:ㄊㄜˋ-ㄅㄧㄝˊ|熱:ㄖㄜˋ
+sentence-048	sentence	ㄐㄧㄣˉㄋㄧㄢˊㄉㄜ˙ㄒㄧㄚˋㄊㄧㄢˉㄊㄜˋㄅㄧㄝㄖㄜˋ	今年的夏天特別熱	err:missing 漏第26鍵 ˊ; 今年:ㄐㄧㄣ-ㄋㄧㄢˊ|的:ㄉㄜ˙|夏天:ㄒㄧㄚˋ-ㄊㄧㄢ|特別:ㄊㄜˋ-ㄅㄧㄝˊ|熱:ㄖㄜˋ
+sentence-049	sentence	ㄊㄚˉㄕˋㄨㄛˇㄉㄜ˙ㄉㄚˋㄒㄩㄝˊㄊㄨㄥˊㄒㄩㄝˊ	他是我的大學同學	clean; 他:ㄊㄚ|是:ㄕˋ|我:ㄨㄛˇ|的:ㄉㄜ˙|大學:ㄉㄚˋ-ㄒㄩㄝˊ|同學:ㄊㄨㄥˊ-ㄒㄩㄝˊ
+sentence-050	sentence	ㄊㄚˉㄕˋㄨㄛˇㄉㄜㄧㄉㄚˋㄒㄩㄝˊㄊㄨㄥˊㄒㄩㄝˊ	他是我的大學同學	err:spatial ˙→ㄧ(tone); 他:ㄊㄚ|是:ㄕˋ|我:ㄨㄛˇ|的:ㄉㄜ˙|大學:ㄉㄚˋ-ㄒㄩㄝˊ|同學:ㄊㄨㄥˊ-ㄒㄩㄝˊ
+sentence-051	sentence	ㄑㄧㄥˇㄍㄠˋㄙㄨˋㄨㄛˇㄋㄧˇㄉㄜ˙ㄉㄧㄢˋㄏㄨㄚˋㄏㄠˋㄇㄚˇ	請告訴我你的電話號碼	clean; 請:ㄑㄧㄥˇ|告訴:ㄍㄠˋ-ㄙㄨˋ|我:ㄨㄛˇ|你:ㄋㄧˇ|的:ㄉㄜ˙|電話:ㄉㄧㄢˋ-ㄏㄨㄚˋ|號碼:ㄏㄠˋ-ㄇㄚˇ
+sentence-052	sentence	ㄑㄧㄥˇㄍㄠˋㄙㄨˋㄨㄛˇㄋㄧˇㄉㄜ˙ㄉㄧㄢˋㄏㄨㄚˋㄌㄠˋㄇㄚˇ	請告訴我你的電話號碼	err:spatial ㄏ→ㄌ(consonant); 請:ㄑㄧㄥˇ|告訴:ㄍㄠˋ-ㄙㄨˋ|我:ㄨㄛˇ|你:ㄋㄧˇ|的:ㄉㄜ˙|電話:ㄉㄧㄢˋ-ㄏㄨㄚˋ|號碼:ㄏㄠˋ-ㄇㄚˇ
+sentence-053	sentence	ㄓㄜˋㄊㄧㄠˊㄌㄨˋㄎㄜˇㄧˇㄊㄨㄥˉㄉㄠˋㄍㄠˉㄒㄩㄥˊ	這條路可以通到高雄	clean; 這:ㄓㄜˋ|條:ㄊㄧㄠˊ|路:ㄌㄨˋ|可以:ㄎㄜˇ-ㄧˇ|通:ㄊㄨㄥ|到:ㄉㄠˋ|高雄:ㄍㄠ-ㄒㄩㄥˊ
+sentence-054	sentence	ㄓㄜˋㄊㄠˊㄌㄨˋㄎㄜˇㄧˇㄊㄨㄥˉㄉㄠˋㄍㄠˉㄒㄩㄥˊ	這條路可以通到高雄	err:medial 第2音節省略 ㄧ; 這:ㄓㄜˋ|條:ㄊㄧㄠˊ|路:ㄌㄨˋ|可以:ㄎㄜˇ-ㄧˇ|通:ㄊㄨㄥ|到:ㄉㄠˋ|高雄:ㄍㄠ-ㄒㄩㄥˊ
+sentence-055	sentence	ㄌㄠˇㄕˉㄑㄧㄥˇㄉㄚˋㄐㄧㄚˉㄢˉㄐㄧㄥˋ	老師請大家安靜	clean; 老師:ㄌㄠˇ-ㄕ|請:ㄑㄧㄥˇ|大家:ㄉㄚˋ-ㄐㄧㄚ|安靜:ㄢ-ㄐㄧㄥˋ
+sentence-056	sentence	ㄌㄠˇㄕˉㄑㄧㄥˇㄉㄚˋㄐㄧㄚˉㄢˉㄐㄧㄥˋˋ	老師請大家安靜	err:extra 重複第22鍵 ˋ; 老師:ㄌㄠˇ-ㄕ|請:ㄑㄧㄥˇ|大家:ㄉㄚˋ-ㄐㄧㄚ|安靜:ㄢ-ㄐㄧㄥˋ
+sentence-057	sentence	ㄨㄛˇㄒㄧㄤˇㄇㄞˇㄧˉㄊㄞˊㄒㄧㄣˉㄉㄧㄢˋㄋㄠˇ	我想買一台新電腦	clean; 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|買:ㄇㄞˇ|一台:ㄧ-ㄊㄞˊ|新:ㄒㄧㄣ|電腦:ㄉㄧㄢˋ-ㄋㄠˇ
+sentence-058	sentence	ㄨㄛˇㄒㄧㄤˇㄇㄞˇㄧˉㄊㄞˊㄒㄧㄣˉㄉㄧㄢˋㄋㄠㄠˇ	我想買一台新電腦	err:extra 重複第25鍵 ㄠ; 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|買:ㄇㄞˇ|一台:ㄧ-ㄊㄞˊ|新:ㄒㄧㄣ|電腦:ㄉㄧㄢˋ-ㄋㄠˇ
+sentence-059	sentence	ㄇㄧㄥˊㄊㄧㄢˉㄒㄧㄚˋㄨˇㄙㄢˉㄉㄧㄢˇㄧㄡˇㄏㄨㄟˋㄧˋ	明天下午三點有會議	clean; 明天:ㄇㄧㄥˊ-ㄊㄧㄢ|下午:ㄒㄧㄚˋ-ㄨˇ|三點:ㄙㄢ-ㄉㄧㄢˇ|有:ㄧㄡˇ|會議:ㄏㄨㄟˋ-ㄧˋ
+sentence-060	sentence	ㄇㄧㄥˊㄊㄧㄢˉㄒㄧㄚˋㄨˇㄙˉㄉㄧㄢˇㄧㄡˇㄏㄨㄟˋㄧˋ	明天下午三點有會議	err:missing 漏第16鍵 ㄢ; 明天:ㄇㄧㄥˊ-ㄊㄧㄢ|下午:ㄒㄧㄚˋ-ㄨˇ|三點:ㄙㄢ-ㄉㄧㄢˇ|有:ㄧㄡˇ|會議:ㄏㄨㄟˋ-ㄧˋ
+sentence-061	sentence	ㄔㄠˉㄕㄤˉㄐㄧㄡˋㄗㄞˋㄒㄩㄝˊㄒㄧㄠˋㄆㄤˊㄅㄧㄢˉ	超商就在學校旁邊	clean; 超商:ㄔㄠ-ㄕㄤ|就:ㄐㄧㄡˋ|在:ㄗㄞˋ|學校:ㄒㄩㄝˊ-ㄒㄧㄠˋ|旁邊:ㄆㄤˊ-ㄅㄧㄢ
+sentence-062	sentence	ㄔㄠˉㄕㄤˉㄐㄧㄡˋㄗㄞˇㄒㄩㄝˊㄒㄧㄠˋㄆㄤˊㄅㄧㄢˉ	超商就在學校旁邊	err:tone 第4音節 ˋ→ˇ; 超商:ㄔㄠ-ㄕㄤ|就:ㄐㄧㄡˋ|在:ㄗㄞˋ|學校:ㄒㄩㄝˊ-ㄒㄧㄠˋ|旁邊:ㄆㄤˊ-ㄅㄧㄢ
+sentence-063	sentence	ㄅㄚˋㄅㄚ˙ㄎㄞˉㄔㄜˉㄙㄨㄥˋㄨㄛˇㄑㄩˋㄐㄧˉㄔㄤˇ	爸爸開車送我去機場	clean; 爸爸:ㄅㄚˋ-ㄅㄚ˙|開車:ㄎㄞ-ㄔㄜ|送:ㄙㄨㄥˋ|我:ㄨㄛˇ|去:ㄑㄩˋ|機場:ㄐㄧ-ㄔㄤˇ
+sentence-064	sentence	ㄅㄚˋㄅㄚ˙ㄎㄞˉㄔㄜˉㄙㄨㄥˇㄨㄛˇㄑㄩˋㄐㄧˉㄔㄤˇ	爸爸開車送我去機場	err:spatial ˋ→ˇ(tone); 爸爸:ㄅㄚˋ-ㄅㄚ˙|開車:ㄎㄞ-ㄔㄜ|送:ㄙㄨㄥˋ|我:ㄨㄛˇ|去:ㄑㄩˋ|機場:ㄐㄧ-ㄔㄤˇ
+sentence-065	sentence	ㄓㄜˋㄅㄟˉㄏㄨㄥˊㄔㄚˊㄊㄞˋㄊㄧㄢˊㄌㄜ˙	這杯紅茶太甜了	clean; 這:ㄓㄜˋ|杯:ㄅㄟ|紅茶:ㄏㄨㄥˊ-ㄔㄚˊ|太:ㄊㄞˋ|甜:ㄊㄧㄢˊ|了:ㄌㄜ˙
+sentence-066	sentence	ㄓㄜˋㄅㄟˉㄏㄥˊㄔㄚˊㄊㄞˋㄊㄧㄢˊㄌㄜ˙	這杯紅茶太甜了	err:medial 第3音節省略 ㄨ; 這:ㄓㄜˋ|杯:ㄅㄟ|紅茶:ㄏㄨㄥˊ-ㄔㄚˊ|太:ㄊㄞˋ|甜:ㄊㄧㄢˊ|了:ㄌㄜ˙
+sentence-067	sentence	ㄨㄛˇㄇㄣ˙ㄨㄢˇㄕㄤˋㄔˉㄏㄨㄛˇㄍㄨㄛˉㄏㄠˇㄅㄨˋㄏㄠˇ	我們晚上吃火鍋好不好	clean; 我們:ㄨㄛˇ-ㄇㄣ˙|晚上:ㄨㄢˇ-ㄕㄤˋ|吃:ㄔ|火鍋:ㄏㄨㄛˇ-ㄍㄨㄛ|好:ㄏㄠˇ|不好:ㄅㄨˋ-ㄏㄠˇ
+sentence-068	sentence	ㄛˇㄇㄣ˙ㄨㄢˇㄕㄤˋㄔˉㄏㄨㄛˇㄍㄨㄛˉㄏㄠˇㄅㄨˋㄏㄠˇ	我們晚上吃火鍋好不好	err:medial 第1音節省略 ㄨ; 我們:ㄨㄛˇ-ㄇㄣ˙|晚上:ㄨㄢˇ-ㄕㄤˋ|吃:ㄔ|火鍋:ㄏㄨㄛˇ-ㄍㄨㄛ|好:ㄏㄠˇ|不好:ㄅㄨˋ-ㄏㄠˇ
+sentence-069	sentence	ㄊㄚˉㄗㄨㄛˊㄊㄧㄢˉㄕㄥˉㄅㄧㄥˋㄇㄟˊㄌㄞˊㄕㄤˋㄅㄢˉ	他昨天生病沒來上班	clean; 他:ㄊㄚ|昨天:ㄗㄨㄛˊ-ㄊㄧㄢ|生病:ㄕㄥ-ㄅㄧㄥˋ|沒:ㄇㄟˊ|來:ㄌㄞˊ|上班:ㄕㄤˋ-ㄅㄢ
+sentence-070	sentence	ㄊㄚˉㄗㄨㄛˊㄊㄧㄢˉㄕㄥˉㄅㄧㄥˋㄇㄟˊㄌㄌㄞˊㄕㄤˋㄅㄢˉ	他昨天生病沒來上班	err:extra 重複第22鍵 ㄌ; 他:ㄊㄚ|昨天:ㄗㄨㄛˊ-ㄊㄧㄢ|生病:ㄕㄥ-ㄅㄧㄥˋ|沒:ㄇㄟˊ|來:ㄌㄞˊ|上班:ㄕㄤˋ-ㄅㄢ
+sentence-071	sentence	ㄑㄧㄥˇㄨㄣˋㄘㄜˋㄙㄨㄛˇㄗㄞˋㄋㄚˇㄌㄧˇ	請問廁所在哪裡	clean; 請:ㄑㄧㄥˇ|問:ㄨㄣˋ|廁所:ㄘㄜˋ-ㄙㄨㄛˇ|在:ㄗㄞˋ|哪裡:ㄋㄚˇ-ㄌㄧˇ
+sentence-072	sentence	ㄑㄧㄥˇㄨㄣˋㄘㄜˋㄙㄨㄛˇㄗˋㄋㄚˇㄌㄧˇ	請問廁所在哪裡	err:missing 漏第16鍵 ㄞ; 請:ㄑㄧㄥˇ|問:ㄨㄣˋ|廁所:ㄘㄜˋ-ㄙㄨㄛˇ|在:ㄗㄞˋ|哪裡:ㄋㄚˇ-ㄌㄧˇ
+sentence-073	sentence	ㄓㄡˉㄖˋㄨㄛˇㄒㄧㄤˇㄗㄞˋㄐㄧㄚˉㄒㄧㄡˉㄒㄧˊ	週日我想在家休息	clean; 週日:ㄓㄡ-ㄖˋ|我:ㄨㄛˇ|想:ㄒㄧㄤˇ|在:ㄗㄞˋ|家:ㄐㄧㄚ|休息:ㄒㄧㄡ-ㄒㄧˊ
+sentence-074	sentence	ㄓㄡˉㄖˋㄨㄛˇㄒㄧㄤˇㄗㄞˉㄐㄧㄚˉㄒㄧㄡˉㄒㄧˊ	週日我想在家休息	err:tone 第5音節 ˋ→ˉ; 週日:ㄓㄡ-ㄖˋ|我:ㄨㄛˇ|想:ㄒㄧㄤˇ|在:ㄗㄞˋ|家:ㄐㄧㄚ|休息:ㄒㄧㄡ-ㄒㄧˊ
+sentence-075	sentence	ㄓㄜˋㄐㄧㄢˉㄈㄤˊㄐㄧㄢˉㄏㄣˇㄍㄢˉㄐㄧㄥˋ	這間房間很乾淨	clean; 這:ㄓㄜˋ|間:ㄐㄧㄢ|房間:ㄈㄤˊ-ㄐㄧㄢ|很:ㄏㄣˇ|乾淨:ㄍㄢ-ㄐㄧㄥˋ
+sentence-076	sentence	ㄓㄜˋㄐㄧㄢˉㄈㄤˊㄐㄧㄢˉㄒㄣˇㄍㄢˉㄐㄧㄥˋ	這間房間很乾淨	err:spatial ㄏ→ㄒ(consonant); 這:ㄓㄜˋ|間:ㄐㄧㄢ|房間:ㄈㄤˊ-ㄐㄧㄢ|很:ㄏㄣˇ|乾淨:ㄍㄢ-ㄐㄧㄥˋ
+sentence-077	sentence	ㄋㄧˇㄓˉㄉㄠˋㄗㄨㄟˋㄐㄧㄣˋㄉㄜ˙ㄧㄡˊㄐㄩˊㄇㄚ˙	你知道最近的郵局嗎	clean; 你:ㄋㄧˇ|知道:ㄓ-ㄉㄠˋ|最近:ㄗㄨㄟˋ-ㄐㄧㄣˋ|的:ㄉㄜ˙|郵局:ㄧㄡˊ-ㄐㄩˊ|嗎:ㄇㄚ˙
+sentence-078	sentence	ㄋㄧˇㄓˉㄉㄠˋㄗㄨㄟˋㄐㄧㄣˋㄉㄜ˙ㄡˊㄐㄩˊㄇㄚ˙	你知道最近的郵局嗎	err:medial 第7音節省略 ㄧ; 你:ㄋㄧˇ|知道:ㄓ-ㄉㄠˋ|最近:ㄗㄨㄟˋ-ㄐㄧㄣˋ|的:ㄉㄜ˙|郵局:ㄧㄡˊ-ㄐㄩˊ|嗎:ㄇㄚ˙
+sentence-079	sentence	ㄨㄛˇㄇㄟˇㄊㄧㄢˉㄗㄠˇㄕㄤˋㄆㄠˇㄅㄨˋ	我每天早上跑步	clean; 我:ㄨㄛˇ|每天:ㄇㄟˇ-ㄊㄧㄢ|早上:ㄗㄠˇ-ㄕㄤˋ|跑步:ㄆㄠˇ-ㄅㄨˋ
+sentence-080	sentence	ㄛˇㄇㄟˇㄊㄧㄢˉㄗㄠˇㄕㄤˋㄆㄠˇㄅㄨˋ	我每天早上跑步	err:medial 第1音節省略 ㄨ; 我:ㄨㄛˇ|每天:ㄇㄟˇ-ㄊㄧㄢ|早上:ㄗㄠˇ-ㄕㄤˋ|跑步:ㄆㄠˇ-ㄅㄨˋ
+sentence-081	sentence	ㄏㄞˊㄗ˙ㄓㄥˋㄗㄞˋㄒㄧㄝˇㄗㄨㄛˋㄧㄝˋ	孩子正在寫作業	clean; 孩子:ㄏㄞˊ-ㄗ˙|正在:ㄓㄥˋ-ㄗㄞˋ|寫:ㄒㄧㄝˇ|作業:ㄗㄨㄛˋ-ㄧㄝˋ
+sentence-082	sentence	ㄏㄞˊㄗ˙ㄓㄥˋㄗㄞˋㄒㄧㄝˇㄗㄨㄛˋˋㄧㄝˋ	孩子正在寫作業	err:extra 重複第19鍵 ˋ; 孩子:ㄏㄞˊ-ㄗ˙|正在:ㄓㄥˋ-ㄗㄞˋ|寫:ㄒㄧㄝˇ|作業:ㄗㄨㄛˋ-ㄧㄝˋ
+sentence-083	sentence	ㄉㄨㄥˉㄊㄧㄢˉㄉㄜ˙ㄕˊㄏㄡˋㄊㄞˊㄅㄟˇㄔㄤˊㄔㄤˊㄒㄧㄚˋㄩˇ	冬天的時候台北常常下雨	clean; 冬天:ㄉㄨㄥ-ㄊㄧㄢ|的:ㄉㄜ˙|時候:ㄕˊ-ㄏㄡˋ|台北:ㄊㄞˊ-ㄅㄟˇ|常常:ㄔㄤˊ-ㄔㄤˊ|下雨:ㄒㄧㄚˋ-ㄩˇ
+sentence-084	sentence	ㄉㄨㄥˉㄊㄧㄢˉㄜ˙ㄕˊㄏㄡˋㄊㄞˊㄅㄟˇㄔㄤˊㄔㄤˊㄒㄧㄚˋㄩˇ	冬天的時候台北常常下雨	err:missing 漏第9鍵 ㄉ; 冬天:ㄉㄨㄥ-ㄊㄧㄢ|的:ㄉㄜ˙|時候:ㄕˊ-ㄏㄡˋ|台北:ㄊㄞˊ-ㄅㄟˇ|常常:ㄔㄤˊ-ㄔㄤˊ|下雨:ㄒㄧㄚˋ-ㄩˇ
+sentence-085	sentence	ㄨㄛˇㄉㄚˇㄙㄨㄢˋㄇㄧㄥˊㄋㄧㄢˊㄏㄨㄢˋㄍㄨㄥˉㄗㄨㄛˋ	我打算明年換工作	clean; 我:ㄨㄛˇ|打算:ㄉㄚˇ-ㄙㄨㄢˋ|明年:ㄇㄧㄥˊ-ㄋㄧㄢˊ|換:ㄏㄨㄢˋ|工作:ㄍㄨㄥ-ㄗㄨㄛˋ
+sentence-086	sentence	ㄨㄛˇㄉㄚˇㄙㄨㄢˋㄇㄧㄥˊㄋㄧㄢˊㄏㄨㄢˋㄍㄨㄥˉㄗㄨㄛˉ	我打算明年換工作	err:tone 第8音節 ˋ→ˉ; 我:ㄨㄛˇ|打算:ㄉㄚˇ-ㄙㄨㄢˋ|明年:ㄇㄧㄥˊ-ㄋㄧㄢˊ|換:ㄏㄨㄢˋ|工作:ㄍㄨㄥ-ㄗㄨㄛˋ
+sentence-087	sentence	ㄓㄜˋㄅㄨˋㄉㄧㄢˋㄧㄥˇㄏㄣˇㄍㄢˇㄖㄣˊ	這部電影很感人	clean; 這:ㄓㄜˋ|部:ㄅㄨˋ|電影:ㄉㄧㄢˋ-ㄧㄥˇ|很:ㄏㄣˇ|感人:ㄍㄢˇ-ㄖㄣˊ
+sentence-088	sentence	ㄓㄜˋㄅㄘˋㄉㄧㄢˋㄧㄥˇㄏㄣˇㄍㄢˇㄖㄣˊ	這部電影很感人	err:spatial ㄨ→ㄘ(medial); 這:ㄓㄜˋ|部:ㄅㄨˋ|電影:ㄉㄧㄢˋ-ㄧㄥˇ|很:ㄏㄣˇ|感人:ㄍㄢˇ-ㄖㄣˊ
+sentence-089	sentence	ㄒㄧㄠˇㄒㄧㄣˉㄅㄨˊㄧㄠˋㄕㄨㄞˉㄉㄠˇ	小心不要摔倒	clean; 小心:ㄒㄧㄠˇ-ㄒㄧㄣ|不要:ㄅㄨˊ-ㄧㄠˋ|摔倒:ㄕㄨㄞ-ㄉㄠˇ
+sentence-090	sentence	ㄒㄧㄠˇㄒㄧㄣˉㄅㄨˊㄧㄠˋㄕㄞˉㄉㄠˇ	小心不要摔倒	err:medial 第5音節省略 ㄨ; 小心:ㄒㄧㄠˇ-ㄒㄧㄣ|不要:ㄅㄨˊ-ㄧㄠˋ|摔倒:ㄕㄨㄞ-ㄉㄠˇ
+sentence-091	sentence	ㄊㄚˉㄉㄜ˙ㄓㄨㄥˉㄨㄣˊㄕㄨㄛˉㄉㄜ˙ㄏㄣˇㄌㄧㄡˊㄌㄧˋ	他的中文說得很流利	clean; 他:ㄊㄚ|的:ㄉㄜ˙|中文:ㄓㄨㄥ-ㄨㄣˊ|說:ㄕㄨㄛ|得:ㄉㄜ˙|很:ㄏㄣˇ|流利:ㄌㄧㄡˊ-ㄌㄧˋ
+sentence-092	sentence	ㄊㄚˉㄉㄜ˙ㄓㄨㄥˉㄣˊㄕㄨㄛˉㄉㄜ˙ㄏㄣˇㄌㄧㄡˊㄌㄧˋ	他的中文說得很流利	err:medial 第4音節省略 ㄨ; 他:ㄊㄚ|的:ㄉㄜ˙|中文:ㄓㄨㄥ-ㄨㄣˊ|說:ㄕㄨㄛ|得:ㄉㄜ˙|很:ㄏㄣˇ|流利:ㄌㄧㄡˊ-ㄌㄧˋ
+sentence-093	sentence	ㄑㄧㄥˇㄋㄧˇㄗㄞˋㄕㄨㄛˉㄧˉㄘˋ	請你再說一次	clean; 請:ㄑㄧㄥˇ|你:ㄋㄧˇ|再:ㄗㄞˋ|說:ㄕㄨㄛ|一次:ㄧ-ㄘˋ
+sentence-094	sentence	ㄑㄧㄥˇㄋㄧˇˇㄗㄞˋㄕㄨㄛˉㄧˉㄘˋ	請你再說一次	err:extra 重複第7鍵 ˇ; 請:ㄑㄧㄥˇ|你:ㄋㄧˇ|再:ㄗㄞˋ|說:ㄕㄨㄛ|一次:ㄧ-ㄘˋ
+sentence-095	sentence	ㄨㄢˇㄕㄤˋㄉㄜ˙ㄧㄝˋㄕˋㄖㄣˊㄏㄣˇㄉㄨㄛˉ	晚上的夜市人很多	clean; 晚上:ㄨㄢˇ-ㄕㄤˋ|的:ㄉㄜ˙|夜市:ㄧㄝˋ-ㄕˋ|人:ㄖㄣˊ|很:ㄏㄣˇ|多:ㄉㄨㄛ
+sentence-096	sentence	ㄨㄢˇㄕㄤˋㄜ˙ㄧㄝˋㄕˋㄖㄣˊㄏㄣˇㄉㄨㄛˉ	晚上的夜市人很多	err:missing 漏第7鍵 ㄉ; 晚上:ㄨㄢˇ-ㄕㄤˋ|的:ㄉㄜ˙|夜市:ㄧㄝˋ-ㄕˋ|人:ㄖㄣˊ|很:ㄏㄣˇ|多:ㄉㄨㄛ
+sentence-097	sentence	ㄨㄛˇㄧˇㄐㄧㄥˉㄉㄧㄥˋㄏㄠˇㄐㄧˉㄆㄧㄠˋㄌㄜ˙	我已經訂好機票了	clean; 我:ㄨㄛˇ|已經:ㄧˇ-ㄐㄧㄥ|訂:ㄉㄧㄥˋ|好:ㄏㄠˇ|機票:ㄐㄧ-ㄆㄧㄠˋ|了:ㄌㄜ˙
+sentence-098	sentence	ㄨㄛˇㄧˊㄐㄧㄥˉㄉㄧㄥˋㄏㄠˇㄐㄧˉㄆㄧㄠˋㄌㄜ˙	我已經訂好機票了	err:tone 第2音節 ˇ→ˊ; 我:ㄨㄛˇ|已經:ㄧˇ-ㄐㄧㄥ|訂:ㄉㄧㄥˋ|好:ㄏㄠˇ|機票:ㄐㄧ-ㄆㄧㄠˋ|了:ㄌㄜ˙
+sentence-099	sentence	ㄎㄚˉㄈㄟˉㄌㄧˇㄅㄨˊㄧㄠˋㄐㄧㄚˉㄊㄤˊ	咖啡裡不要加糖	clean; 咖啡:ㄎㄚ-ㄈㄟ|裡:ㄌㄧˇ|不要:ㄅㄨˊ-ㄧㄠˋ|加:ㄐㄧㄚ|糖:ㄊㄤˊ
+sentence-100	sentence	ㄎㄚˉㄈㄟˉㄌㄧˇㄅㄜˊㄧㄠˋㄐㄧㄚˉㄊㄤˊ	咖啡裡不要加糖	err:spatial ㄨ→ㄜ(medial); 咖啡:ㄎㄚ-ㄈㄟ|裡:ㄌㄧˇ|不要:ㄅㄨˊ-ㄧㄠˋ|加:ㄐㄧㄚ|糖:ㄊㄤˊ
+sentence-101	sentence	ㄓㄜˋㄍㄜ˙ㄓㄡˉㄇㄛˋㄨㄛˇㄇㄣ˙ㄑㄩˋㄆㄚˊㄕㄢˉ	這個週末我們去爬山	clean; 這個:ㄓㄜˋ-ㄍㄜ˙|週末:ㄓㄡ-ㄇㄛˋ|我們:ㄨㄛˇ-ㄇㄣ˙|去:ㄑㄩˋ|爬山:ㄆㄚˊ-ㄕㄢ
+sentence-102	sentence	ㄓㄜˋㄍㄜ˙ㄓㄡˉㄇㄛˋㄛˇㄇㄣ˙ㄑㄩˋㄆㄚˊㄕㄢˉ	這個週末我們去爬山	err:medial 第5音節省略 ㄨ; 這個:ㄓㄜˋ-ㄍㄜ˙|週末:ㄓㄡ-ㄇㄛˋ|我們:ㄨㄛˇ-ㄇㄣ˙|去:ㄑㄩˋ|爬山:ㄆㄚˊ-ㄕㄢ
+sentence-103	sentence	ㄧˉㄕㄥˉㄕㄨㄛˉㄧㄠˋㄉㄨㄛˉㄏㄜˉㄕㄨㄟˇ	醫生說要多喝水	clean; 醫生:ㄧ-ㄕㄥ|說:ㄕㄨㄛ|要:ㄧㄠˋ|多:ㄉㄨㄛ|喝水:ㄏㄜ-ㄕㄨㄟˇ
+sentence-104	sentence	ㄧˉㄕㄥˉㄕㄨㄛˉㄠˋㄉㄨㄛˉㄏㄜˉㄕㄨㄟˇ	醫生說要多喝水	err:medial 第4音節省略 ㄧ; 醫生:ㄧ-ㄕㄥ|說:ㄕㄨㄛ|要:ㄧㄠˋ|多:ㄉㄨㄛ|喝水:ㄏㄜ-ㄕㄨㄟˇ
+sentence-105	sentence	ㄊㄚˉㄗㄞˋㄍㄨㄥˉㄙˉㄈㄨˋㄗㄜˊㄒㄧㄥˊㄒㄧㄠˉ	他在公司負責行銷	clean; 他:ㄊㄚ|在:ㄗㄞˋ|公司:ㄍㄨㄥ-ㄙ|負責:ㄈㄨˋ-ㄗㄜˊ|行銷:ㄒㄧㄥˊ-ㄒㄧㄠ
+sentence-106	sentence	ㄊㄚˉㄗㄞˋㄍㄨㄥˉㄙˉㄈㄨˋㄗㄜˊㄒㄧㄥˊㄒㄧㄠㄠˉ	他在公司負責行銷	err:extra 重複第25鍵 ㄠ; 他:ㄊㄚ|在:ㄗㄞˋ|公司:ㄍㄨㄥ-ㄙ|負責:ㄈㄨˋ-ㄗㄜˊ|行銷:ㄒㄧㄥˊ-ㄒㄧㄠ
+sentence-107	sentence	ㄨㄛˇㄒㄧㄤˇㄑㄧㄥˇㄐㄧㄚˋㄧˉㄊㄧㄢˉ	我想請假一天	clean; 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|請:ㄑㄧㄥˇ|假:ㄐㄧㄚˋ|一天:ㄧ-ㄊㄧㄢ
+sentence-108	sentence	ㄨㄛˇㄒㄧㄤˇㄑㄧㄥㄐㄧㄚˋㄧˉㄊㄧㄢˉ	我想請假一天	err:missing 漏第11鍵 ˇ; 我:ㄨㄛˇ|想:ㄒㄧㄤˇ|請:ㄑㄧㄥˇ|假:ㄐㄧㄚˋ|一天:ㄧ-ㄊㄧㄢ
+sentence-109	sentence	ㄏㄨㄛˇㄔㄜˉㄐㄧˇㄉㄧㄢˇㄉㄠˋㄊㄞˊㄅㄟˇ	火車幾點到台北	clean; 火車:ㄏㄨㄛˇ-ㄔㄜ|幾點:ㄐㄧˇ-ㄉㄧㄢˇ|到:ㄉㄠˋ|台北:ㄊㄞˊ-ㄅㄟˇ
+sentence-110	sentence	ㄏㄨㄛˇㄔㄜˉㄐㄧˇㄉㄧㄢˇㄉㄠˋㄊㄞˋㄅㄟˇ	火車幾點到台北	err:tone 第6音節 ˊ→ˋ; 火車:ㄏㄨㄛˇ-ㄔㄜ|幾點:ㄐㄧˇ-ㄉㄧㄢˇ|到:ㄉㄠˋ|台北:ㄊㄞˊ-ㄅㄟˇ
+sentence-111	sentence	ㄌㄠˇㄅㄢˇㄑㄧㄥˇㄉㄚˋㄐㄧㄚˉㄏㄜˉㄧㄣˇㄌㄧㄠˋ	老闆請大家喝飲料	clean; 老闆:ㄌㄠˇ-ㄅㄢˇ|請:ㄑㄧㄥˇ|大家:ㄉㄚˋ-ㄐㄧㄚ|喝:ㄏㄜ|飲料:ㄧㄣˇ-ㄌㄧㄠˋ
+sentence-112	sentence	ㄌㄠˇㄅㄢˇㄑㄧㄥˇㄉㄚˋㄐㄧㄚˉㄏㄜˉㄧㄣˇㄌㄛㄠˋ	老闆請大家喝飲料	err:spatial ㄧ→ㄛ(medial); 老闆:ㄌㄠˇ-ㄅㄢˇ|請:ㄑㄧㄥˇ|大家:ㄉㄚˋ-ㄐㄧㄚ|喝:ㄏㄜ|飲料:ㄧㄣˇ-ㄌㄧㄠˋ
+sentence-113	sentence	ㄓㄜˋㄌㄧˇㄉㄜ˙ㄈㄥˉㄐㄧㄥˇㄓㄣˉㄆㄧㄠˋㄌㄧㄤˋ	這裡的風景真漂亮	clean; 這:ㄓㄜˋ|裡:ㄌㄧˇ|的:ㄉㄜ˙|風景:ㄈㄥ-ㄐㄧㄥˇ|真:ㄓㄣ|漂亮:ㄆㄧㄠˋ-ㄌㄧㄤˋ
+sentence-114	sentence	ㄓㄜˋㄌㄧˇㄉㄜ˙ㄈㄥˉㄐㄧㄥˇㄓㄣˉㄆㄧㄠˋㄌㄤˋ	這裡的風景真漂亮	err:medial 第8音節省略 ㄧ; 這:ㄓㄜˋ|裡:ㄌㄧˇ|的:ㄉㄜ˙|風景:ㄈㄥ-ㄐㄧㄥˇ|真:ㄓㄣ|漂亮:ㄆㄧㄠˋ-ㄌㄧㄤˋ
+sentence-115	sentence	ㄨㄛˇㄇㄣ˙ㄩㄝˉㄗㄞˋㄇㄣˊㄎㄡˇㄐㄧㄢˋㄇㄧㄢˋ	我們約在門口見面	clean; 我們:ㄨㄛˇ-ㄇㄣ˙|約:ㄩㄝ|在:ㄗㄞˋ|門口:ㄇㄣˊ-ㄎㄡˇ|見面:ㄐㄧㄢˋ-ㄇㄧㄢˋ
+sentence-116	sentence	ㄛˇㄇㄣ˙ㄩㄝˉㄗㄞˋㄇㄣˊㄎㄡˇㄐㄧㄢˋㄇㄧㄢˋ	我們約在門口見面	err:medial 第1音節省略 ㄨ; 我們:ㄨㄛˇ-ㄇㄣ˙|約:ㄩㄝ|在:ㄗㄞˋ|門口:ㄇㄣˊ-ㄎㄡˇ|見面:ㄐㄧㄢˋ-ㄇㄧㄢˋ
+sentence-117	sentence	ㄋㄧˇㄧㄡˇㄇㄟˊㄧㄡˇㄉㄞˋㄑㄧㄢˊㄅㄠˉ	你有沒有帶錢包	clean; 你:ㄋㄧˇ|有:ㄧㄡˇ|沒有:ㄇㄟˊ-ㄧㄡˇ|帶:ㄉㄞˋ|錢包:ㄑㄧㄢˊ-ㄅㄠ
+sentence-118	sentence	ㄋㄧˇㄧㄡˇㄇㄟˊㄧㄡㄡˇㄉㄞˋㄑㄧㄢˊㄅㄠˉ	你有沒有帶錢包	err:extra 重複第11鍵 ㄡ; 你:ㄋㄧˇ|有:ㄧㄡˇ|沒有:ㄇㄟˊ-ㄧㄡˇ|帶:ㄉㄞˋ|錢包:ㄑㄧㄢˊ-ㄅㄠ
+sentence-119	sentence	ㄉㄧˋㄓㄣˋㄉㄜ˙ㄕˊㄏㄡˋㄧㄠˋㄉㄨㄛˇㄗㄞˋㄓㄨㄛˉㄗ˙ㄒㄧㄚˋ	地震的時候要躲在桌子下	clean; 地震:ㄉㄧˋ-ㄓㄣˋ|的:ㄉㄜ˙|時候:ㄕˊ-ㄏㄡˋ|要:ㄧㄠˋ|躲:ㄉㄨㄛˇ|在:ㄗㄞˋ|桌子:ㄓㄨㄛ-ㄗ˙|下:ㄒㄧㄚˋ
+sentence-120	sentence	ㄉㄧˋㄓㄣˋㄉㄜ˙ㄕˊㄏㄡˋㄧㄠㄉㄨㄛˇㄗㄞˋㄓㄨㄛˉㄗ˙ㄒㄧㄚˋ	地震的時候要躲在桌子下	err:missing 漏第17鍵 ˋ; 地震:ㄉㄧˋ-ㄓㄣˋ|的:ㄉㄜ˙|時候:ㄕˊ-ㄏㄡˋ|要:ㄧㄠˋ|躲:ㄉㄨㄛˇ|在:ㄗㄞˋ|桌子:ㄓㄨㄛ-ㄗ˙|下:ㄒㄧㄚˋ
+sentence-121	sentence	ㄊㄞˊㄈㄥˉㄎㄨㄞˋㄌㄞˊㄌㄜ˙ㄑㄧㄥˇㄓㄨˋㄧˋㄢˉㄑㄩㄢˊ	颱風快來了請注意安全	clean; 颱風:ㄊㄞˊ-ㄈㄥ|快:ㄎㄨㄞˋ|來:ㄌㄞˊ|了:ㄌㄜ˙|請:ㄑㄧㄥˇ|注意:ㄓㄨˋ-ㄧˋ|安全:ㄢ-ㄑㄩㄢˊ
+sentence-122	sentence	ㄊㄞˊㄈㄥˉㄎㄨㄞˋㄌㄞˊㄌㄜ˙ㄑㄧㄥˋㄓㄨˋㄧˋㄢˉㄑㄩㄢˊ	颱風快來了請注意安全	err:tone 第6音節 ˇ→ˋ; 颱風:ㄊㄞˊ-ㄈㄥ|快:ㄎㄨㄞˋ|來:ㄌㄞˊ|了:ㄌㄜ˙|請:ㄑㄧㄥˇ|注意:ㄓㄨˋ-ㄧˋ|安全:ㄢ-ㄑㄩㄢˊ
+sentence-123	sentence	ㄨㄛˇㄗㄨㄟˋㄒㄧˇㄏㄨㄢˉㄔˉㄔㄡˋㄉㄡˋㄈㄨˇ	我最喜歡吃臭豆腐	clean; 我:ㄨㄛˇ|最:ㄗㄨㄟˋ|喜歡:ㄒㄧˇ-ㄏㄨㄢ|吃:ㄔ|臭豆腐:ㄔㄡˋ-ㄉㄡˋ-ㄈㄨˇ
+sentence-124	sentence	ㄨㄛㄉㄗㄨㄟˋㄒㄧˇㄏㄨㄢˉㄔˉㄔㄡˋㄉㄡˋㄈㄨˇ	我最喜歡吃臭豆腐	err:spatial ˇ→ㄉ(tone); 我:ㄨㄛˇ|最:ㄗㄨㄟˋ|喜歡:ㄒㄧˇ-ㄏㄨㄢ|吃:ㄔ|臭豆腐:ㄔㄡˋ-ㄉㄡˋ-ㄈㄨˇ
+sentence-125	sentence	ㄒㄩㄝˊㄕㄥˉㄇㄣ˙ㄓㄥˋㄗㄞˋㄓㄨㄣˇㄅㄟˋㄎㄠˇㄕˋ	學生們正在準備考試	clean; 學生:ㄒㄩㄝˊ-ㄕㄥ|們:ㄇㄣ˙|正在:ㄓㄥˋ-ㄗㄞˋ|準備:ㄓㄨㄣˇ-ㄅㄟˋ|考試:ㄎㄠˇ-ㄕˋ
+sentence-126	sentence	ㄒㄩㄝˊㄕㄥˉㄇㄣ˙ㄓㄥˋㄗㄞˋㄓㄣˇㄅㄟˋㄎㄠˇㄕˋ	學生們正在準備考試	err:medial 第6音節省略 ㄨ; 學生:ㄒㄩㄝˊ-ㄕㄥ|們:ㄇㄣ˙|正在:ㄓㄥˋ-ㄗㄞˋ|準備:ㄓㄨㄣˇ-ㄅㄟˋ|考試:ㄎㄠˇ-ㄕˋ
+sentence-127	sentence	ㄐㄧㄣˉㄊㄧㄢˉㄉㄜ˙ㄏㄨㄟˋㄧˋㄍㄞˇㄉㄠˋㄇㄧㄥˊㄊㄧㄢˉ	今天的會議改到明天	clean; 今天:ㄐㄧㄣ-ㄊㄧㄢ|的:ㄉㄜ˙|會議:ㄏㄨㄟˋ-ㄧˋ|改:ㄍㄞˇ|到:ㄉㄠˋ|明天:ㄇㄧㄥˊ-ㄊㄧㄢ
+sentence-128	sentence	ㄐㄧㄣˉㄊㄢˉㄉㄜ˙ㄏㄨㄟˋㄧˋㄍㄞˇㄉㄠˋㄇㄧㄥˊㄊㄧㄢˉ	今天的會議改到明天	err:medial 第2音節省略 ㄧ; 今天:ㄐㄧㄣ-ㄊㄧㄢ|的:ㄉㄜ˙|會議:ㄏㄨㄟˋ-ㄧˋ|改:ㄍㄞˇ|到:ㄉㄠˋ|明天:ㄇㄧㄥˊ-ㄊㄧㄢ
+sentence-129	sentence	ㄨㄛˇㄇㄚˉㄇㄚ˙ㄓㄨˇㄉㄜ˙ㄘㄞˋㄗㄨㄟˋㄏㄠˇㄔˉ	我媽媽煮的菜最好吃	clean; 我:ㄨㄛˇ|媽媽:ㄇㄚ-ㄇㄚ˙|煮:ㄓㄨˇ|的:ㄉㄜ˙|菜:ㄘㄞˋ|最:ㄗㄨㄟˋ|好吃:ㄏㄠˇ-ㄔ
+sentence-130	sentence	ㄨㄛˇㄇㄚˉㄇㄚ˙ㄓㄨˇㄉㄜ˙ㄘㄞˋˋㄗㄨㄟˋㄏㄠˇㄔˉ	我媽媽煮的菜最好吃	err:extra 重複第18鍵 ˋ; 我:ㄨㄛˇ|媽媽:ㄇㄚ-ㄇㄚ˙|煮:ㄓㄨˇ|的:ㄉㄜ˙|菜:ㄘㄞˋ|最:ㄗㄨㄟˋ|好吃:ㄏㄠˇ-ㄔ
+sentence-131	sentence	ㄐㄧㄝˊㄩㄣˋㄔㄜˉㄒㄧㄤˉㄌㄧˇㄏㄣˇㄩㄥˇㄐㄧˇ	捷運車廂裡很擁擠	clean; 捷運:ㄐㄧㄝˊ-ㄩㄣˋ|車廂:ㄔㄜ-ㄒㄧㄤ|裡:ㄌㄧˇ|很:ㄏㄣˇ|擁擠:ㄩㄥˇ-ㄐㄧˇ
+sentence-132	sentence	ㄐㄧˊㄩㄣˋㄔㄜˉㄒㄧㄤˉㄌㄧˇㄏㄣˇㄩㄥˇㄐㄧˇ	捷運車廂裡很擁擠	err:missing 漏第3鍵 ㄝ; 捷運:ㄐㄧㄝˊ-ㄩㄣˋ|車廂:ㄔㄜ-ㄒㄧㄤ|裡:ㄌㄧˇ|很:ㄏㄣˇ|擁擠:ㄩㄥˇ-ㄐㄧˇ
+sentence-133	sentence	ㄑㄧㄥˇㄗㄞˋㄓㄜˋㄌㄧˇㄑㄧㄢˉㄇㄧㄥˊ	請在這裡簽名	clean; 請:ㄑㄧㄥˇ|在:ㄗㄞˋ|這裡:ㄓㄜˋ-ㄌㄧˇ|簽名:ㄑㄧㄢ-ㄇㄧㄥˊ
+sentence-134	sentence	ㄑㄧㄥˇㄗㄞˋㄓㄜˋㄌㄧˇㄑㄧㄢˉㄇㄧㄥˇ	請在這裡簽名	err:tone 第6音節 ˊ→ˇ; 請:ㄑㄧㄥˇ|在:ㄗㄞˋ|這裡:ㄓㄜˋ-ㄌㄧˇ|簽名:ㄑㄧㄢ-ㄇㄧㄥˊ
+sentence-135	sentence	ㄊㄚˉㄇㄟˇㄍㄜ˙ㄩㄝˋㄉㄡˉㄏㄨㄟˋㄘㄨㄣˊㄑㄧㄢˊ	他每個月都會存錢	clean; 他:ㄊㄚ|每個:ㄇㄟˇ-ㄍㄜ˙|月:ㄩㄝˋ|都:ㄉㄡ|會:ㄏㄨㄟˋ|存錢:ㄘㄨㄣˊ-ㄑㄧㄢˊ
+sentence-136	sentence	ㄊㄚˉㄇㄟˇㄍㄜ˙ㄝㄝˋㄉㄡˉㄏㄨㄟˋㄘㄨㄣˊㄑㄧㄢˊ	他每個月都會存錢	err:spatial ㄩ→ㄝ(medial); 他:ㄊㄚ|每個:ㄇㄟˇ-ㄍㄜ˙|月:ㄩㄝˋ|都:ㄉㄡ|會:ㄏㄨㄟˋ|存錢:ㄘㄨㄣˊ-ㄑㄧㄢˊ
+base_tone-001	base_tone	ㄧˉㄍㄜ˙	一個	ㄧ-ㄍㄜ˙ score=-2.88 原詞庫已有
+base_tone-002	base_tone	ㄅㄨˋㄕˋ	不是	ㄅㄨˋ-ㄕˋ score=-3.20 本調變體
+base_tone-003	base_tone	ㄅㄨˋㄍㄨㄛˋ	不過	ㄅㄨˋ-ㄍㄨㄛˋ score=-3.21 原詞庫已有
+base_tone-004	base_tone	ㄧˉㄒㄧㄝˉ	一些	ㄧ-ㄒㄧㄝ score=-3.29 原詞庫已有
+base_tone-005	base_tone	ㄅㄨˋㄏㄨㄟˋ	不會	ㄅㄨˋ-ㄏㄨㄟˋ score=-3.31 原詞庫已有
+base_tone-006	base_tone	ㄧˉㄧㄤˋ	一樣	ㄧ-ㄧㄤˋ score=-3.39 原詞庫已有
+base_tone-007	base_tone	ㄧˉㄉㄧㄥˋ	一定	ㄧ-ㄉㄧㄥˋ score=-3.42 原詞庫已有
+base_tone-008	base_tone	ㄅㄨˋㄧㄠˋ	不要	ㄅㄨˋ-ㄧㄠˋ score=-3.48 本調變體
+base_tone-009	base_tone	ㄧˉㄅㄢˉ	一般	ㄧ-ㄅㄢ score=-3.50 原詞庫已有
+base_tone-010	base_tone	ㄕˋㄅㄨˋㄕˋ	是不是	ㄕˋ-ㄅㄨˋ-ㄕˋ score=-3.51 本調變體
+base_tone-011	base_tone	ㄧˉㄉㄧㄢˇ	一點	ㄧ-ㄉㄧㄢˇ score=-3.52 原詞庫已有
+base_tone-012	base_tone	ㄧˉㄒㄧㄚˋ	一下	ㄧ-ㄒㄧㄚˋ score=-3.53 原詞庫已有
+base_tone-013	base_tone	ㄧˉㄓˊ	一直	ㄧ-ㄓˊ score=-3.53 原詞庫已有
+base_tone-014	base_tone	ㄕˋㄅㄨˋ	是不	ㄕˋ-ㄅㄨˋ score=-3.54 原詞庫已有
+base_tone-015	base_tone	ㄧˉㄑㄧˇ	一起	ㄧ-ㄑㄧˇ score=-3.60 原詞庫已有
+base_tone-016	base_tone	ㄧˉㄈㄤˉㄇㄧㄢˋ	一方面	ㄧ-ㄈㄤ-ㄇㄧㄢˋ score=-3.64 原詞庫已有
+base_tone-017	base_tone	ㄐㄧㄣˋㄧˉㄅㄨˋ	進一步	ㄐㄧㄣˋ-ㄧ-ㄅㄨˋ score=-3.64 本調變體
+base_tone-018	base_tone	ㄧㄝˇㄅㄨˋ	也不	ㄧㄝˇ-ㄅㄨˋ score=-3.66 原詞庫已有
+base_tone-019	base_tone	ㄌㄧㄥˋㄧˉㄈㄤˉㄇㄧㄢˋ	另一方面	ㄌㄧㄥˋ-ㄧ-ㄈㄤ-ㄇㄧㄢˋ score=-3.67 原詞庫已有
+base_tone-020	base_tone	ㄓㄜˋㄧˉ	這一	ㄓㄜˋ-ㄧ score=-3.67 原詞庫已有
+base_tone-021	base_tone	ㄧˉㄓㄨㄥˇ	一種	ㄧ-ㄓㄨㄥˇ score=-3.68 原詞庫已有
+base_tone-022	base_tone	ㄧˉㄘˋ	一次	ㄧ-ㄘˋ score=-3.69 原詞庫已有
+base_tone-023	base_tone	ㄧˉㄅㄞˇ	一百	ㄧ-ㄅㄞˇ score=-3.70 原詞庫已有
+base_tone-024	base_tone	ㄗㄞˋㄧˉㄑㄧˇ	在一起	ㄗㄞˋ-ㄧ-ㄑㄧˇ score=-3.73 原詞庫已有
+base_tone-025	base_tone	ㄏㄨㄟˋㄅㄨˋㄏㄨㄟˋ	會不會	ㄏㄨㄟˋ-ㄅㄨˋ-ㄏㄨㄟˋ score=-3.74 本調變體
+base_tone-026	base_tone	ㄧˉㄋㄧㄢˊ	一年	ㄧ-ㄋㄧㄢˊ score=-3.76 原詞庫已有
+base_tone-027	base_tone	ㄧㄡˇㄧˉㄒㄧㄝˉ	有一些	ㄧㄡˇ-ㄧ-ㄒㄧㄝ score=-3.78 原詞庫已有
+base_tone-028	base_tone	ㄧˉㄉㄧㄥˋㄧㄠˋ	一定要	ㄧ-ㄉㄧㄥˋ-ㄧㄠˋ score=-3.78 本調變體
+base_tone-029	base_tone	ㄅㄨˋㄉㄨㄢˋ	不斷	ㄅㄨˋ-ㄉㄨㄢˋ score=-3.81 本調變體
+base_tone-030	base_tone	ㄧˉㄍㄜ˙ㄖㄣˊ	一個人	ㄧ-ㄍㄜ˙-ㄖㄣˊ score=-3.82 原詞庫已有
+base_tone-031	base_tone	ㄅㄧㄥˋㄅㄨˋ	並不	ㄅㄧㄥˋ-ㄅㄨˋ score=-3.85 原詞庫已有
+base_tone-032	base_tone	ㄨㄛˇㄅㄨˋ	我不	ㄨㄛˇ-ㄅㄨˋ score=-3.86 原詞庫已有
+base_tone-033	base_tone	ㄅㄨˋㄉㄠˋ	不到	ㄅㄨˋ-ㄉㄠˋ score=-3.87 本調變體
+base_tone-034	base_tone	ㄧˉㄑㄧㄝˋ	一切	ㄧ-ㄑㄧㄝˋ score=-3.90 原詞庫已有
+base_tone-035	base_tone	ㄅㄨˋㄉㄢˋ	不但	ㄅㄨˋ-ㄉㄢˋ score=-3.91 本調變體
+base_tone-036	base_tone	ㄅㄨˋㄧˉㄉㄧㄥˋ	不一定	ㄅㄨˋ-ㄧ-ㄉㄧㄥˋ score=-3.91 原詞庫已有
+base_tone-037	base_tone	ㄅㄧㄥˋㄅㄨˋㄕˋ	並不是	ㄅㄧㄥˋ-ㄅㄨˋ-ㄕˋ score=-3.92 本調變體
+base_tone-038	base_tone	ㄉㄡˉㄅㄨˋ	都不	ㄉㄡ-ㄅㄨˋ score=-3.93 原詞庫已有
+base_tone-039	base_tone	ㄧˉㄧㄤˋㄉㄜ˙	一樣的	ㄧ-ㄧㄤˋ-ㄉㄜ˙ score=-3.94 原詞庫已有
+base_tone-040	base_tone	ㄐㄧㄡˋㄅㄨˋ	就不	ㄐㄧㄡˋ-ㄅㄨˋ score=-3.94 原詞庫已有
+base_tone-041	base_tone	ㄧˉㄅㄨˋ	一步	ㄧ-ㄅㄨˋ score=-3.95 原詞庫已有
+base_tone-042	base_tone	ㄅㄨˋㄘㄨㄛˋ	不錯	ㄅㄨˋ-ㄘㄨㄛˋ score=-3.96 本調變體
+base_tone-043	base_tone	ㄧˉㄅㄢˉㄖㄣˊ	一般人	ㄧ-ㄅㄢ-ㄖㄣˊ score=-3.98 原詞庫已有
+base_tone-044	base_tone	ㄧˉㄎㄞˉㄕˇ	一開始	ㄧ-ㄎㄞ-ㄕˇ score=-4.00 本調變體
+base_tone-045	base_tone	ㄧㄠˋㄅㄨˋㄧㄠˋ	要不要	ㄧㄠˋ-ㄅㄨˋ-ㄧㄠˋ score=-4.00 本調變體
+base_tone-046	base_tone	ㄅㄨˋㄗㄞˋ	不再	ㄅㄨˋ-ㄗㄞˋ score=-4.01 本調變體
+base_tone-047	base_tone	ㄧˉㄈㄤˉ	一方	ㄧ-ㄈㄤ score=-4.01 原詞庫已有
+base_tone-048	base_tone	ㄅㄨˋㄩㄥˋ	不用	ㄅㄨˋ-ㄩㄥˋ score=-4.01 原詞庫已有
+base_tone-049	base_tone	ㄧˉㄑㄧㄢˉ	一千	ㄧ-ㄑㄧㄢ score=-4.02 原詞庫已有
+base_tone-050	base_tone	ㄦˊㄅㄨˋㄕˋ	而不是	ㄦˊ-ㄅㄨˋ-ㄕˋ score=-4.03 本調變體
+base_tone-051	base_tone	ㄅㄨˋㄉㄜˊㄅㄨˋ	不得不	ㄅㄨˋ-ㄉㄜˊ-ㄅㄨˋ score=-4.04 原詞庫已有
+base_tone-052	base_tone	ㄧˉㄊㄧㄢˉ	一天	ㄧ-ㄊㄧㄢ score=-4.05 原詞庫已有
+base_tone-053	base_tone	ㄧˉㄍㄜ˙ㄩㄝˋ	一個月	ㄧ-ㄍㄜ˙-ㄩㄝˋ score=-4.07 原詞庫已有
+base_tone-054	base_tone	ㄧㄠˋㄅㄨˋ	要不	ㄧㄠˋ-ㄅㄨˋ score=-4.09 原詞庫已有
+base_tone-055	base_tone	ㄋㄥˊㄅㄨˋ	能不	ㄋㄥˊ-ㄅㄨˋ score=-4.11 原詞庫已有
+base_tone-056	base_tone	ㄦˊㄅㄨˋ	而不	ㄦˊ-ㄅㄨˋ score=-4.12 原詞庫已有
+base_tone-057	base_tone	ㄅㄨˋㄅㄧˋ	不必	ㄅㄨˋ-ㄅㄧˋ score=-4.13 本調變體
+base_tone-058	base_tone	ㄏㄞˊㄅㄨˋ	還不	ㄏㄞˊ-ㄅㄨˋ score=-4.14 原詞庫已有
+base_tone-059	base_tone	ㄅㄨˋㄏㄨㄟˋㄧㄡˇ	不會有	ㄅㄨˋ-ㄏㄨㄟˋ-ㄧㄡˇ score=-4.14 本調變體
+base_tone-060	base_tone	ㄅㄨˋㄌㄨㄣˋ	不論	ㄅㄨˋ-ㄌㄨㄣˋ score=-4.16 本調變體
+base_tone-061	base_tone	ㄧㄝˇㄅㄨˋㄕˋ	也不是	ㄧㄝˇ-ㄅㄨˋ-ㄕˋ score=-4.17 原詞庫已有
+base_tone-062	base_tone	ㄅㄨˋㄐㄧㄢˋ	不見	ㄅㄨˋ-ㄐㄧㄢˋ score=-4.18 原詞庫已有
+base_tone-063	base_tone	ㄅㄨˋㄊㄞˋ	不太	ㄅㄨˋ-ㄊㄞˋ score=-4.20 本調變體
+base_tone-064	base_tone	ㄧㄝˇㄅㄨˋㄏㄨㄟˋ	也不會	ㄧㄝˇ-ㄅㄨˋ-ㄏㄨㄟˋ score=-4.21 原詞庫已有
+base_tone-065	base_tone	ㄓㄠˇㄅㄨˋㄉㄠˋ	找不到	ㄓㄠˇ-ㄅㄨˋ-ㄉㄠˋ score=-4.22 本調變體
+base_tone-066	base_tone	ㄉㄨㄟˋㄅㄨˋㄉㄨㄟˋ	對不對	ㄉㄨㄟˋ-ㄅㄨˋ-ㄉㄨㄟˋ score=-4.23 本調變體
+base_tone-067	base_tone	ㄓˇㄅㄨˋㄍㄨㄛˋ	只不過	ㄓˇ-ㄅㄨˋ-ㄍㄨㄛˋ score=-4.27 原詞庫已有
+base_tone-068	base_tone	ㄐㄧㄡˋㄅㄨˋㄏㄨㄟˋ	就不會	ㄐㄧㄡˋ-ㄅㄨˋ-ㄏㄨㄟˋ score=-4.28 原詞庫已有
+base_tone-069	base_tone	ㄖㄣˇㄅㄨˋㄓㄨˋ	忍不住	ㄖㄣˇ-ㄅㄨˋ-ㄓㄨˋ score=-4.29 本調變體
+base_tone-070	base_tone	ㄎㄢˋㄅㄨˋ	看不	ㄎㄢˋ-ㄅㄨˋ score=-4.29 原詞庫已有
+base_tone-071	base_tone	ㄅㄨˋㄩㄢˋㄧˋ	不願意	ㄅㄨˋ-ㄩㄢˋ-ㄧˋ score=-4.30 本調變體
+base_tone-072	base_tone	ㄅㄨˋㄍㄡˋ	不夠	ㄅㄨˋ-ㄍㄡˋ score=-4.31 本調變體
+base_tone-073	base_tone	ㄅㄨˋㄘㄨㄛˋㄉㄜ˙	不錯的	ㄅㄨˋ-ㄘㄨㄛˋ-ㄉㄜ˙ score=-4.33 本調變體
+base_tone-074	base_tone	ㄨㄛˇㄧㄝˇㄅㄨˋ	我也不	ㄨㄛˇ-ㄧㄝˇ-ㄅㄨˋ score=-4.33 原詞庫已有
+base_tone-075	base_tone	ㄅㄨˋㄉㄨㄟˋ	不對	ㄅㄨˋ-ㄉㄨㄟˋ score=-4.34 本調變體
+base_tone-076	base_tone	ㄏㄠˇㄅㄨˋ	好不	ㄏㄠˇ-ㄅㄨˋ score=-4.37 原詞庫已有
+base_tone-077	base_tone	ㄕㄨㄛˉㄅㄨˋㄉㄧㄥˋ	說不定	ㄕㄨㄛ-ㄅㄨˋ-ㄉㄧㄥˋ score=-4.39 本調變體
+base_tone-078	base_tone	ㄎㄢˋㄅㄨˋㄉㄠˋ	看不到	ㄎㄢˋ-ㄅㄨˋ-ㄉㄠˋ score=-4.39 原詞庫已有
+base_tone-079	base_tone	ㄅㄨˋㄓㄨˋ	不住	ㄅㄨˋ-ㄓㄨˋ score=-4.39 本調變體
+base_tone-080	base_tone	ㄅㄨˋㄒㄧㄥˋ	不幸	ㄅㄨˋ-ㄒㄧㄥˋ score=-4.39 本調變體
+mixed_latin-001	mixed_latin	ㄒㄧㄚˋㄗㄞˇapp	下載app	phrase; 下載:ㄒㄧㄚˋ-ㄗㄞˇ|[app]
+mixed_latin-002	mixed_latin	ㄉㄚˇㄎㄞˉappㄕㄜˋㄉㄧㄥˋ	打開app設定	phrase; 打開:ㄉㄚˇ-ㄎㄞ|[app]|設定:ㄕㄜˋ-ㄉㄧㄥˋ
+mixed_latin-003	mixed_latin	ㄕㄡˇㄐㄧˉappㄍㄥˉㄒㄧㄣˉ	手機app更新	phrase; 手機:ㄕㄡˇ-ㄐㄧ|[app]|更新:ㄍㄥ-ㄒㄧㄣ
+mixed_latin-004	mixed_latin	ㄐㄧㄚˉLINEㄏㄠˇㄧㄡˇ	加LINE好友	phrase; 加:ㄐㄧㄚ|[LINE]|好友:ㄏㄠˇ-ㄧㄡˇ
+mixed_latin-005	mixed_latin	ㄩㄥˋLINEㄔㄨㄢˊㄒㄩㄣˋㄒㄧˊ	用LINE傳訊息	phrase; 用:ㄩㄥˋ|[LINE]|傳:ㄔㄨㄢˊ|訊息:ㄒㄩㄣˋ-ㄒㄧˊ
+mixed_latin-006	mixed_latin	ㄐㄧˋemailㄍㄟˇㄋㄧˇ	寄email給你	phrase; 寄:ㄐㄧˋ|[email]|給:ㄍㄟˇ|你:ㄋㄧˇ
+mixed_latin-007	mixed_latin	ㄨㄛˇㄉㄜ˙emailㄓㄤˋㄏㄠˋ	我的email帳號	phrase; 我的:ㄨㄛˇ-ㄉㄜ˙|[email]|帳號:ㄓㄤˋ-ㄏㄠˋ
+mixed_latin-008	mixed_latin	ㄇㄟˊㄨㄣˋㄊㄧˊok	沒問題ok	phrase; 沒問題:ㄇㄟˊ-ㄨㄣˋ-ㄊㄧˊ|[ok]
+mixed_latin-009	mixed_latin	ㄇㄧㄥˊㄊㄧㄢˉokㄇㄚ˙	明天ok嗎	phrase; 明天:ㄇㄧㄥˊ-ㄊㄧㄢ|[ok]|嗎:ㄇㄚ˙
+mixed_latin-010	mixed_latin	ㄒㄧㄣˉㄉㄜ˙iPhone	新的iPhone	phrase; 新的:ㄒㄧㄣ-ㄉㄜ˙|[iPhone]
+mixed_latin-011	mixed_latin	ㄨㄛˇㄉㄜ˙iPhoneㄏㄨㄞˋㄉㄧㄠˋㄌㄜ˙	我的iPhone壞掉了	phrase; 我的:ㄨㄛˇ-ㄉㄜ˙|[iPhone]|壞掉:ㄏㄨㄞˋ-ㄉㄧㄠˋ|了:ㄌㄜ˙
+mixed_latin-012	mixed_latin	ㄩㄥˋGoogleㄙㄡˉㄒㄩㄣˊ	用Google搜尋	phrase; 用:ㄩㄥˋ|[Google]|搜尋:ㄙㄡ-ㄒㄩㄣˊ
+mixed_latin-013	mixed_latin	ㄉㄚˇㄎㄞˉGoogleㄉㄧˋㄊㄨˊ	打開Google地圖	phrase; 打開:ㄉㄚˇ-ㄎㄞ|[Google]|地圖:ㄉㄧˋ-ㄊㄨˊ
+mixed_latin-014	mixed_latin	ㄇㄧㄢˇㄈㄟˋwifi	免費wifi	phrase; 免費:ㄇㄧㄢˇ-ㄈㄟˋ|[wifi]
+mixed_latin-015	mixed_latin	ㄓㄜˋㄌㄧˇㄉㄜ˙wifiㄇㄧˋㄇㄚˇ	這裡的wifi密碼	phrase; 這裡:ㄓㄜˋ-ㄌㄧˇ|的:ㄉㄜ˙|[wifi]|密碼:ㄇㄧˋ-ㄇㄚˇ
+mixed_latin-016	mixed_latin	ㄊㄞˊㄅㄟˇ101	台北101	phrase; 台北:ㄊㄞˊ-ㄅㄟˇ|[101]
+mixed_latin-017	mixed_latin	ㄑㄩˋㄊㄞˊㄅㄟˇ101ㄎㄢˋㄧㄢˉㄏㄨㄛˇ	去台北101看煙火	phrase; 去:ㄑㄩˋ|台北:ㄊㄞˊ-ㄅㄟˇ|[101]|看:ㄎㄢˋ|煙火:ㄧㄢ-ㄏㄨㄛˇ
+mixed_latin-018	mixed_latin	ㄎㄢˋYouTubeㄧㄥˇㄆㄧㄢˋ	看YouTube影片	phrase; 看:ㄎㄢˋ|[YouTube]|影片:ㄧㄥˇ-ㄆㄧㄢˋ
+mixed_latin-019	mixed_latin	ㄕㄤˋㄔㄨㄢˊㄉㄠˋIG	上傳到IG	phrase; 上傳:ㄕㄤˋ-ㄔㄨㄢˊ|到:ㄉㄠˋ|[IG]
+mixed_latin-020	mixed_latin	ㄓㄨㄟˉㄗㄨㄥˉIG	追蹤IG	phrase; 追蹤:ㄓㄨㄟ-ㄗㄨㄥ|[IG]
+mixed_latin-021	mixed_latin	ㄔㄚˉㄖㄨˋUSB	插入USB	phrase; 插入:ㄔㄚ-ㄖㄨˋ|[USB]
+mixed_latin-022	mixed_latin	ㄒㄧㄚˋㄗㄞˇPDFㄉㄤˇㄢˋ	下載PDF檔案	phrase; 下載:ㄒㄧㄚˋ-ㄗㄞˇ|[PDF]|檔案:ㄉㄤˇ-ㄢˋ
+mixed_latin-023	mixed_latin	ㄓㄨㄢˇㄔㄥˊPDF	轉成PDF	phrase; 轉成:ㄓㄨㄢˇ-ㄔㄥˊ|[PDF]
+mixed_latin-024	mixed_latin	ㄇㄞˇ3Cㄔㄢˇㄆㄧㄣˇ	買3C產品	phrase; 買:ㄇㄞˇ|[3C]|產品:ㄔㄢˇ-ㄆㄧㄣˇ
+mixed_latin-025	mixed_latin	ㄩㄥˋExcelㄗㄨㄛˋㄅㄠˋㄅㄧㄠˇ	用Excel做報表	phrase; 用:ㄩㄥˋ|[Excel]|做:ㄗㄨㄛˋ|報表:ㄅㄠˋ-ㄅㄧㄠˇ
+mixed_latin-026	mixed_latin	ㄨㄛˇㄉㄜ˙Gmailㄒㄧㄣˋㄒㄧㄤˉ	我的Gmail信箱	phrase; 我的:ㄨㄛˇ-ㄉㄜ˙|[Gmail]|信箱:ㄒㄧㄣˋ-ㄒㄧㄤ
+mixed_latin-027	mixed_latin	ㄑㄩˋATMㄌㄧㄥˇㄑㄧㄢˊ	去ATM領錢	phrase; 去:ㄑㄩˋ|[ATM]|領錢:ㄌㄧㄥˇ-ㄑㄧㄢˊ
+mixed_latin-028	mixed_latin	ㄨㄢˇㄕㄤˋ7ㄉㄧㄢˇ	晚上7點	phrase; 晚上:ㄨㄢˇ-ㄕㄤˋ|[7]|點:ㄉㄧㄢˇ
+mixed_latin-029	mixed_latin	ㄉㄚˋㄩㄝˉ30ㄈㄣˉㄓㄨㄥˉ	大約30分鐘	phrase; 大約:ㄉㄚˋ-ㄩㄝ|[30]|分鐘:ㄈㄣ-ㄓㄨㄥ
+mixed_latin-030	mixed_latin	ㄓˉㄩㄢˊ5Gㄨㄤˇㄌㄨˋ	支援5G網路	phrase; 支援:ㄓ-ㄩㄢˊ|[5G]|網路:ㄨㄤˇ-ㄌㄨˋ
+mixed_latin-031	mixed_latin	ㄏㄜˊㄅㄨˋGoogleㄕˊㄙㄢˉㄖˋ	何不Google十三日	gen; 何不:ㄏㄜˊ-ㄅㄨˋ|[Google]|十三日:ㄕˊ-ㄙㄢ-ㄖˋ
+mixed_latin-032	mixed_latin	ㄏㄞˊㄋㄥˊㄍㄡˋOK	還能夠OK	gen; 還能夠:ㄏㄞˊ-ㄋㄥˊ-ㄍㄡˋ|[OK]
+mixed_latin-033	mixed_latin	ㄌㄧㄥˊㄊㄧㄥˉ101ㄖㄣˊㄇㄣˊ	聆聽101人們	gen; 聆聽:ㄌㄧㄥˊ-ㄊㄧㄥ|[101]|人們:ㄖㄣˊ-ㄇㄣˊ
+mixed_latin-034	mixed_latin	ㄕㄤˋㄑㄩˋ3C	上去3C	gen; 上去:ㄕㄤˋ-ㄑㄩˋ|[3C]
+mixed_latin-035	mixed_latin	ㄗㄞˋㄩˊlineㄕㄨㄛˉㄇㄧㄥˊㄏㄨㄟˋ	在於line說明會	gen; 在於:ㄗㄞˋ-ㄩˊ|[line]|說明會:ㄕㄨㄛ-ㄇㄧㄥˊ-ㄏㄨㄟˋ
+mixed_latin-036	mixed_latin	ㄧˉㄅㄨˋㄒㄧㄠˇㄒㄧㄣˉok	一不小心ok	gen; 一不小心:ㄧ-ㄅㄨˋ-ㄒㄧㄠˇ-ㄒㄧㄣ|[ok]
+mixed_latin-037	mixed_latin	ㄐㄧㄚˉㄕㄤˋYouTubeㄇㄨˋㄉㄧˋㄉㄧˋ	加上YouTube目的地	gen; 加上:ㄐㄧㄚ-ㄕㄤˋ|[YouTube]|目的地:ㄇㄨˋ-ㄉㄧˋ-ㄉㄧˋ
+mixed_latin-038	mixed_latin	ㄐㄧㄡˋㄅㄚˇ5G	就把5G	gen; 就把:ㄐㄧㄡˋ-ㄅㄚˇ|[5G]
+mixed_latin-039	mixed_latin	ㄐㄧˋㄔㄥˊㄔㄜˉIGㄅㄞˊㄊㄡˊ	計程車IG白頭	gen; 計程車:ㄐㄧˋ-ㄔㄥˊ-ㄔㄜ|[IG]|白頭:ㄅㄞˊ-ㄊㄡˊ
+mixed_latin-040	mixed_latin	ㄉㄠˇㄇㄤˊㄑㄩㄢˇGoogle	導盲犬Google	gen; 導盲犬:ㄉㄠˇ-ㄇㄤˊ-ㄑㄩㄢˇ|[Google]
+mixed_latin-041	mixed_latin	ㄧㄡˉㄌㄧㄤˊAIㄓㄥˇㄏㄜˊ	優良AI整合	gen; 優良:ㄧㄡ-ㄌㄧㄤˊ|[AI]|整合:ㄓㄥˇ-ㄏㄜˊ
+mixed_latin-042	mixed_latin	ㄈㄣˉㄅㄧㄢˋIG	分辨IG	gen; 分辨:ㄈㄣ-ㄅㄧㄢˋ|[IG]
+mixed_latin-043	mixed_latin	ㄧˉㄌㄧㄠˊiPhoneㄢˉㄑㄩㄢˊ	醫療iPhone安全	gen; 醫療:ㄧ-ㄌㄧㄠˊ|[iPhone]|安全:ㄢ-ㄑㄩㄢˊ
+mixed_latin-044	mixed_latin	ㄉㄨㄥˋㄕㄡˇiphone	動手iphone	gen; 動手:ㄉㄨㄥˋ-ㄕㄡˇ|[iphone]
+mixed_latin-045	mixed_latin	ㄧˋㄏㄨㄟˊㄕˋGoogleㄅㄟˋㄐㄧㄥˇ	一回事Google背景	gen; 一回事:ㄧˋ-ㄏㄨㄟˊ-ㄕˋ|[Google]|背景:ㄅㄟˋ-ㄐㄧㄥˇ
+mixed_latin-046	mixed_latin	ㄒㄧㄣˉㄌㄧˇㄓㄨㄣˇㄅㄟˋwifi	心理準備wifi	gen; 心理準備:ㄒㄧㄣ-ㄌㄧˇ-ㄓㄨㄣˇ-ㄅㄟˋ|[wifi]
+mixed_latin-047	mixed_latin	ㄖㄣˇㄅㄨˊㄓㄨˋemailㄧˉㄙˉㄌㄢˊㄐㄧㄠˋ	忍不住email伊斯蘭教	gen; 忍不住:ㄖㄣˇ-ㄅㄨˊ-ㄓㄨˋ|[email]|伊斯蘭教:ㄧ-ㄙ-ㄌㄢˊ-ㄐㄧㄠˋ
+mixed_latin-048	mixed_latin	ㄌㄧㄡˋㄕˊㄅㄚˉLINE	六十八LINE	gen; 六十八:ㄌㄧㄡˋ-ㄕˊ-ㄅㄚ|[LINE]
+mixed_latin-049	mixed_latin	ㄏㄨㄟˋㄕˋemailㄒㄧㄤˇㄎㄢˋ	會是email想看	gen; 會是:ㄏㄨㄟˋ-ㄕˋ|[email]|想看:ㄒㄧㄤˇ-ㄎㄢˋ
+mixed_latin-050	mixed_latin	ㄌㄧㄠˊㄧㄤˇㄩㄢˋwifi	療養院wifi	gen; 療養院:ㄌㄧㄠˊ-ㄧㄤˇ-ㄩㄢˋ|[wifi]
+mixed_latin-051	mixed_latin	ㄍㄞˇㄍㄜˊOKㄐㄧㄤˇㄐㄧㄣˉ	改革OK獎金	gen; 改革:ㄍㄞˇ-ㄍㄜˊ|[OK]|獎金:ㄐㄧㄤˇ-ㄐㄧㄣ
+mixed_latin-052	mixed_latin	ㄌㄞˊㄅㄧㄣˉ3C	來賓3C	gen; 來賓:ㄌㄞˊ-ㄅㄧㄣ|[3C]
+mixed_latin-053	mixed_latin	ㄐㄧㄝˇㄐㄩㄝˊokㄧㄥˊㄧㄤˇㄨˇㄘㄢˉ	解決ok營養午餐	gen; 解決:ㄐㄧㄝˇ-ㄐㄩㄝˊ|[ok]|營養午餐:ㄧㄥˊ-ㄧㄤˇ-ㄨˇ-ㄘㄢ
+mixed_latin-054	mixed_latin	ㄉㄚˋㄍㄞˋㄏㄨㄟˋATM	大概會ATM	gen; 大概會:ㄉㄚˋ-ㄍㄞˋ-ㄏㄨㄟˋ|[ATM]
+mixed_latin-055	mixed_latin	ㄎㄜˇㄧˇ5Gㄌㄧㄡˋㄕˊㄋㄧㄢˊㄉㄞˋ	可以5G六十年代	gen; 可以:ㄎㄜˇ-ㄧˇ|[5G]|六十年代:ㄌㄧㄡˋ-ㄕˊ-ㄋㄧㄢˊ-ㄉㄞˋ
+mixed_latin-056	mixed_latin	ㄒㄧㄣˉㄎㄨˇapp	辛苦app	gen; 辛苦:ㄒㄧㄣ-ㄎㄨˇ|[app]
+mixed_latin-057	mixed_latin	ㄘㄨㄛˋㄓㄜˊAIㄍㄢˉㄖㄠˇ	挫折AI干擾	gen; 挫折:ㄘㄨㄛˋ-ㄓㄜˊ|[AI]|干擾:ㄍㄢ-ㄖㄠˇ
+mixed_latin-058	mixed_latin	ㄗˉㄅㄣˇㄐㄧㄚˉ101	資本家101	gen; 資本家:ㄗ-ㄅㄣˇ-ㄐㄧㄚ|[101]
+mixed_latin-059	mixed_latin	ㄊㄨㄥˊㄧㄤˋappㄧㄝˇㄏㄨㄟˋㄧㄡˇ	同樣app也會有	gen; 同樣:ㄊㄨㄥˊ-ㄧㄤˋ|[app]|也會有:ㄧㄝˇ-ㄏㄨㄟˋ-ㄧㄡˇ
+mixed_latin-060	mixed_latin	ㄊㄞˊㄓㄨㄥˉㄕˋapp	台中市app	gen; 台中市:ㄊㄞˊ-ㄓㄨㄥ-ㄕˋ|[app]

@@ -1,0 +1,28 @@
+# 英文詞表補充字（本專案自寫，MIT）：ESDB en_US-large 沒收、但手機打字常用的口語、網路縮寫與產品名。
+# 只列字、不給分數；分數由 tools/build_english_lexicon.py 依語料計算。一行一字，大小寫照常見寫法。
+ok
+lol
+btw
+thx
+omg
+idk
+lmao
+tbh
+imo
+pls
+plz
+haha
+hahaha
+umm
+brb
+ttyl
+fyi
+lmk
+ikr
+cuz
+bday
+xoxo
+AirPods
+WhatsApp
+Gmail
+iPadOS
