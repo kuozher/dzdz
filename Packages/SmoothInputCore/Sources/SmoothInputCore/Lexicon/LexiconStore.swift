@@ -361,6 +361,17 @@ public final class LexiconStore: Sendable {
         }
     }
 
+    /// 讀音各音節（`-` 分隔，略過空段，與 `split(separator: "-")` 相同）。
+    /// 注音與聲調符號都是單一碼位、沒有標準等價分解，所以以碼位比對與 String 的字元比對結果相同，但快得多
+    static func readingParts(_ reading: String) -> [Substring] {
+        reading.split(separator: "-")
+    }
+
+    /// 碼位逐一相等（注音讀音用；見 `readingParts`）
+    static func scalarsEqual(_ part: Substring, _ other: String) -> Bool {
+        part.unicodeScalars.elementsEqual(other.unicodeScalars)
+    }
+
     /// `part` 去掉聲調後是否等於 `toneless`（不建立新字串）
     static func tonelessEquals(_ part: Substring, _ toneless: String) -> Bool {
         var expected = toneless.unicodeScalars.makeIterator()
@@ -375,11 +386,11 @@ public final class LexiconStore: Sendable {
         candidateReading: String,
         query: QueryReadings
     ) -> Int {
-        let candParts = candidateReading.split(separator: "-")
+        let candParts = readingParts(candidateReading)
         guard candParts.count == query.syllables.count else { return query.syllables.count }
         var mismatches = 0
         for index in candParts.indices where query.syllables[index].hasExplicitTone {
-            if candParts[index] != query.lexicon[index] {
+            if !scalarsEqual(candParts[index], query.lexicon[index]) {
                 mismatches += 1
             }
         }
@@ -421,17 +432,17 @@ public final class LexiconStore: Sendable {
         query: QueryReadings,
         allowMedial: Bool
     ) -> Bool {
-        let candParts = candidateReading.split(separator: "-")
+        let candParts = readingParts(candidateReading)
         guard candParts.count == query.syllables.count else { return false }
         for index in candParts.indices {
             let candPart = candParts[index], qSyl = query.syllables[index]
             if isAbbreviated(qSyl, allowMedial: allowMedial) {
                 // 只打一個符號的音節：候選讀音以它開頭即可（ㄧ 對 ㄧㄠˋ，ㄐ 對 ㄐㄧㄢˋ）
-                if !candPart.hasPrefix(query.toneless[index]) {
+                if !candPart.unicodeScalars.starts(with: query.toneless[index].unicodeScalars) {
                     return false
                 }
             } else if qSyl.hasExplicitTone {
-                if candPart != query.lexicon[index] {
+                if !scalarsEqual(candPart, query.lexicon[index]) {
                     return false
                 }
             } else {

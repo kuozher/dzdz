@@ -77,8 +77,9 @@ public struct KeyLatticeDecoder: Sendable {
         public var editCost: Double { segments.reduce(0) { $0 + $1.editCost } }
     }
 
-    /// 單段按鍵的音節假設
-    struct SyllableHypothesis {
+    /// 單段按鍵的音節假設。建立後不再改動；用 class 讓解碼迴圈複製時只需一次參照計數
+    /// （struct 每複製一次要對音節的 4 個字串與編碼陣列各做一次，2026-12-09 Time Profiler 約佔 8%）
+    final class SyllableHypothesis: Sendable {
         /// 涵蓋的按鍵數（相對位置，假設可跨起點沿用）
         let keyCount: Int
         let syllable: BopomofoSyllable
@@ -86,11 +87,22 @@ public struct KeyLatticeDecoder: Sendable {
         /// 照打且為貪婪切法者為 false
         let isEdit: Bool
         /// 刪掉或替換的正是連按同一鍵中的一鍵（ㄧㄧˋ 刪一個 ㄧ、ㄕㄓㄓㄤˋ 的 ㄓ 換成 ˋ）；只有這種修正適用連按例外
-        var editsRepeatedKey = false
+        let editsRepeatedKey: Bool
         /// 無調讀音的緊湊編碼（2 位元組），供前綴剪枝直接比對位元組
         let tonelessCode: [UInt8]
         /// 聲調編碼（0 無、1 ˉ、2 ˊ、3 ˇ、4 ˋ、5 ˙），與 `tonelessCode` 合成詞條快取的鍵
-        var toneCode: UInt8 = 0
+        let toneCode: UInt8
+
+        init(keyCount: Int, syllable: BopomofoSyllable, cost: Double, isEdit: Bool, editsRepeatedKey: Bool = false,
+             tonelessCode: [UInt8], toneCode: UInt8 = 0) {
+            self.keyCount = keyCount
+            self.syllable = syllable
+            self.cost = cost
+            self.isEdit = isEdit
+            self.editsRepeatedKey = editsRepeatedKey
+            self.tonelessCode = tonelessCode
+            self.toneCode = toneCode
+        }
 
         static func toneCode(of tone: String?) -> UInt8 {
             switch tone {
@@ -121,6 +133,7 @@ public struct KeyLatticeDecoder: Sendable {
     private static let maxKeysPerSyllable = 4
     private static let phonemeSymbols: [String] =
         BopomofoSymbol.consonants.sorted() + BopomofoSymbol.medials.sorted() + BopomofoSymbol.vowels.sorted()
+    private static let phonemeSymbolCategories: [BopomofoCategory] = phonemeSymbols.map { BopomofoSymbol.category(of: $0)! }
 
     public init(
         lexicon: LexiconStore,
@@ -452,13 +465,11 @@ public struct KeyLatticeDecoder: Sendable {
         func offer(_ syllable: BopomofoSyllable, end: Int, cost: Double, isEdit: Bool = true, editsRepeatedKey: Bool = false) {
             let key = "\(end)|\(syllable.displayString)" + (editsRepeatedKey ? "|r" : "")
             if let existing = best[key], existing.cost >= cost { return }
-            var hypothesis = SyllableHypothesis(
-                keyCount: end - start, syllable: syllable, cost: cost, isEdit: isEdit,
-                tonelessCode: CompactReading.encode(syllable.tonelessReading) ?? []
+            best[key] = SyllableHypothesis(
+                keyCount: end - start, syllable: syllable, cost: cost, isEdit: isEdit, editsRepeatedKey: editsRepeatedKey,
+                tonelessCode: CompactReading.encode(syllable.tonelessReading) ?? [],
+                toneCode: SyllableHypothesis.toneCode(of: syllable.tone)
             )
-            hypothesis.editsRepeatedKey = editsRepeatedKey
-            hypothesis.toneCode = SyllableHypothesis.toneCode(of: syllable.tone)
-            best[key] = hypothesis
         }
 
         func isPlausible(_ syllable: BopomofoSyllable) -> Bool {
@@ -546,10 +557,21 @@ public struct KeyLatticeDecoder: Sendable {
                 }
             }
 
-            // 漏按一鍵：補上一個注音符號；單鍵片段不補，避免把一個音節拆成兩個（例如 ㄋㄧˊ → 哪一）
-            if !pastTone, hasPhonemeKey, span.count >= 2, span.count < Self.maxKeysPerSyllable {
+            // 漏按一鍵：補上一個注音符號；單鍵片段不補，避免把一個音節拆成兩個（例如 ㄋㄧˊ → 哪一）。
+            // 依序組音節須類別嚴格遞增（聲母→介音→韻母→聲調），所以原片段須已遞增、補上的符號類別須介於前後兩鍵之間；
+            // 先以類別篩掉必定組不成的（輸出不變，只省下約九成的 sequentialSyllable 呼叫）
+            let spanCategories = span.map(BopomofoSymbol.category(of:))
+            let spanIncreasing = zip(spanCategories, spanCategories.dropFirst()).allSatisfy { a, b in
+                guard let a, let b else { return false }
+                return a < b
+            } && spanCategories.allSatisfy { $0 != nil }
+            if spanIncreasing, !pastTone, hasPhonemeKey, span.count >= 2, span.count < Self.maxKeysPerSyllable {
                 for index in 0...span.count {
-                    for symbol in Self.phonemeSymbols {
+                    let lower = index > 0 ? spanCategories[index - 1] : nil
+                    let upper = index < span.count ? spanCategories[index] : nil
+                    for (symbol, category) in zip(Self.phonemeSymbols, Self.phonemeSymbolCategories) {
+                        if let lower, category <= lower { continue }
+                        if let upper, category >= upper { continue }
                         var edited = span
                         edited.insert(symbol, at: index)
                         if let syl = Self.sequentialSyllable(edited), isPlausible(syl) {
