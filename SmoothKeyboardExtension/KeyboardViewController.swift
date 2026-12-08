@@ -3,7 +3,9 @@ import UIKit
 import SmoothInputCore
 
 public final class KeyboardViewController: UIInputViewController {
-    private let keyboardView = KeyboardContainerView()
+    /// 鍵盤畫面與選字引擎延到第一次 viewWillAppear 才建立（見 `buildKeyboardIfNeeded`）
+    private lazy var keyboardView = KeyboardContainerView()
+    private var isKeyboardBuilt = false
     private var heightConstraint: NSLayoutConstraint?
     private var driver: KeyboardSessionDriver?
     private lazy var textHost = ProxyTextHost(controller: self)
@@ -49,6 +51,21 @@ public final class KeyboardViewController: UIInputViewController {
 
     public override func viewDidLoad() {
         super.viewDidLoad()
+        view.backgroundColor = .clear
+        // 總高度固定（頂部列 48pt 已含在內），切換頂部列狀態不會改變鍵盤高度
+        let hConstraint = view.heightAnchor.constraint(equalToConstant: KeyboardMetrics.portraitTotalHeight)
+        hConstraint.priority = UILayoutPriority(999)
+        hConstraint.isActive = true
+        heightConstraint = hConstraint
+    }
+
+    /// 系統有時建立了 VC、跑完 viewDidLoad，卻沒有顯示（連 viewWillAppear 都沒收到），之後也不釋放，
+    /// 同一行程內一路累積（模擬器反覆叫出鍵盤約每 2 次留下 1 個）。這種 VC 若已建好鍵盤畫面與選字引擎，
+    /// 每個都帶著整套畫面、引擎快取與英文詞表；所以延到真的要顯示時才建立，沒顯示的只剩空殼。
+    /// 模擬器實測（每次叫出打 10 句、25 次）：malloc 在用量約 47→24 MiB；延後後這類 VC 多半也會被釋放（原因未查明）
+    private func buildKeyboardIfNeeded() {
+        guard !isKeyboardBuilt else { return }
+        isKeyboardBuilt = true
         logMemoryFootprint("載入前")
         setupKeyboardHierarchy()
         driver?.sync()
@@ -60,7 +77,7 @@ public final class KeyboardViewController: UIInputViewController {
     /// 掛在底下的整套鍵盤畫面會跟著留下（模擬器每次約 1.8 MiB、實機更多，同一行程內一路累積）。
     /// 釋放時先拆下鍵盤畫面，系統留著的只剩空的根畫面
     isolated deinit {
-        keyboardView.removeFromSuperview()
+        if isKeyboardBuilt { keyboardView.removeFromSuperview() }
     }
 
     public override func viewDidAppear(_ animated: Bool) {
@@ -77,6 +94,7 @@ public final class KeyboardViewController: UIInputViewController {
 
     public override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
+        buildKeyboardIfNeeded()
         updateKeyboardHeight()
         if KeyboardSettings.isKeyHapticEnabled {
             hapticGenerator.prepare()
@@ -288,17 +306,10 @@ public final class KeyboardViewController: UIInputViewController {
     }
 
     private func setupKeyboardHierarchy() {
-        view.backgroundColor = .clear
         keyboardView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(keyboardView)
 
-        // 總高度固定（頂部列 48pt 已含在內），切換頂部列狀態不會改變鍵盤高度
-        let hConstraint = view.heightAnchor.constraint(equalToConstant: KeyboardMetrics.portraitTotalHeight)
-        hConstraint.priority = UILayoutPriority(999)
-        heightConstraint = hConstraint
-
         NSLayoutConstraint.activate([
-            hConstraint,
             keyboardView.topAnchor.constraint(equalTo: view.topAnchor),
             keyboardView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             keyboardView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
